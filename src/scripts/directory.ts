@@ -28,7 +28,7 @@ let markerClass:typeof import('maplibre-gl').Marker|undefined;
 let boundsClass:typeof import('maplibre-gl').LngLatBounds|undefined;
 const mapSource='directory-venues', mapLayer='directory-venue-positions';
 const markers=new Map<string,import('maplibre-gl').Marker>();
-const clusterMaxZoom=15;
+const clusterMaxZoom=13;
 let pendingMapVenue:string|undefined;
 let selected:string|undefined;
 let mapLoading=false;
@@ -219,7 +219,7 @@ async function openMap(){
       if(!map)return;
       map.addSource(mapSource,{
         type:'geojson',data:{type:'FeatureCollection',features:[]},
-        cluster:true,clusterRadius:54,clusterMaxZoom
+        cluster:true,clusterRadius:36,clusterMaxZoom
       });
       // MapLibre calculates the clusters and visible positions. Buttons provide keyboard access.
       map.addLayer({id:mapLayer,type:'circle',source:mapSource,paint:{'circle-opacity':0}});
