@@ -1,4 +1,6 @@
 export const zones = {
+ huron: ['Huron County','Comté de Huron',43.744,-81.711],
+ 'prince-edward-county': ['Prince Edward County','Comté de Prince Edward',44.004,-77.141],
  bruce: ['Bruce County','Comté de Bruce',44.176,-81.63],
  westman: ['Brandon & Westman','Brandon et ouest du Manitoba',49.848,-99.95],
  steinbach: ['Steinbach area','Région de Steinbach',49.525,-96.684],

@@ -9146,6 +9146,108 @@
         -97.055849
       ],
       "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1512+Regent+Avenue+West%2C+Winnipeg%2C+MB&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "east-street-cider-goderich",
+      "name": "East Street Cider Co.",
+      "city": "Goderich",
+      "province": "ON",
+      "address": "130 East Street",
+      "website": "https://www.eaststreetcider.com/taproom",
+      "regions": [
+        "huron"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        43.742835,
+        -81.705071
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=130+East+Street%2C+Goderich%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "barley-room-pub-picton",
+      "name": "The Barley Room Pub",
+      "city": "Picton",
+      "province": "ON",
+      "address": "395 County Road 1",
+      "website": "https://waringhouse.com/barley-room/",
+      "regions": [
+        "prince-edward-county"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        43.992872,
+        -77.178671
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=395+County+Road+1%2C+Picton%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "hive-wasaga-beach",
+      "name": "The Hive Restaurant & Pub",
+      "city": "Wasaga Beach",
+      "province": "ON",
+      "address": "1441 Mosley Street",
+      "website": "https://www.thehivedinerpub.com/events",
+      "regions": [
+        "simcoe"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        44.484914,
+        -80.057441
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1441+Mosley+Street%2C+Wasaga+Beach%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "portly-piper-oshawa",
+      "name": "The Portly Piper Pub – Oshawa",
+      "city": "Oshawa",
+      "province": "ON",
+      "address": "557 King Street East",
+      "website": "https://www.eventbrite.ca/e/trivia-night-the-portly-piper-oshawa-tickets-2003607146912",
+      "regions": [
+        "gta"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        43.902,
+        -78.843041
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=557+King+Street+East%2C+Oshawa%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "jack-astors-oshawa",
+      "name": "Jack Astor’s Bar & Grill – Oshawa",
+      "city": "Oshawa",
+      "province": "ON",
+      "address": "903 Taunton Road East",
+      "website": "https://jackastors.com/?locationId=950",
+      "regions": [
+        "gta"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        43.939797,
+        -78.846291
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=903+Taunton+Road+East%2C+Oshawa%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "canadian-brewhouse-oshawa",
+      "name": "The Canadian Brewhouse – Oshawa",
+      "city": "Oshawa",
+      "province": "ON",
+      "address": "2710 Simcoe Street North",
+      "website": "https://www.eventbrite.ca/e/christmas-movies-trivia-night-canadian-brewhouse-oshawa-tickets-2003687579488",
+      "regions": [
+        "gta"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        43.96554,
+        -78.905517
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2710+Simcoe+Street+North%2C+Oshawa%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
     }
   ],
   "series": [
@@ -10388,9 +10490,10 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.eventbrite.ca/e/monday-night-trivia-at-barnacles-beerhouse-in-port-stanley-tickets-1999216405085",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16"
+      "validUntil": "2026-12-28",
+      "hostId": "ruby-pub-trivia"
     },
     {
       "id": "exchange-brewery-trivia",
@@ -23840,6 +23943,116 @@
       "validUntil": "2026-12-12",
       "date": "2026-12-12",
       "hostId": "proper-pub-quiz"
+    },
+    {
+      "id": "east-street-cider-goderich-trivia-2026-12-09",
+      "venueId": "east-street-cider-goderich",
+      "name": "Winter Trivia Night",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eaststreetcider.com/events-1/winter-trivia-night-presented-by-rotaract-goderich",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-09",
+      "date": "2026-12-09",
+      "end": "21:00"
+    },
+    {
+      "id": "barley-room-pub-picton-trivia",
+      "venueId": "barley-room-pub-picton",
+      "name": "Trivia Tuesday",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://waringhouse.com/series/trivia-tuesday/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2027-01-26",
+      "end": "20:30"
+    },
+    {
+      "id": "hive-wasaga-beach-trivia",
+      "venueId": "hive-wasaga-beach",
+      "name": "Friday Night Trivia",
+      "days": [
+        5
+      ],
+      "time": "18:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.thehivedinerpub.com/events",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-18",
+      "end": "20:00"
+    },
+    {
+      "id": "portly-piper-oshawa-trivia",
+      "venueId": "portly-piper-oshawa",
+      "name": "Monday Trivia Night",
+      "days": [
+        1
+      ],
+      "time": "18:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-night-the-portly-piper-oshawa-tickets-2003607146912",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "jack-astors-oshawa-trivia",
+      "venueId": "jack-astors-oshawa",
+      "name": "Tuesday Trivia Night",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://jackastors.com/?locationId=950",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "canadian-brewhouse-oshawa-trivia-2026-12-02",
+      "venueId": "canadian-brewhouse-oshawa",
+      "name": "Christmas Movies Trivia",
+      "days": [],
+      "time": "19:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/christmas-movies-trivia-night-canadian-brewhouse-oshawa-tickets-2003687579488",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-02",
+      "date": "2026-12-02",
+      "end": "21:30"
     }
   ],
   "hosts": [
