@@ -7547,6 +7547,74 @@
         -76.488218
       ],
       "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=275+Princess+Street+Kingston+Ontario"
+    },
+    {
+      "id": "tipsy-fox-shelburne",
+      "name": "The Tipsy Fox Shelburne",
+      "city": "Shelburne",
+      "province": "ON",
+      "address": "101 Main Street West",
+      "website": "https://tipsyfoxpub.com/locations/",
+      "regions": [
+        "dufferin"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        44.078269,
+        -80.204733
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=101+Main+Street+West+Shelburne+Ontario"
+    },
+    {
+      "id": "bracebridge-hall",
+      "name": "Bracebridge Hall",
+      "city": "Bracebridge",
+      "province": "ON",
+      "address": "17A Manitoba Street",
+      "website": "https://www.bbhall.ca/",
+      "regions": [
+        "muskoka"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        45.0409315,
+        -79.3089224
+      ],
+      "locationEvidence": "https://www.bbhall.ca/"
+    },
+    {
+      "id": "the-nob-winnipeg",
+      "name": "The Nob at St. Norbert Hotel",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "3540 Pembina Highway",
+      "website": "https://www.eventbrite.ca/e/1985228515932",
+      "regions": [
+        "winnipeg"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        49.765445,
+        -97.153676
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=3540+Pembina+Highway+Winnipeg+Manitoba"
+    },
+    {
+      "id": "blanc-bec-montreal",
+      "name": "Bar Blanc Bec",
+      "city": "Montréal",
+      "province": "QC",
+      "address": "3535 rue Saint-Denis",
+      "website": "https://www.ithq.qc.ca/restaurants-et-bar/",
+      "regions": [
+        "montreal"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.517654,
+        -73.56908
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=3535+rue+Saint-Denis+Montr%C3%A9al+Quebec"
     }
   ],
   "series": [
@@ -18786,6 +18854,78 @@
         "checked": "2026-12-01"
       },
       "validUntil": "2026-12-31"
+    },
+    {
+      "id": "tipsy-fox-shelburne-trivia",
+      "venueId": "tipsy-fox-shelburne",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.privatelabeltrivia.com/our-trivia-events",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "bracebridge-hall-trivia",
+      "venueId": "bracebridge-hall",
+      "name": "Music Bingo and Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://insightsocialevents.com/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "the-nob-winnipeg-trivia",
+      "venueId": "the-nob-winnipeg",
+      "name": "The Proper Pub Quiz",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-the-nob-st-norbert-hotel-free-trivia-night-tickets-1985228515932",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21",
+      "hostId": "proper-pub-quiz"
+    },
+    {
+      "id": "blanc-bec-montreal-trivia",
+      "venueId": "blanc-bec-montreal",
+      "name": "Quiz thématique « Recettes traditionnelles »",
+      "kind": "trivia",
+      "days": [],
+      "time": "17:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.ithq.qc.ca/evenements/soiree-quiz-recettes-traditionnelles/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-15",
+      "date": "2026-12-15"
     }
   ],
   "hosts": [
@@ -18905,6 +19045,11 @@
       "id": "bingpot",
       "name": "BINGPOT Trivia",
       "website": "https://bingpottrivia.com/toronto-trivia/"
+    },
+    {
+      "id": "proper-pub-quiz",
+      "name": "The Proper Pub Quiz",
+      "website": "https://properpubquiz.ca/"
     }
   ],
   "exceptions": [
