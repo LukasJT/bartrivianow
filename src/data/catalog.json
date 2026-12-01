@@ -9248,6 +9248,91 @@
         -78.905517
       ],
       "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2710+Simcoe+Street+North%2C+Oshawa%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "prince-public-house-montreal",
+      "name": "Prince Public House",
+      "city": "Montréal",
+      "province": "QC",
+      "address": "3581 boulevard Saint-Laurent",
+      "website": "https://www.princepublichouse.com/",
+      "regions": [
+        "montreal"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.514019,
+        -73.572066
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3581+boulevard+Saint-Laurent%2C+Montr%C3%A9al%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "brasserie-memento-montreal",
+      "name": "Brasserie Memento",
+      "city": "Montréal",
+      "province": "QC",
+      "address": "2471 rue Saint-Patrick",
+      "website": "https://www.brasseriememento.com/",
+      "regions": [
+        "montreal"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.481409,
+        -73.56997
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2471+rue+Saint-Patrick%2C+Montr%C3%A9al%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "old-orchard-monkland",
+      "name": "Ye Olde Orchard Pub – Monkland",
+      "city": "Montréal",
+      "province": "QC",
+      "address": "5563 avenue de Monkland",
+      "website": "https://www.yeoldeorchard.com/monkland",
+      "regions": [
+        "montreal"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.476163,
+        -73.622617
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=5563+avenue+de+Monkland%2C+Montr%C3%A9al%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "macallans-pub-dorval",
+      "name": "Macallan’s Pub",
+      "city": "Dorval",
+      "province": "QC",
+      "address": "2362 boulevard Hymus",
+      "website": "https://macallanspub.ca/en",
+      "regions": [
+        "montreal"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.476648,
+        -73.788012
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2362+boulevard+Hymus%2C+Dorval%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "la-tetro-montreal",
+      "name": "La Tétro",
+      "city": "Montréal",
+      "province": "QC",
+      "address": "8628 rue Hochelaga",
+      "website": "https://latetrocoop.ca/",
+      "regions": [
+        "montreal"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.600406,
+        -73.520146
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=8628+rue+Hochelaga%2C+Montr%C3%A9al%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
     }
   ],
   "series": [
@@ -9317,9 +9402,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.burgundylion.com/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-28",
       "hostId": "brian",
       "teamMax": 6
     },
@@ -13415,9 +13500,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://chezernest.ca/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2026-12-30"
     },
     {
       "id": "brutopia-trivia",
@@ -24053,6 +24138,116 @@
       "validUntil": "2026-12-02",
       "date": "2026-12-02",
       "end": "21:30"
+    },
+    {
+      "id": "prince-public-house-montreal-trivia-2027-01-20",
+      "venueId": "prince-public-house-montreal",
+      "name": "The Big Gay Quiz – Le Grand Quiz Gay",
+      "days": [],
+      "time": "19:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.com/e/the-big-gay-quiz-le-grand-quiz-gay-tickets-2005511251139",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2027-01-20",
+      "hostId": "brian",
+      "date": "2027-01-20",
+      "teamMax": 6
+    },
+    {
+      "id": "brasserie-memento-montreal-trivia",
+      "venueId": "brasserie-memento-montreal",
+      "name": "Quiz du mardi",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://poudingchomeur.com/en/series/quiz-du-mardi",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-29",
+      "hostId": "brian",
+      "teamMax": 6
+    },
+    {
+      "id": "old-orchard-monkland-trivia-2026-12-02",
+      "venueId": "old-orchard-monkland",
+      "name": "Think & Drink Pub Quiz",
+      "days": [],
+      "time": "19:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://poudingchomeur.com/en/event/think-drink-pub-quiz-2026-12-02",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-02",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "macallans-pub-dorval-trivia",
+      "venueId": "macallans-pub-dorval",
+      "name": "Trivia Night",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://macallanspub.ca/en/trivia",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-29",
+      "end": "22:00"
+    },
+    {
+      "id": "macallans-pub-dorval-trivia-2026-12-22",
+      "venueId": "macallans-pub-dorval",
+      "name": "Christmas Trivia Night",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://macallanspub.ca/events/christmas-trivia-night-dec-22-2026",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-22",
+      "date": "2026-12-22",
+      "end": "22:00"
+    },
+    {
+      "id": "la-tetro-montreal-trivia-2026-12-01",
+      "venueId": "la-tetro-montreal",
+      "name": "Soirée quiz – spécial Noël",
+      "days": [],
+      "time": "18:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://poudingchomeur.com/evenement/soiree-quiz-a-la-tetro-special-noel-2026-12-01",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-01",
+      "date": "2026-12-01"
     }
   ],
   "hosts": [
@@ -24239,6 +24434,15 @@
       "evidence": {
         "url": "https://www.geekswhodrink.com/venues/1249442789/",
         "checked": "2026-11-17"
+      }
+    },
+    {
+      "seriesId": "macallans-pub-dorval-trivia",
+      "date": "2026-12-22",
+      "cancelled": true,
+      "evidence": {
+        "url": "https://macallanspub.ca/events/christmas-trivia-night-dec-22-2026",
+        "checked": "2026-12-01"
       }
     }
   ]
