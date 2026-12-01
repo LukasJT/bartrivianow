@@ -8312,6 +8312,139 @@
         -104.995181
       ],
       "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=1920+Blake+St&city=Denver&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "canvas-brewing-huntsville",
+      "name": "Canvas Brewing Co.",
+      "city": "Huntsville",
+      "province": "ON",
+      "address": "12 John Street",
+      "website": "https://canvasbrewing.com/taproom/",
+      "regions": [
+        "muskoka"
+      ],
+      "point": [
+        45.328573,
+        -79.214332
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=12+John+Street%2C+Huntsville%2C+ON%2C+Canada&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "quayles-brewery",
+      "name": "Quayle’s Brewery",
+      "city": "Oro-Medonte",
+      "province": "ON",
+      "address": "4567 Line 12 North",
+      "website": "https://quaylesbrewery.ca/",
+      "regions": [
+        "simcoe"
+      ],
+      "point": [
+        44.651974,
+        -79.579291
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=4567+Line+12+North+Oro-Medonte+Ontario"
+    },
+    {
+      "id": "kilter-brewing-winnipeg",
+      "name": "Kilter Brewing Co.",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "450 Rue Deschambault",
+      "website": "https://www.kilterbrewing.co/taproom",
+      "regions": [
+        "winnipeg"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        49.889632,
+        -97.107169
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=450+Rue+Deschambault%2C+Winnipeg%2C+MB%2C+Canada&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "siboire-saint-vallier",
+      "name": "Siboire Saint-Vallier",
+      "city": "Québec",
+      "province": "QC",
+      "address": "350 rue Saint-Vallier Ouest",
+      "website": "https://siboire.ca/fr/succursales/saint-vallier/",
+      "regions": [
+        "quebec-city"
+      ],
+      "point": [
+        46.812355,
+        -71.238592
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=350+rue+Saint-Vallier+Ouest%2C+Qu%C3%A9bec%2C+QC%2C+Canada&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "lobeva",
+      "name": "Microbrasserie Lobeva",
+      "city": "Montréal",
+      "province": "QC",
+      "address": "12020 rue Notre-Dame Est",
+      "website": "https://www.lobeva.com/",
+      "regions": [
+        "montreal"
+      ],
+      "neighborhood": "Pointe-aux-Trembles",
+      "point": [
+        45.639673,
+        -73.490087
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=12020+rue+Notre-Dame+Est%2C+Montr%C3%A9al%2C+QC%2C+Canada&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "co-denver-beer-company-lowry",
+      "name": "Denver Beer Co. – Lowry",
+      "city": "Denver",
+      "province": "CO",
+      "address": "7070 E Lowry Blvd",
+      "website": "https://denverbeerco.com/taprooms/lowry/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.716585,
+        -104.906147
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=7070+E+Lowry+Blvd%2C+Denver%2C+CO+80230&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "co-denver-beer-company-platte",
+      "name": "Denver Beer Co. – Platte Street",
+      "city": "Denver",
+      "province": "CO",
+      "address": "1695 Platte St",
+      "website": "https://denverbeerco.com/taprooms/platte-street/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.758297,
+        -105.007015
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=1695+Platte+St&city=Denver&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "co-denver-beer-company-downing",
+      "name": "Denver Beer Co. – South Downing",
+      "city": "Denver",
+      "province": "CO",
+      "address": "2425 S Downing St",
+      "website": "https://denverbeerco.com/taprooms/south-downing/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.672632,
+        -104.973528
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=2425+S+Downing+St&city=Denver&state=CO&benchmark=Public_AR_Current&format=json"
     }
   ],
   "series": [
@@ -8902,9 +9035,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -8921,9 +9054,9 @@
       "language": "bilingual",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -9337,9 +9470,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -9375,9 +9508,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -21884,6 +22017,226 @@
         "checked": "2026-12-01"
       },
       "validUntil": "2026-12-21"
+    },
+    {
+      "id": "canvas-brewing-huntsville-trivia",
+      "venueId": "canvas-brewing-huntsville",
+      "name": "Thursday Trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://canvasbrewing.com/taproom/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "monthWeeks": [
+        1
+      ],
+      "hostId": "trivia-queen-muskoka"
+    },
+    {
+      "id": "quayles-brewery-trivia-2026-12-03",
+      "venueId": "quayles-brewery",
+      "name": "Big Dumb Face Trivia",
+      "days": [],
+      "time": "18:15",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.bigdumbfacetrivia.com/events/quayles-brewery-trivia-december-3-2026",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-03",
+      "date": "2026-12-03",
+      "hostId": "big-dumb-face"
+    },
+    {
+      "id": "brewery-bay-orillia-trivia-2026-12-01",
+      "venueId": "brewery-bay-orillia",
+      "name": "Big Dumb Face Trivia",
+      "days": [],
+      "time": "19:30",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.bigdumbfacetrivia.com/events/couchiching-trivia-december-1-2026",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-01",
+      "date": "2026-12-01",
+      "hostId": "big-dumb-face"
+    },
+    {
+      "id": "kilter-brewing-winnipeg-trivia-2026-12-08",
+      "venueId": "kilter-brewing-winnipeg",
+      "name": "Trivia Night",
+      "days": [],
+      "time": "19:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-night-at-kilter-brewing-tickets-1998898156194",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-08",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "siboire-saint-vallier-trivia",
+      "venueId": "siboire-saint-vallier",
+      "name": "Quiz du lundi",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.quiztonic.ca/bars",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "hostId": "quiz-tonic"
+    },
+    {
+      "id": "lobeva-trivia",
+      "venueId": "lobeva",
+      "name": "Quiz du dimanche",
+      "days": [
+        7
+      ],
+      "time": "19:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.quiztonic.ca/bars",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "hostId": "quiz-tonic"
+    },
+    {
+      "id": "co-denver-beer-company-lowry-trivia",
+      "venueId": "co-denver-beer-company-lowry",
+      "name": "Geeks Who Drink Trivia",
+      "days": [
+        3
+      ],
+      "time": "18:30",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://denverbeerco.com/events/geeks-who-drink-weekly-trivia-at-lowry-16/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "hostId": "geeks-who-drink"
+    },
+    {
+      "id": "co-denver-beer-company-lowry-trivia-2026-12-03",
+      "venueId": "co-denver-beer-company-lowry",
+      "name": "Jeopardy! Bar League",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://denverbeerco.com/events/jeopardy-2/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-03",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "co-denver-beer-company-lowry-trivia-2026-12-10",
+      "venueId": "co-denver-beer-company-lowry",
+      "name": "Jeopardy! Bar League",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://denverbeerco.com/events/jeopardy-2/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-10",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "co-denver-beer-company-lowry-trivia-2026-12-17",
+      "venueId": "co-denver-beer-company-lowry",
+      "name": "Jeopardy! Bar League",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://denverbeerco.com/events/jeopardy-2/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-17",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "co-denver-beer-company-downing-trivia",
+      "venueId": "co-denver-beer-company-downing",
+      "name": "Downing Trivia Night",
+      "days": [
+        3
+      ],
+      "time": "18:30",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://denverbeerco.com/events/downing-trivia-night-72/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "hostId": "denver-trivia-league"
+    },
+    {
+      "id": "co-denver-beer-company-platte-trivia-2026-12-02",
+      "venueId": "co-denver-beer-company-platte",
+      "name": "Denver Trivia League",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://denverbeerco.com/events/denver-trivia-league-at-platte-st-27/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-02",
+      "date": "2026-12-02",
+      "hostId": "denver-trivia-league"
     }
   ],
   "hosts": [
@@ -22018,6 +22371,16 @@
       "id": "this-is-a-clue",
       "name": "This Is A Clue",
       "website": "https://thisisaclue.com/denver"
+    },
+    {
+      "id": "trivia-queen-muskoka",
+      "name": "The Trivia Queen",
+      "website": "https://canvasbrewing.com/taproom/"
+    },
+    {
+      "id": "denver-trivia-league",
+      "name": "Denver Trivia League",
+      "website": "https://denvertrivialeague.com/"
     }
   ],
   "exceptions": [
