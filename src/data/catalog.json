@@ -8465,6 +8465,177 @@
         -104.89701
       ],
       "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=7577+E+Academy+Blvd%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "concession-road-jarvis",
+      "name": "Concession Road Brewing Co.",
+      "city": "Jarvis",
+      "province": "ON",
+      "address": "17 Talbot Street East, Unit 4",
+      "website": "https://www.concessionroadbrew.com/",
+      "regions": [
+        "horseshoe"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        42.884443,
+        -80.112452
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=17+Talbot+Street+East%2C+Jarvis%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "perth-brewery",
+      "name": "Perth Brewery",
+      "city": "Perth",
+      "province": "ON",
+      "address": "121 Dufferin Street",
+      "website": "https://perthbrewery.ca/contact/",
+      "regions": [
+        "lanark"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        44.906761,
+        -76.270123
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=121+Dufferin+Street%2C+Perth%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "brothers-brewing-guelph",
+      "name": "Brothers Brewing Company",
+      "city": "Guelph",
+      "province": "ON",
+      "address": "15 Wyndham Street North, Unit A",
+      "website": "https://www.meetup.com/eventsatbrothers/",
+      "regions": [
+        "waterloo"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        43.545088,
+        -80.24795
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=15+Wyndham+Street+North%2C+Guelph%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "four-crowns-winnipeg",
+      "name": "Four Crowns Restaurant & Bar",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "1030 McPhillips Street",
+      "website": "https://fourcrowns.ca/",
+      "regions": [
+        "winnipeg"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        49.932973,
+        -97.166168
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1030+McPhillips+Street%2C+Winnipeg%2C+MB&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "marion-hotel-winnipeg",
+      "name": "The Marion Hotel",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "393 Marion Street",
+      "website": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-the-marion-hotel-free-trivia-night-tickets-1987246926051?aff=ebdsoporgprofile",
+      "regions": [
+        "winnipeg"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        49.882227,
+        -97.109022
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=393+Marion+Street%2C+Winnipeg%2C+MB&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "smittys-selkirk",
+      "name": "Smitty’s Restaurant & Lounge – Selkirk",
+      "city": "Selkirk",
+      "province": "MB",
+      "address": "162 Main Street",
+      "website": "https://smittys.ca/location/selkirk/",
+      "regions": [
+        "selkirk",
+        "interlake"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        50.132997,
+        -96.884993
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=162+Main+Street%2C+Selkirk%2C+MB&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "torque-brewing-winnipeg",
+      "name": "Torque Brewing",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "830 King Edward Street, Unit 330",
+      "website": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-torque-brewing-free-trivia-night-tickets-1999781391976",
+      "regions": [
+        "winnipeg"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        49.902873,
+        -97.208202
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=830+King+Edward+Street%2C+Winnipeg%2C+MB&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "bar-le-sacrilege-quebec",
+      "name": "Bar Le Sacrilège",
+      "city": "Québec",
+      "province": "QC",
+      "address": "447 rue Saint-Jean",
+      "website": "https://lepointdevente.com/lieux/barlesacrilege-2",
+      "regions": [
+        "quebec-city"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        46.809184,
+        -71.221757
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=447+rue+Saint-Jean%2C+Qu%C3%A9bec%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "co-irish-rover-pub",
+      "name": "The Irish Rover Pub",
+      "city": "Denver",
+      "province": "CO",
+      "address": "54 S Broadway",
+      "website": "https://www.theirishroverpub.com/upcoming-events",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.715566,
+        -104.987207
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=54+S+Broadway%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "co-petes-pub",
+      "name": "Pete’s Pub",
+      "city": "Denver",
+      "province": "CO",
+      "address": "833 Colorado Blvd",
+      "website": "https://petespubdenver.com/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.729784,
+        -104.940903
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=833+Colorado+Blvd%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
     }
   ],
   "series": [
@@ -22307,6 +22478,231 @@
           }
         ]
       }
+    },
+    {
+      "id": "concession-road-jarvis-trivia",
+      "venueId": "concession-road-jarvis",
+      "name": "Trivia in the Taproom",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.concessionroadbrew.com/event-details/trivia-in-the-taproom-2026-12-03-19-00",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-17",
+      "end": "21:00"
+    },
+    {
+      "id": "perth-brewery-2026-12-10",
+      "venueId": "perth-brewery",
+      "name": "December Trivia Night",
+      "days": [],
+      "time": "18:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.com/e/december-trivia-night-at-perth-brewery-tickets-2004740334306",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-10",
+      "date": "2026-12-10",
+      "end": "19:00"
+    },
+    {
+      "id": "brothers-brewing-guelph-trivia",
+      "venueId": "brothers-brewing-guelph",
+      "name": "Themed Trivia",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.meetup.com/eventsatbrothers/events/hgvtgtyjcqbmb/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "anderson-2026-12-10",
+      "venueId": "anderson",
+      "name": "Christmas Movies Trivia",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/andys-trivia-night-christmas-movies-at-anderson-craft-ales-tickets-2005047892220",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-10",
+      "date": "2026-12-10",
+      "end": "22:00"
+    },
+    {
+      "id": "four-crowns-winnipeg-trivia",
+      "venueId": "four-crowns-winnipeg",
+      "name": "The Proper Pub Quiz",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-four-crowns-restaurant-bar-free-trivia-night-tickets-1990571986396?aff=ebdsoporgprofile",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-16",
+      "hostId": "proper-pub-quiz"
+    },
+    {
+      "id": "marion-hotel-winnipeg-trivia",
+      "venueId": "marion-hotel-winnipeg",
+      "name": "The Proper Pub Quiz",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-the-marion-hotel-free-trivia-night-tickets-1987246926051?aff=ebdsoporgprofile",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-17",
+      "hostId": "proper-pub-quiz"
+    },
+    {
+      "id": "smittys-selkirk-2026-12-05",
+      "venueId": "smittys-selkirk",
+      "name": "The Proper Pub Quiz",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-smittys-selkirk-free-trivia-night-tickets-2001414192727?aff=ebdsoporgprofile",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-05",
+      "date": "2026-12-05",
+      "hostId": "proper-pub-quiz"
+    },
+    {
+      "id": "torque-brewing-winnipeg-2026-12-01",
+      "venueId": "torque-brewing-winnipeg",
+      "name": "The Proper Pub Quiz",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-torque-brewing-free-trivia-night-tickets-1999781391976",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-01",
+      "date": "2026-12-01",
+      "hostId": "proper-pub-quiz"
+    },
+    {
+      "id": "bar-le-sacrilege-quebec-trivia",
+      "venueId": "bar-le-sacrilege-quebec",
+      "name": "Blind Test — quiz musical",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://lepointdevente.com/billets/o79260806001",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "end": "23:00"
+    },
+    {
+      "id": "co-irish-rover-pub-jeopardy",
+      "venueId": "co-irish-rover-pub",
+      "name": "Jeopardy! Bar League",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.theirishroverpub.com/upcoming-events",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "end": "21:00"
+    },
+    {
+      "id": "co-irish-rover-pub-trivia",
+      "venueId": "co-irish-rover-pub",
+      "name": "Geeks Who Drink Trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.theirishroverpub.com/upcoming-events",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "end": "21:00",
+      "hostId": "geeks-who-drink"
+    },
+    {
+      "id": "co-petes-pub-trivia",
+      "venueId": "co-petes-pub",
+      "name": "Geeks Who Drink Trivia Night",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://petespubdenver.com/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "end": "21:00",
+      "hostId": "geeks-who-drink"
     }
   ],
   "hosts": [
