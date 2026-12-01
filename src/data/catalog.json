@@ -9503,6 +9503,40 @@
         -105.006674
       ],
       "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2540+19th+Street%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "steadfast-brewing-toronto",
+      "name": "Steadfast Brewing Co.",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "301 Lansdowne Avenue",
+      "website": "https://www.steadfastbrewingco.com/events-calendar",
+      "regions": [
+        "gta"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        43.65073,
+        -79.439396
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=301+Lansdowne+Avenue%2C+Toronto%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "daft-brewing-kingston",
+      "name": "Daft Brewing",
+      "city": "Kingston",
+      "province": "ON",
+      "address": "768 Princess Street",
+      "website": "https://daftbrewing.com/events/list/?tribe-bar-date=2026-12-01",
+      "regions": [
+        "kingston"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        44.238566,
+        -76.506083
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=768+Princess+Street%2C+Kingston%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
     }
   ],
   "series": [
@@ -24648,6 +24682,44 @@
         "checked": "2026-12-01"
       },
       "validUntil": "2026-12-22"
+    },
+    {
+      "id": "steadfast-brewing-toronto-trivia",
+      "venueId": "steadfast-brewing-toronto",
+      "name": "Almost Jeopardy Trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "end": "21:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.steadfastbrewingco.com/events-calendar",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-10"
+    },
+    {
+      "id": "daft-brewing-kingston-trivia",
+      "venueId": "daft-brewing-kingston",
+      "name": "Wednesday General Trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "end": "21:30",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://daftbrewing.com/events/list/?tribe-bar-date=2026-12-01",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-09"
     }
   ],
   "hosts": [
