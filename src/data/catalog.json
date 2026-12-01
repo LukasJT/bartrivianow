@@ -7326,6 +7326,78 @@
       "website": "https://bingpottrivia.com/toronto-trivia/",
       "timezone": "America/Toronto",
       "locationEvidence": "https://geolocator.api.geo.ca/"
+    },
+    {
+      "id": "brasserie-dunham",
+      "name": "Brasserie Dunham",
+      "city": "Dunham",
+      "province": "QC",
+      "address": "3809 rue Principale",
+      "website": "https://www.brasseriedunham.com/",
+      "regions": [
+        "estrie"
+      ],
+      "timezone": "America/Montreal"
+    },
+    {
+      "id": "pub-principal",
+      "name": "Pub Principal",
+      "city": "Cowansville",
+      "province": "QC",
+      "address": "601 rue du Sud",
+      "website": "https://www.pubprincipal.ca/",
+      "regions": [
+        "estrie"
+      ],
+      "timezone": "America/Montreal"
+    },
+    {
+      "id": "microbrasserie-la-compagnie",
+      "name": "Microbrasserie La Compagnie",
+      "city": "Sept-Îles",
+      "province": "QC",
+      "address": "15 rue du Père-Divet",
+      "website": "https://ambq.ca/fr/microbrasserie/microbrasserie-la-compagnie-de-sept-iles",
+      "regions": [
+        "cotenord"
+      ],
+      "timezone": "America/Montreal"
+    },
+    {
+      "id": "microbrasserie-du-lievre",
+      "name": "Microbrasserie du Lièvre",
+      "city": "Mont-Laurier",
+      "province": "QC",
+      "address": "131 boulevard Albiny-Paquette",
+      "website": "https://www.microdulievre.com/contact",
+      "regions": [
+        "laurentides"
+      ],
+      "timezone": "America/Montreal"
+    },
+    {
+      "id": "bar-chez-martineau",
+      "name": "Bar Chez Martineau",
+      "city": "Maniwaki",
+      "province": "QC",
+      "address": "231 rue Commerciale",
+      "website": "https://www.ville.maniwaki.qc.ca/commercants/liste-des-entreprises",
+      "regions": [
+        "outaouais"
+      ],
+      "timezone": "America/Montreal"
+    },
+    {
+      "id": "pub-du-beaulieu",
+      "name": "Pub du BeauLieu",
+      "city": "Témiscouata-sur-le-Lac",
+      "province": "QC",
+      "address": "2448 rue Commerciale Sud",
+      "website": "https://blct.ca/",
+      "regions": [
+        "basstlaurent"
+      ],
+      "timezone": "America/Montreal"
     }
   ],
   "series": [
@@ -18327,6 +18399,117 @@
           }
         ]
       }
+    },
+    {
+      "id": "brasserie-dunham-trivia",
+      "venueId": "brasserie-dunham",
+      "name": "Soirée quiz",
+      "kind": "trivia",
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.quiztonic.ca/bars",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "days": [
+        1
+      ],
+      "hostId": "quiz-tonic"
+    },
+    {
+      "id": "pub-principal-trivia",
+      "venueId": "pub-principal",
+      "name": "Soirée quiz",
+      "kind": "trivia",
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.quiztonic.ca/bars",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "days": [
+        2
+      ],
+      "hostId": "quiz-tonic"
+    },
+    {
+      "id": "microbrasserie-la-compagnie-trivia",
+      "venueId": "microbrasserie-la-compagnie",
+      "name": "Soirée quiz",
+      "kind": "trivia",
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.quiztonic.ca/bars",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "days": [
+        2
+      ],
+      "hostId": "quiz-tonic"
+    },
+    {
+      "id": "microbrasserie-du-lievre-trivia",
+      "venueId": "microbrasserie-du-lievre",
+      "name": "Soirée quiz",
+      "kind": "trivia",
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.quiztonic.ca/bars",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "days": [
+        2
+      ],
+      "hostId": "quiz-tonic"
+    },
+    {
+      "id": "bar-chez-martineau-trivia",
+      "venueId": "bar-chez-martineau",
+      "name": "Soirée quiz",
+      "kind": "trivia",
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.quiztonic.ca/bars",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "days": [
+        3
+      ],
+      "hostId": "quiz-tonic"
+    },
+    {
+      "id": "pub-du-beaulieu-trivia",
+      "venueId": "pub-du-beaulieu",
+      "name": "Pub Quiz",
+      "kind": "trivia",
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://blct.ca/programmation/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-04",
+      "date": "2026-12-04"
     }
   ],
   "hosts": [
