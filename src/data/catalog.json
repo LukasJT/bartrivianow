@@ -8091,6 +8091,227 @@
         -97.144127
       ],
       "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=175+Carlton+Street+Winnipeg+Manitoba"
+    },
+    {
+      "id": "co-bedlam-pub",
+      "name": "Bedlam Pub",
+      "city": "Denver",
+      "province": "CO",
+      "address": "1516 Wazee St, Suite A",
+      "website": "https://www.bedlampub.com/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.75038,
+        -105.0006
+      ],
+      "locationEvidence": "https://maps.roadtrippers.com/us/denver-co/food-drink/bedlam-denver"
+    },
+    {
+      "id": "co-legends-of-aurora",
+      "name": "Legends of Aurora Sports Grill",
+      "city": "Aurora",
+      "province": "CO",
+      "address": "13690 E Iliff Ave",
+      "website": "https://thisisaclue.com/denver",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.674857,
+        -104.831583
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=13690+E+Iliff+Ave&city=Aurora&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "co-ingas-alpine-tavern",
+      "name": "Inga’s Alpine Tavern",
+      "city": "Glendale",
+      "province": "CO",
+      "address": "5151 Leetsdale Dr",
+      "website": "https://thisisaclue.com/denver",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.708709,
+        -104.929856
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=5151+Leetsdale+Dr&city=Glendale&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "co-the-radiator",
+      "name": "The Radiator",
+      "city": "Denver",
+      "province": "CO",
+      "address": "2139 W 44th Ave",
+      "website": "https://thisisaclue.com/denver",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.776614,
+        -105.012833
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=2139+W+44th+Ave&city=Denver&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "co-waldschanke",
+      "name": "Waldschänke Cider + Coffee",
+      "city": "Denver",
+      "province": "CO",
+      "address": "4100 Jason St",
+      "website": "https://thisisaclue.com/denver",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.773031,
+        -104.99933
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=4100+Jason+St&city=Denver&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "co-painted-rino",
+      "name": "Painted RiNo Kitchen + Bar",
+      "city": "Denver",
+      "province": "CO",
+      "address": "3601 Brighton Blvd",
+      "website": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.771327,
+        -104.977646
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=3601+Brighton+Blvd&city=Denver&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "co-malones-clubhouse",
+      "name": "Malone’s Clubhouse Grill",
+      "city": "Arvada",
+      "province": "CO",
+      "address": "14455 W 64th Ave",
+      "website": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.812556,
+        -105.160986
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=14455+W+64th+Ave&city=Arvada&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "co-freedom-street-social",
+      "name": "Freedom Street Social",
+      "city": "Arvada",
+      "province": "CO",
+      "address": "15177 Candelas Pkwy",
+      "website": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.859966,
+        -105.168382
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=15177+Candelas+Pkwy&city=Arvada&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "co-the-varsity-inn",
+      "name": "The Varsity Inn",
+      "city": "Centennial",
+      "province": "CO",
+      "address": "7500 S University Blvd",
+      "website": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.580587,
+        -104.96027
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=7500+S+University+Blvd&city=Centennial&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "co-wymans-no-5",
+      "name": "Wyman’s No. 5",
+      "city": "Denver",
+      "province": "CO",
+      "address": "2033 E 13th Ave",
+      "website": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.736876,
+        -104.963053
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=2033+E+13th+Ave&city=Denver&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "co-gregs-kitchen-taphouse",
+      "name": "Greg’s Kitchen & Taphouse",
+      "city": "Denver",
+      "province": "CO",
+      "address": "4433 W 29th Ave",
+      "website": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.758553,
+        -105.04446
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=4433+W+29th+Ave&city=Denver&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "co-noonans",
+      "name": "Noonan’s Sports Bar & Grill",
+      "city": "Aurora",
+      "province": "CO",
+      "address": "13521 E Iliff Ave",
+      "website": "https://www.noonanssportsbar.com/event/thursdays-trivia-and-sliders/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.674995,
+        -104.833206
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=13521+E+Iliff+Ave&city=Aurora&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "co-hayters",
+      "name": "Hayter’s & Co.",
+      "city": "Denver",
+      "province": "CO",
+      "address": "1920 Blake St",
+      "website": "https://www.haytersandco.com/trivia",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.75353,
+        -104.995181
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=1920+Blake+St&city=Denver&state=CO&benchmark=Public_AR_Current&format=json"
     }
   ],
   "series": [
@@ -21418,6 +21639,251 @@
         "checked": "2026-12-01"
       },
       "validUntil": "2026-12-09"
+    },
+    {
+      "id": "co-bedlam-pub-trivia",
+      "venueId": "co-bedlam-pub",
+      "name": "Trivia Night",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thisisaclue.com/denver",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21",
+      "hostId": "this-is-a-clue"
+    },
+    {
+      "id": "co-legends-of-aurora-trivia",
+      "venueId": "co-legends-of-aurora",
+      "name": "Trivia Night",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thisisaclue.com/denver",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21",
+      "hostId": "this-is-a-clue"
+    },
+    {
+      "id": "co-ingas-alpine-tavern-trivia",
+      "venueId": "co-ingas-alpine-tavern",
+      "name": "Trivia Night",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thisisaclue.com/denver",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21",
+      "hostId": "this-is-a-clue"
+    },
+    {
+      "id": "co-the-radiator-trivia",
+      "venueId": "co-the-radiator",
+      "name": "Trivia Night",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thisisaclue.com/denver",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21",
+      "hostId": "this-is-a-clue"
+    },
+    {
+      "id": "co-waldschanke-trivia",
+      "venueId": "co-waldschanke",
+      "name": "Trivia Night",
+      "days": [
+        4
+      ],
+      "time": "18:30",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thisisaclue.com/denver",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21",
+      "hostId": "this-is-a-clue"
+    },
+    {
+      "id": "co-painted-rino-trivia",
+      "venueId": "co-painted-rino",
+      "name": "Trivia Night",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21",
+      "hostId": "not-rocket-science-trivia"
+    },
+    {
+      "id": "co-malones-clubhouse-trivia",
+      "venueId": "co-malones-clubhouse",
+      "name": "Trivia Night",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21",
+      "hostId": "not-rocket-science-trivia"
+    },
+    {
+      "id": "co-freedom-street-social-trivia",
+      "venueId": "co-freedom-street-social",
+      "name": "Trivia Night",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21",
+      "hostId": "not-rocket-science-trivia"
+    },
+    {
+      "id": "co-the-varsity-inn-trivia",
+      "venueId": "co-the-varsity-inn",
+      "name": "Trivia Night",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21",
+      "hostId": "not-rocket-science-trivia"
+    },
+    {
+      "id": "co-wymans-no-5-trivia",
+      "venueId": "co-wymans-no-5",
+      "name": "Trivia Night",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21",
+      "hostId": "not-rocket-science-trivia"
+    },
+    {
+      "id": "co-gregs-kitchen-taphouse-trivia",
+      "venueId": "co-gregs-kitchen-taphouse",
+      "name": "Trivia Night",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21",
+      "hostId": "not-rocket-science-trivia"
+    },
+    {
+      "id": "co-noonans-trivia",
+      "venueId": "co-noonans",
+      "name": "Trivia Night",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.noonanssportsbar.com/event/thursdays-trivia-and-sliders/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "co-hayters-trivia",
+      "venueId": "co-hayters",
+      "name": "Trivia Night",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.haytersandco.com/trivia",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21"
     }
   ],
   "hosts": [
@@ -21542,6 +22008,16 @@
       "id": "proper-pub-quiz",
       "name": "The Proper Pub Quiz",
       "website": "https://properpubquiz.ca/"
+    },
+    {
+      "id": "not-rocket-science-trivia",
+      "name": "Not Rocket Science Trivia",
+      "website": "https://www.notrocketsciencetrivia.com/denver-trivia-night"
+    },
+    {
+      "id": "this-is-a-clue",
+      "name": "This Is A Clue",
+      "website": "https://thisisaclue.com/denver"
     }
   ],
   "exceptions": [
