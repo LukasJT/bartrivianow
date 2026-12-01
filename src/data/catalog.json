@@ -8327,7 +8327,8 @@
         45.328573,
         -79.214332
       ],
-      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=12+John+Street%2C+Huntsville%2C+ON%2C+Canada&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=12+John+Street%2C+Huntsville%2C+ON%2C+Canada&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2",
+      "timezone": "America/Toronto"
     },
     {
       "id": "quayles-brewery",
@@ -8343,7 +8344,8 @@
         44.651974,
         -79.579291
       ],
-      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=4567+Line+12+North+Oro-Medonte+Ontario"
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=4567+Line+12+North+Oro-Medonte+Ontario",
+      "timezone": "America/Toronto"
     },
     {
       "id": "kilter-brewing-winnipeg",
@@ -8376,7 +8378,8 @@
         46.812355,
         -71.238592
       ],
-      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=350+rue+Saint-Vallier+Ouest%2C+Qu%C3%A9bec%2C+QC%2C+Canada&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=350+rue+Saint-Vallier+Ouest%2C+Qu%C3%A9bec%2C+QC%2C+Canada&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2",
+      "timezone": "America/Montreal"
     },
     {
       "id": "lobeva",
@@ -8388,12 +8391,12 @@
       "regions": [
         "montreal"
       ],
-      "neighborhood": "Pointe-aux-Trembles",
       "point": [
         45.639673,
         -73.490087
       ],
-      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=12020+rue+Notre-Dame+Est%2C+Montr%C3%A9al%2C+QC%2C+Canada&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=12020+rue+Notre-Dame+Est%2C+Montr%C3%A9al%2C+QC%2C+Canada&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2",
+      "timezone": "America/Montreal"
     },
     {
       "id": "co-denver-beer-company-lowry",
@@ -8445,6 +8448,23 @@
         -104.973528
       ],
       "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/address?street=2425+S+Downing+St&city=Denver&state=CO&benchmark=Public_AR_Current&format=json"
+    },
+    {
+      "id": "co-lowry-beer-garden",
+      "name": "Lowry Beer Garden",
+      "city": "Denver",
+      "province": "CO",
+      "address": "7577 E Academy Blvd",
+      "website": "https://www.lowrybeergarden.com/events/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.720224,
+        -104.89701
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=7577+E+Academy+Blvd%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
     }
   ],
   "series": [
@@ -22237,6 +22257,56 @@
       "validUntil": "2026-12-02",
       "date": "2026-12-02",
       "hostId": "denver-trivia-league"
+    },
+    {
+      "id": "co-lowry-beer-garden-trivia",
+      "venueId": "co-lowry-beer-garden",
+      "name": "Geeks Who Drink Trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "geeks-who-drink",
+      "evidence": {
+        "url": "https://www.lowrybeergarden.com/events/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "interlake-brewing-gimli-general-trivia-dec-3",
+      "venueId": "interlake-brewing-gimli",
+      "name": "Trivia Night",
+      "days": [],
+      "time": "17:00",
+      "end": "19:00",
+      "date": "2026-12-03",
+      "kind": "trivia",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.interlakebrewing.com/events",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-03",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-01",
+        "sourceUrl": "https://www.interlakebrewing.com/events",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "team",
+            "amountCents": 1000
+          }
+        ]
+      }
     }
   ],
   "hosts": [
