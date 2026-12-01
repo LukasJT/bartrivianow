@@ -9452,6 +9452,40 @@
         -104.898462
       ],
       "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=7667+East+Iliff+Avenue%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "banter-brewing-brooklin",
+      "name": "Banter & Co. Brewing",
+      "city": "Whitby",
+      "province": "ON",
+      "address": "66 Baldwin Street",
+      "website": "https://www.banterandcompany.com/",
+      "regions": [
+        "gta"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        43.957972,
+        -78.960751
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=66+Baldwin+Street%2C+Whitby%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "boston-pizza-cobourg",
+      "name": "Boston Pizza – Cobourg",
+      "city": "Cobourg",
+      "province": "ON",
+      "address": "1111 Elgin Street West",
+      "website": "https://bostonpizza.com/en/locations/cobourg.html",
+      "regions": [
+        "northumberland"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        43.970261,
+        -78.20041
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1111+Elgin+Street+West%2C+Cobourg%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
     }
   ],
   "series": [
@@ -13981,9 +14015,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://royalcitybrew.ca/pages/events",
-        "checked": "2026-11-17"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2026-12-16",
       "monthWeeks": [
         1,
         2,
@@ -24506,6 +24540,77 @@
       "validUntil": "2026-12-15",
       "end": "20:30",
       "date": "2026-12-15"
+    },
+    {
+      "id": "banter-brewing-brooklin-trivia-weekly",
+      "venueId": "banter-brewing-brooklin",
+      "name": "Trivia Tuesday",
+      "time": "19:00",
+      "days": [
+        2
+      ],
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.banterandcompany.com/events/mfm3ajrckbff7tj-ss4ta-xrkra-k6jy6-abbla-pkya5-s3skb-drbl6-99nzg-lknlp-3le2c-lzsfd-5apy9-b2df7-t9zxl",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "boston-pizza-cobourg-trivia-2026-12-09",
+      "venueId": "boston-pizza-cobourg",
+      "name": "Christmas Movies Trivia",
+      "time": "19:30",
+      "days": [],
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/christmas-movies-trivia-night-boston-pizza-cobourg-tickets-2003896208503",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-09",
+      "date": "2026-12-09",
+      "end": "21:30"
+    },
+    {
+      "id": "the-still-trivia-2026-12-16",
+      "venueId": "the-still",
+      "name": "Trivia Night",
+      "time": "20:00",
+      "days": [],
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thestillbar.ca/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-16",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "royal-city-guelph-trivia-2026-12-30",
+      "venueId": "royal-city-guelph",
+      "name": "Trivia with Ed & Ed",
+      "time": "19:00",
+      "days": [],
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://royalcitybrew.ca/pages/events",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-30",
+      "date": "2026-12-30",
+      "end": "21:00"
     }
   ],
   "hosts": [
