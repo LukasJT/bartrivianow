@@ -1,4 +1,5 @@
 export const zones = {
+ 'quebec-city': ['Québec City','Québec',46.8139,-71.2080],
  denver: ['Denver & Front Range','Denver et Front Range',39.7392,-104.9903],
  dufferin: ['Dufferin County','Comté de Dufferin',44.078,-80.205],
  winnipeg: ["Winnipeg area","Région de Winnipeg",49.895,-97.138],
