@@ -1,4 +1,7 @@
 export const zones = {
+ winnipeg: ["Winnipeg area","Région de Winnipeg",49.895,-97.138],
+ interlake: ["Interlake","Interlake",50.631,-96.989],
+ muskoka: ["Muskoka","Muskoka",45.041,-79.313],
  "centre-du-quebec": ["Centre-du-Québec","Centre-du-Québec",45.883,-72.485],
  monteregie: ["Montérégie","Montérégie",45.259,-74.129],
  gta: ['Toronto & GTA','Toronto et RGT',43.6532,-79.3832],

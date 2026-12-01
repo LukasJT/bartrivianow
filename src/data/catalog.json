@@ -7337,7 +7337,12 @@
       "regions": [
         "estrie"
       ],
-      "timezone": "America/Montreal"
+      "timezone": "America/Montreal",
+      "point": [
+        45.130561,
+        -72.800676
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=3809+rue+Principale+Dunham+Quebec"
     },
     {
       "id": "pub-principal",
@@ -7349,7 +7354,12 @@
       "regions": [
         "estrie"
       ],
-      "timezone": "America/Montreal"
+      "timezone": "America/Montreal",
+      "point": [
+        45.20264,
+        -72.7473
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=601+rue+du+Sud+Cowansville+Quebec"
     },
     {
       "id": "microbrasserie-la-compagnie",
@@ -7361,7 +7371,12 @@
       "regions": [
         "cotenord"
       ],
-      "timezone": "America/Montreal"
+      "timezone": "America/Montreal",
+      "point": [
+        50.206875,
+        -66.387972
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=15+rue+du+P%C3%A8re-Divet+Sept-%C3%8Eles+Quebec"
     },
     {
       "id": "microbrasserie-du-lievre",
@@ -7373,7 +7388,12 @@
       "regions": [
         "laurentides"
       ],
-      "timezone": "America/Montreal"
+      "timezone": "America/Montreal",
+      "point": [
+        46.549094,
+        -75.511576
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=131+boulevard+Albiny-Paquette+Mont-Laurier+Quebec"
     },
     {
       "id": "bar-chez-martineau",
@@ -7385,7 +7405,12 @@
       "regions": [
         "outaouais"
       ],
-      "timezone": "America/Montreal"
+      "timezone": "America/Montreal",
+      "point": [
+        46.375079,
+        -75.976555
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=231+rue+Commerciale+Maniwaki+Quebec"
     },
     {
       "id": "pub-du-beaulieu",
@@ -7397,7 +7422,12 @@
       "regions": [
         "basstlaurent"
       ],
-      "timezone": "America/Montreal"
+      "timezone": "America/Montreal",
+      "point": [
+        47.612494,
+        -68.791615
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=2448+rue+Commerciale+Sud+T%C3%A9miscouata-sur-le-Lac+Quebec"
     },
     {
       "id": "joker-pub-drummondville",
@@ -7409,7 +7439,12 @@
       "regions": [
         "centre-du-quebec"
       ],
-      "timezone": "America/Montreal"
+      "timezone": "America/Montreal",
+      "point": [
+        45.885897,
+        -72.490133
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=185+rue+Heriot+Drummondville+Quebec"
     },
     {
       "id": "joker-pub-valleyfield",
@@ -7421,7 +7456,97 @@
       "regions": [
         "monteregie"
       ],
-      "timezone": "America/Montreal"
+      "timezone": "America/Montreal",
+      "point": [
+        45.255425,
+        -74.13147
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=24+rue+Nicholson+Salaberry-de-Valleyfield+Quebec"
+    },
+    {
+      "id": "across-the-board-winnipeg",
+      "name": "Across the Board Game Café",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "211 Bannatyne Avenue",
+      "website": "https://acrosstheboardcafe.com/event/holiday-trivia-night-2/",
+      "regions": [
+        "winnipeg"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        49.897851,
+        -97.138963
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=211+Bannatyne+Avenue+Winnipeg+Manitoba"
+    },
+    {
+      "id": "interlake-brewing-gimli",
+      "name": "Interlake Brewing Co.",
+      "city": "Gimli",
+      "province": "MB",
+      "address": "72 1st Avenue",
+      "website": "https://www.interlakebrewing.com/events",
+      "regions": [
+        "interlake"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        50.6328853,
+        -96.9860081
+      ],
+      "locationEvidence": "https://www.gimli.ca/p/business-directory"
+    },
+    {
+      "id": "old-mill-house-pub-creemore",
+      "name": "The Old Mill House Pub",
+      "city": "Creemore",
+      "province": "ON",
+      "address": "141 Mill Street",
+      "website": "https://www.theoldmillhousepub.com/",
+      "regions": [
+        "simcoe"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        44.3252,
+        -80.10556
+      ],
+      "locationEvidence": "https://www.openstreetmap.org/node/3129537520"
+    },
+    {
+      "id": "landing-at-bass-lake",
+      "name": "The Landing at Bass Lake",
+      "city": "Muskoka Lakes",
+      "province": "ON",
+      "address": "4700 Muskoka District Road 169",
+      "website": "https://insightsocialevents.com/",
+      "regions": [
+        "muskoka"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        45.120472,
+        -79.707609
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=4700+Muskoka+Road+169+Muskoka+Lakes+Ontario"
+    },
+    {
+      "id": "something-in-the-water-kingston",
+      "name": "Something in the Water Brewing Co.",
+      "city": "Kingston",
+      "province": "ON",
+      "address": "275 Princess Street",
+      "website": "https://www.visitkingston.ca/events/trivia-tuesday/",
+      "regions": [
+        "kingston"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        44.232466,
+        -76.488218
+      ],
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=275+Princess+Street+Kingston+Ontario"
     }
   ],
   "series": [
@@ -18573,6 +18698,94 @@
         "checked": "2026-12-01"
       },
       "validUntil": "2026-12-16"
+    },
+    {
+      "id": "across-the-board-winnipeg-trivia",
+      "venueId": "across-the-board-winnipeg",
+      "name": "Holiday Trivia Night",
+      "days": [],
+      "kind": "trivia",
+      "time": "19:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://acrosstheboardcafe.com/event/holiday-trivia-night-2/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-15",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "interlake-brewing-gimli-trivia",
+      "venueId": "interlake-brewing-gimli",
+      "name": "Christmas Movie Trivia",
+      "days": [],
+      "kind": "trivia",
+      "time": "18:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.interlakebrewing.com/events",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-19",
+      "date": "2026-12-19"
+    },
+    {
+      "id": "old-mill-house-pub-creemore-trivia",
+      "venueId": "old-mill-house-pub-creemore",
+      "name": "Trivia Night",
+      "days": [
+        2
+      ],
+      "kind": "trivia",
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.theoldmillhousepub.com/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "landing-at-bass-lake-trivia",
+      "venueId": "landing-at-bass-lake",
+      "name": "Trivia Night",
+      "days": [
+        4
+      ],
+      "kind": "trivia",
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://insightsocialevents.com/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "something-in-the-water-kingston-trivia",
+      "venueId": "something-in-the-water-kingston",
+      "name": "Trivia Tuesdays",
+      "days": [
+        2
+      ],
+      "kind": "trivia",
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.visitkingston.ca/events/trivia-tuesday/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31"
     }
   ],
   "hosts": [
