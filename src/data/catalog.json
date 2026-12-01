@@ -7398,6 +7398,30 @@
         "basstlaurent"
       ],
       "timezone": "America/Montreal"
+    },
+    {
+      "id": "joker-pub-drummondville",
+      "name": "Le Joker Pub Ludique",
+      "city": "Drummondville",
+      "province": "QC",
+      "address": "185 rue Heriot",
+      "website": "https://www.jokerpub.ca/drummondville/quiz/",
+      "regions": [
+        "centre-du-quebec"
+      ],
+      "timezone": "America/Montreal"
+    },
+    {
+      "id": "joker-pub-valleyfield",
+      "name": "Le Joker Pub Ludique",
+      "city": "Salaberry-de-Valleyfield",
+      "province": "QC",
+      "address": "24 rue Nicholson",
+      "website": "https://www.jokerpub.ca/valleyfield/quiz/",
+      "regions": [
+        "monteregie"
+      ],
+      "timezone": "America/Montreal"
     }
   ],
   "series": [
@@ -18511,6 +18535,44 @@
       "validUntil": "2026-12-04",
       "date": "2026-12-04",
       "days": []
+    },
+    {
+      "id": "joker-pub-drummondville-trivia",
+      "venueId": "joker-pub-drummondville",
+      "name": "Saison Quiz",
+      "days": [
+        3
+      ],
+      "kind": "trivia",
+      "time": "19:00",
+      "fee": "paid",
+      "prize": "other",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://www.jokerpub.ca/drummondville/quiz/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "joker-pub-valleyfield-trivia",
+      "venueId": "joker-pub-valleyfield",
+      "name": "Saison Quiz",
+      "days": [
+        3
+      ],
+      "kind": "trivia",
+      "time": "19:00",
+      "fee": "paid",
+      "prize": "other",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://www.jokerpub.ca/valleyfield/quiz/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-16"
     }
   ],
   "hosts": [

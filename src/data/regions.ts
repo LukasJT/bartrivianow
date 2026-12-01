@@ -1,4 +1,6 @@
 export const zones = {
+ "centre-du-quebec": ["Centre-du-Québec","Centre-du-Québec",45.883,-72.485],
+ monteregie: ["Montérégie","Montérégie",45.259,-74.129],
  gta: ['Toronto & GTA','Toronto et RGT',43.6532,-79.3832],
  horseshoe: ['Golden Horseshoe','Golden Horseshoe',43.256,-79.870],
  waterloo: ['Waterloo Region','Région de Waterloo',43.450,-80.490],
