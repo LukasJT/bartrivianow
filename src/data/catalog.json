@@ -8721,6 +8721,57 @@
         -105.039524
       ],
       "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1625+Perry+St%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "la-souche-limoilou",
+      "name": "La Souche – Pub de Limoilou",
+      "city": "Québec",
+      "province": "QC",
+      "address": "801 chemin de la Canardière",
+      "website": "https://lasouche.ca/pub/limoilou/",
+      "regions": [
+        "quebec-city"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        46.828761,
+        -71.225859
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=801+chemin+de+la+Canardi%C3%A8re%2C+Qu%C3%A9bec%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "ninkasi-quebec",
+      "name": "Ninkasi Bar & Bistro",
+      "city": "Québec",
+      "province": "QC",
+      "address": "811 rue Saint-Jean",
+      "website": "https://laninkasi.ca/",
+      "regions": [
+        "quebec-city"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        46.81123,
+        -71.216945
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=811+rue+Saint-Jean%2C+Qu%C3%A9bec%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "la-korrigane-quebec",
+      "name": "La Korrigane – Brasserie artisanale",
+      "city": "Québec",
+      "province": "QC",
+      "address": "380 rue Dorchester",
+      "website": "https://www.korrigane.ca/",
+      "regions": [
+        "quebec-city"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        46.813741,
+        -71.227107
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=380+rue+Dorchester%2C+Qu%C3%A9bec%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
     }
   ],
   "series": [
@@ -22900,6 +22951,60 @@
         "checked": "2026-12-01"
       },
       "validUntil": "2026-12-15"
+    },
+    {
+      "id": "la-souche-limoilou-trivia",
+      "venueId": "la-souche-limoilou",
+      "name": "Lundis Quiz",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://lasouche.ca/promos-evenements/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "ninkasi-quebec-trivia",
+      "venueId": "ninkasi-quebec",
+      "name": "Pub Quiz",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://laninkasi.ca/evenement/pub-quiz-2-2/2026-12-14/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-14",
+      "end": "21:30"
+    },
+    {
+      "id": "la-korrigane-quebec-trivia",
+      "venueId": "la-korrigane-quebec",
+      "name": "Korrection – Quiz de la Korrigane",
+      "days": [],
+      "time": "19:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.korrigane.ca/event-details/korrection-quiz-de-la-korrigane-2026-12-08-19-00",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-08",
+      "date": "2026-12-08"
     }
   ],
   "hosts": [
