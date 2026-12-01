@@ -8636,6 +8636,91 @@
         -104.940903
       ],
       "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=833+Colorado+Blvd%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "co-green-mountain-beer-company",
+      "name": "Green Mountain Beer Company",
+      "city": "Lakewood",
+      "province": "CO",
+      "address": "2585 S Lewis Way",
+      "website": "https://www.greenmountainbeercompany.com/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.669318,
+        -105.113672
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2585+S+Lewis+Way%2C+Lakewood%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "co-cerebral-brewing-congress-park",
+      "name": "Cerebral Brewing – Congress Park",
+      "city": "Denver",
+      "province": "CO",
+      "address": "1477 Monroe St",
+      "website": "https://cerebralbrewing.com/visit/congress-park",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.739712,
+        -104.945399
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1477+Monroe+St%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "co-cerebral-brewing-west-highland",
+      "name": "Cerebral Brewing – West Highland",
+      "city": "Denver",
+      "province": "CO",
+      "address": "3257 Lowell Blvd",
+      "website": "https://cerebralbrewing.com/visit/west-highland",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.763085,
+        -105.03478
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3257+Lowell+Blvd%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "co-station-26-brewing",
+      "name": "Station 26 Brewing Co.",
+      "city": "Denver",
+      "province": "CO",
+      "address": "7045 E 38th Ave",
+      "website": "https://www.station26brewing.co/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.769516,
+        -104.905905
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=7045+E+38th+Ave%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "co-odell-brewing-sloans-lake",
+      "name": "Odell Brewing – Sloan’s Lake Brewhouse",
+      "city": "Denver",
+      "province": "CO",
+      "address": "1625 Perry St",
+      "website": "https://www.odellbrewing.com/locations/sloans-lake-brewhouse/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.743273,
+        -105.039524
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1625+Perry+St%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
     }
   ],
   "series": [
@@ -22234,7 +22319,7 @@
     {
       "id": "quayles-brewery-trivia-2026-12-03",
       "venueId": "quayles-brewery",
-      "name": "Big Dumb Face Trivia",
+      "name": "Christmas Movies Trivia",
       "days": [],
       "time": "18:15",
       "kind": "trivia",
@@ -22703,6 +22788,118 @@
       "validUntil": "2026-12-31",
       "end": "21:00",
       "hostId": "geeks-who-drink"
+    },
+    {
+      "id": "co-green-mountain-beer-company-trivia",
+      "venueId": "co-green-mountain-beer-company",
+      "name": "Live Trivia",
+      "days": [
+        1
+      ],
+      "time": "18:30",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.greenmountainbeercompany.com/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "co-cerebral-brewing-congress-park-trivia",
+      "venueId": "co-cerebral-brewing-congress-park",
+      "name": "Nerding Out Trivia",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://cerebralbrewing.com/program/nerding-out",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "teamMax": 8
+    },
+    {
+      "id": "co-cerebral-brewing-west-highland-trivia",
+      "venueId": "co-cerebral-brewing-west-highland",
+      "name": "Nerding Out Trivia",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://cerebralbrewing.com/program/nerding-out",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "teamMax": 8
+    },
+    {
+      "id": "co-station-26-brewing-trivia",
+      "venueId": "co-station-26-brewing",
+      "name": "Geeks Who Drink Trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.station26brewing.co/events/geeks-who-drink",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "hostId": "geeks-who-drink"
+    },
+    {
+      "id": "co-odell-brewing-sloans-lake-trivia",
+      "venueId": "co-odell-brewing-sloans-lake",
+      "name": "Trivia Night",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.com/e/trivia-night-odell-sloans-lake-tickets-1988426292568",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "brewery-bay-orillia-trivia-2026-12-15",
+      "venueId": "brewery-bay-orillia",
+      "name": "Big Dumb Face Trivia",
+      "days": [],
+      "time": "19:30",
+      "end": "21:30",
+      "date": "2026-12-15",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "big-dumb-face",
+      "evidence": {
+        "url": "https://www.brewerybay.ca/events",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-15"
     }
   ],
   "hosts": [
