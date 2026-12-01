@@ -7490,7 +7490,12 @@
       "regions": [
         "interlake"
       ],
-      "timezone": "America/Winnipeg"
+      "timezone": "America/Winnipeg",
+      "point": [
+        50.6328853,
+        -96.9860081
+      ],
+      "locationEvidence": "https://www.gimli.ca/p/business-directory"
     },
     {
       "id": "old-mill-house-pub-creemore",
@@ -7502,7 +7507,12 @@
       "regions": [
         "simcoe"
       ],
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "point": [
+        44.3252,
+        -80.10556
+      ],
+      "locationEvidence": "https://www.openstreetmap.org/node/3129537520"
     },
     {
       "id": "landing-at-bass-lake",
