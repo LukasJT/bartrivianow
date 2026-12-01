@@ -1,4 +1,5 @@
 export const zones = {
+ bruce: ['Bruce County','Comté de Bruce',44.176,-81.63],
  westman: ['Brandon & Westman','Brandon et ouest du Manitoba',49.848,-99.95],
  steinbach: ['Steinbach area','Région de Steinbach',49.525,-96.684],
  'magdalen-islands': ['Magdalen Islands','Îles de la Madeleine',47.378,-61.87],

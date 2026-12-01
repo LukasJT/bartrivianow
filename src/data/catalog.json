@@ -8993,6 +8993,159 @@
         -61.859873
       ],
       "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=143+chemin+Principal%2C+Cap-aux-Meules%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "co-black-sky-brewery",
+      "name": "Black Sky Brewery",
+      "city": "Denver",
+      "province": "CO",
+      "address": "490 Santa Fe Drive",
+      "website": "https://blackskydenver.com/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.723941,
+        -104.998281
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=490+Santa+Fe+Drive%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "co-fiction-beer-company",
+      "name": "Fiction Beer Company",
+      "city": "Denver",
+      "province": "CO",
+      "address": "7101 East Colfax Avenue",
+      "website": "https://fictionbeer.com/events",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.740317,
+        -104.905655
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=7101+East+Colfax+Avenue%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "co-improper-city",
+      "name": "Improper City",
+      "city": "Denver",
+      "province": "CO",
+      "address": "3201 Walnut Street",
+      "website": "https://www.impropercity.com/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.765431,
+        -104.978627
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3201+Walnut+Street%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "co-denver-beer-olde-town-arvada",
+      "name": "Denver Beer Co. – Olde Town Arvada",
+      "city": "Arvada",
+      "province": "CO",
+      "address": "5768 Olde Wadsworth Boulevard",
+      "website": "https://denverbeerco.com/taprooms/olde-town-arvada/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.801411,
+        -105.080991
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=5768+Olde+Wadsworth+Boulevard%2C+Arvada%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "co-littleton-brewing-company",
+      "name": "Littleton Brewing Company",
+      "city": "Littleton",
+      "province": "CO",
+      "address": "1201 West Littleton Boulevard",
+      "website": "https://www.littletonbrewco.com/events",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.613518,
+        -105.002059
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1201+West+Littleton+Boulevard%2C+Littleton%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "co-comet-brews",
+      "name": "Comet Brews",
+      "city": "Littleton",
+      "province": "CO",
+      "address": "5642 South Sycamore Street",
+      "website": "https://cometbrews.com/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.614511,
+        -105.014688
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=5642+South+Sycamore+Street%2C+Littleton%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "kincardine-legion",
+      "name": "Kincardine Legion Branch 183",
+      "city": "Kincardine",
+      "province": "ON",
+      "address": "219 Lambton Street",
+      "website": "https://kincardinelegion.com/",
+      "regions": [
+        "bruce"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        44.179008,
+        -81.637339
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=219+Lambton+Street%2C+Kincardine%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "le-zaricot-saint-hyacinthe",
+      "name": "Le Zaricot",
+      "city": "Saint-Hyacinthe",
+      "province": "QC",
+      "address": "1460 rue des Cascades",
+      "website": "https://www.lezaricot.com/",
+      "regions": [
+        "monteregie"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.625048,
+        -72.945555
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1460+rue+des+Cascades%2C+Saint-Hyacinthe%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "smittys-winnipeg-regent",
+      "name": "Smitty’s Restaurant & Lounge – Winnipeg Regent",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "1512 Regent Avenue West",
+      "website": "https://smittysmb.ca/locations/regent/",
+      "regions": [
+        "winnipeg"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        49.895648,
+        -97.055849
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1512+Regent+Avenue+West%2C+Winnipeg%2C+MB&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
     }
   ],
   "series": [
@@ -23503,6 +23656,190 @@
           }
         ]
       }
+    },
+    {
+      "id": "co-black-sky-brewery-trivia",
+      "venueId": "co-black-sky-brewery",
+      "name": "Tuesday Trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://blackskydenver.com/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "co-fiction-beer-company-trivia",
+      "venueId": "co-fiction-beer-company",
+      "name": "Trivia Night",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://fictionbeer.com/events",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-17",
+      "end": "21:30"
+    },
+    {
+      "id": "co-improper-city-trivia",
+      "venueId": "co-improper-city",
+      "name": "Trivia Night",
+      "days": [
+        1
+      ],
+      "time": "18:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.com/o/improper-city-34744086983",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "co-improper-city-trivia-2026-12-22",
+      "venueId": "co-improper-city",
+      "name": "Harry Potter Trivia Night",
+      "days": [],
+      "time": "18:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.com/o/improper-city-34744086983",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-22",
+      "date": "2026-12-22"
+    },
+    {
+      "id": "co-denver-beer-olde-town-arvada-trivia",
+      "venueId": "co-denver-beer-olde-town-arvada",
+      "name": "Geeks Who Drink Trivia",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://denverbeerco.com/events/geeks-who-drink-trivia-at-arvada-7/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-17",
+      "end": "22:00",
+      "hostId": "geeks-who-drink"
+    },
+    {
+      "id": "co-littleton-brewing-company-trivia",
+      "venueId": "co-littleton-brewing-company",
+      "name": "Blitz Trivia",
+      "days": [
+        3
+      ],
+      "time": "18:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.littletonbrewco.com/events",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-23"
+    },
+    {
+      "id": "co-comet-brews-trivia",
+      "venueId": "co-comet-brews",
+      "name": "Trivia Night",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://cometbrews.com/events-calendar/list/?tribe-bar-date=2026-10-01",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-17",
+      "end": "21:00",
+      "hostId": "denver-trivia-league"
+    },
+    {
+      "id": "kincardine-legion-trivia-2026-12-04",
+      "venueId": "kincardine-legion",
+      "name": "December Trivia Night",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://kincardinelegion.com/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-04",
+      "date": "2026-12-04"
+    },
+    {
+      "id": "le-zaricot-saint-hyacinthe-trivia",
+      "venueId": "le-zaricot-saint-hyacinthe",
+      "name": "Lundi Pub Quiz Québec",
+      "days": [
+        1
+      ],
+      "time": "19:30",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://poudingchomeur.com/evenement/lundi-pub-quiz-quebec-2026-12-07",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21",
+      "hostId": "pub-quiz-quebec"
+    },
+    {
+      "id": "smittys-winnipeg-regent-trivia-2026-12-12",
+      "venueId": "smittys-winnipeg-regent",
+      "name": "The Proper Pub Quiz",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-smittys-regent-free-trivia-night-tickets-1990233241200",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-12",
+      "date": "2026-12-12",
+      "hostId": "proper-pub-quiz"
     }
   ],
   "hosts": [
