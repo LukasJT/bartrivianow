@@ -9401,6 +9401,57 @@
         -77.789228
       ],
       "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=888+3e+Avenue%2C+Val-d%27Or%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "co-black-shirt-brewing",
+      "name": "Black Shirt Brewing Co.",
+      "city": "Denver",
+      "province": "CO",
+      "address": "3719 Walnut Street",
+      "website": "https://blackshirtbrewingco.com/denver-black-shirt-brewing-co-events",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.769857,
+        -104.972961
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3719+Walnut+Street%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "co-odell-five-points",
+      "name": "Odell Brewing Co. – Five Points",
+      "city": "Denver",
+      "province": "CO",
+      "address": "2945 Larimer Street",
+      "website": "https://www.odellbrewing.com/events/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.762148,
+        -104.980945
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2945+Larimer+Street%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "co-comrade-brewing",
+      "name": "Comrade Brewing Company",
+      "city": "Denver",
+      "province": "CO",
+      "address": "7667 East Iliff Avenue",
+      "website": "https://comradebrewing.com/",
+      "regions": [
+        "denver"
+      ],
+      "timezone": "America/Denver",
+      "point": [
+        39.675762,
+        -104.898462
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=7667+East+Iliff+Avenue%2C+Denver%2C+CO&countryCode=USA&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
     }
   ],
   "series": [
@@ -24400,6 +24451,61 @@
       },
       "validUntil": "2026-12-09",
       "date": "2026-12-09"
+    },
+    {
+      "id": "co-black-shirt-brewing-trivia",
+      "venueId": "co-black-shirt-brewing",
+      "name": "Jeopardy! Bar League",
+      "time": "18:30",
+      "days": [
+        4
+      ],
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://blackshirtbrewingco.com/denver-black-shirt-brewing-co-events",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "end": "21:00"
+    },
+    {
+      "id": "co-odell-five-points-trivia",
+      "venueId": "co-odell-five-points",
+      "name": "Trivia Night",
+      "time": "19:00",
+      "days": [
+        2
+      ],
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.odellbrewing.com/events/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "co-comrade-brewing-trivia",
+      "venueId": "co-comrade-brewing",
+      "name": "Trivia Night",
+      "time": "18:30",
+      "days": [],
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://comradebrewing.com/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-15",
+      "end": "20:30",
+      "date": "2026-12-15"
     }
   ],
   "hosts": [
