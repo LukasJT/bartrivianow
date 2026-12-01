@@ -24720,6 +24720,40 @@
         "checked": "2026-12-01"
       },
       "validUntil": "2026-12-09"
+    },
+    {
+      "id": "lakehead-beer-trivia-dec-1",
+      "venueId": "lakehead-beer",
+      "name": "Tuesday Trivia",
+      "days": [],
+      "time": "20:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://caldiscovery.com/thunder-bay-on/this-week.html",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-01",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "foundry-thunder-bay-dec-2",
+      "venueId": "foundry-thunder-bay",
+      "name": "Trivia Night at The Foundry",
+      "days": [],
+      "time": "19:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://townwild.com/metro/thunder-bay/this-week",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-02",
+      "date": "2026-12-02"
     }
   ],
   "hosts": [
