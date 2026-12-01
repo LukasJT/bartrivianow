@@ -1,4 +1,7 @@
 export const zones = {
+ westman: ['Brandon & Westman','Brandon et ouest du Manitoba',49.848,-99.95],
+ steinbach: ['Steinbach area','Région de Steinbach',49.525,-96.684],
+ 'magdalen-islands': ['Magdalen Islands','Îles de la Madeleine',47.378,-61.87],
  lanark: ['Lanark County','Comté de Lanark',44.899,-76.249],
  selkirk: ['Selkirk area','Région de Selkirk',50.143,-96.884],
  'quebec-city': ['Québec City','Québec',46.8139,-71.2080],
