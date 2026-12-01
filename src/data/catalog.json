@@ -8874,6 +8874,125 @@
         -97.136978
       ],
       "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=155+Fort+Street%2C+Winnipeg%2C+MB&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "the-dock-on-princess-brandon",
+      "name": "The Dock on Princess",
+      "city": "Brandon",
+      "province": "MB",
+      "address": "1133 Princess Avenue",
+      "website": "https://www.thedockonprincess.com/",
+      "regions": [
+        "westman"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        49.847102,
+        -99.953894
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1133+Princess+Avenue%2C+Brandon%2C+MB&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "black-wheat-brewing-brandon",
+      "name": "Black Wheat Brewing Co.",
+      "city": "Brandon",
+      "province": "MB",
+      "address": "402 10th Street",
+      "website": "https://blackwheatbrewing.ca/tap-room/",
+      "regions": [
+        "westman"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        49.84361,
+        -99.951809
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=402+10th+Street%2C+Brandon%2C+MB&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "section-6-brewing-brandon",
+      "name": "Section 6 Brewing Co.",
+      "city": "Brandon",
+      "province": "MB",
+      "address": "1126 Princess Avenue",
+      "website": "https://section6brewing.ca/taproom/",
+      "regions": [
+        "westman"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        49.846691,
+        -99.953751
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1126+Princess+Avenue%2C+Brandon%2C+MB&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "public-brewhouse-steinbach",
+      "name": "The Public Brewhouse and Gallery",
+      "city": "Steinbach",
+      "province": "MB",
+      "address": "301 Main Street",
+      "website": "https://thepublicbrewhouseandgallery.ca/",
+      "regions": [
+        "steinbach"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        49.526311,
+        -96.684312
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=301+Main+Street%2C+Steinbach%2C+MB&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "le-boq-sherbrooke",
+      "name": "Le Boq",
+      "city": "Sherbrooke",
+      "province": "QC",
+      "address": "50 rue Wellington Nord",
+      "website": "https://boquebiere.com/",
+      "regions": [
+        "estrie"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.402384,
+        -71.890529
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=50+rue+Wellington+Nord%2C+Sherbrooke%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "delires-et-delices-chambly",
+      "name": "Délires et Délices",
+      "city": "Chambly",
+      "province": "QC",
+      "address": "1626 rue Bourgogne",
+      "website": "https://www.deliresetdelices.com/",
+      "regions": [
+        "monteregie"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.447957,
+        -73.28772
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1626+rue+Bourgogne%2C+Chambly%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "ilot-cafe-buvette",
+      "name": "L’Îlot Café-Buvette",
+      "city": "Cap-aux-Meules",
+      "province": "QC",
+      "address": "2-143 chemin Principal",
+      "website": "https://www.lilotcafebuvette.com/",
+      "regions": [
+        "magdalen-islands"
+      ],
+      "timezone": "America/Halifax",
+      "point": [
+        47.382054,
+        -61.859873
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=143+chemin+Principal%2C+Cap-aux-Meules%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
     }
   ],
   "series": [
@@ -23245,6 +23364,145 @@
       },
       "validUntil": "2026-12-04",
       "date": "2026-12-04"
+    },
+    {
+      "id": "the-dock-on-princess-brandon-trivia-2026-12-08",
+      "venueId": "the-dock-on-princess-brandon",
+      "name": "Christmas Trivia Night",
+      "days": [],
+      "time": "18:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://brandondowntown.biz/events/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-08",
+      "date": "2026-12-08"
+    },
+    {
+      "id": "black-wheat-brewing-brandon-trivia",
+      "venueId": "black-wheat-brewing-brandon",
+      "name": "Trivia Night",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://brandondowntown.biz/ongoing-events/trivia-night-at-black-wheat-brewing/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "monthWeeks": [
+        2
+      ]
+    },
+    {
+      "id": "section-6-brewing-brandon-trivia-2026-12-30",
+      "venueId": "section-6-brewing-brandon",
+      "name": "Pub Quiz",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://brandondowntown.biz/ongoing-events/pub-quiz/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-30",
+      "date": "2026-12-30"
+    },
+    {
+      "id": "public-brewhouse-steinbach-trivia-2026-12-10",
+      "venueId": "public-brewhouse-steinbach",
+      "name": "Trivia Night",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://steinbach.heycity.ca/whats-on",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-10",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "le-boq-sherbrooke-trivia",
+      "venueId": "le-boq-sherbrooke",
+      "name": "Soirée quiz",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://boquebiere.com/evenements-spectacles-sherbrooke/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "delires-et-delices-chambly-trivia-2026-12-01",
+      "venueId": "delires-et-delices-chambly",
+      "name": "Pub Quiz",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.deliresetdelices.com/evenements-microbrasserie-chambly/news?id=529",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-01",
+      "date": "2026-12-01",
+      "hostId": "pub-quiz-quebec"
+    },
+    {
+      "id": "ilot-cafe-buvette-trivia",
+      "venueId": "ilot-cafe-buvette",
+      "name": "Pub Quiz Québec",
+      "days": [
+        4
+      ],
+      "time": "18:30",
+      "kind": "trivia",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.lilotcafebuvette.com/evenements",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "hostId": "pub-quiz-quebec",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-01",
+        "sourceUrl": "https://www.lilotcafebuvette.com/evenements",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "person",
+            "amountCents": 500
+          }
+        ]
+      }
     }
   ],
   "hosts": [
@@ -23389,6 +23647,11 @@
       "id": "denver-trivia-league",
       "name": "Denver Trivia League",
       "website": "https://denvertrivialeague.com/"
+    },
+    {
+      "id": "pub-quiz-quebec",
+      "name": "Pub Quiz Québec",
+      "website": "https://pubquizquebec.com/"
     }
   ],
   "exceptions": [
