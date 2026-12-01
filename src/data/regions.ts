@@ -1,4 +1,5 @@
 export const zones = {
+ northumberland: ['Northumberland County','Comté de Northumberland',43.969,-78.168],
  abitibi: ['Abitibi','Abitibi',48.098,-77.798],
  huron: ['Huron County','Comté de Huron',43.744,-81.711],
  'prince-edward-county': ['Prince Edward County','Comté de Prince Edward',44.004,-77.141],
