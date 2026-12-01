@@ -8772,6 +8772,108 @@
         -71.227107
       ],
       "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=380+rue+Dorchester%2C+Qu%C3%A9bec%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "library-arlington-hotel-paris",
+      "name": "The Library at the Arlington Hotel",
+      "city": "Paris",
+      "province": "ON",
+      "address": "106 Grand River Street North",
+      "website": "https://thelibraryparis.ca/",
+      "regions": [
+        "horseshoe"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        43.194158,
+        -80.384903
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=106+Grand+River+Street+North%2C+Paris%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "cassette-gladstone-house",
+      "name": "Cassette at Gladstone House",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "1214 Queen Street West",
+      "website": "https://www.gladstonehouse.ca/eat-drink/",
+      "regions": [
+        "gta"
+      ],
+      "timezone": "America/Toronto",
+      "point": [
+        43.642787,
+        -79.427047
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=1214+Queen+Street+West%2C+Toronto%2C+ON&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "la-forge-resto-bar-sherbrooke",
+      "name": "La Forge Resto-Bar",
+      "city": "Sherbrooke",
+      "province": "QC",
+      "address": "49 rue Saint-Lambert",
+      "website": "https://poudingchomeur.com/evenement/soirees-pub-quiz-a-la-forge-2026-12-07",
+      "regions": [
+        "estrie"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.474761,
+        -71.941766
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=49+rue+Saint-Lambert%2C+Sherbrooke%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "king-hall-sherbrooke",
+      "name": "Le King Hall",
+      "city": "Sherbrooke",
+      "province": "QC",
+      "address": "286 rue King Ouest",
+      "website": "https://www.lekinghall.com/",
+      "regions": [
+        "estrie"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.399581,
+        -71.8936
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=286+rue+King+Ouest%2C+Sherbrooke%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "moulin-7-val-des-sources",
+      "name": "Microbrasserie Moulin 7",
+      "city": "Val-des-Sources",
+      "province": "QC",
+      "address": "221 rue du Roi",
+      "website": "https://moulin7.com/",
+      "regions": [
+        "estrie"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.776301,
+        -71.93538
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=221+rue+du+Roi%2C+Val-des-Sources%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
+    },
+    {
+      "id": "devil-may-care-winnipeg",
+      "name": "Devil May Care Brewing Co.",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "155-A Fort Street",
+      "website": "https://devilmaycarebrewing.com/",
+      "regions": [
+        "winnipeg"
+      ],
+      "timezone": "America/Winnipeg",
+      "point": [
+        49.890383,
+        -97.136978
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=155+Fort+Street%2C+Winnipeg%2C+MB&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=2"
     }
   ],
   "series": [
@@ -23005,6 +23107,144 @@
       },
       "validUntil": "2026-12-08",
       "date": "2026-12-08"
+    },
+    {
+      "id": "library-arlington-hotel-paris-trivia-2026-12-03",
+      "venueId": "library-arlington-hotel-paris",
+      "name": "Trivia Night",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thelibraryparis.ca/trivia-night-8/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-03",
+      "date": "2026-12-03"
+    },
+    {
+      "id": "library-arlington-hotel-paris-trivia-2026-12-10",
+      "venueId": "library-arlington-hotel-paris",
+      "name": "Trivia Night",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thelibraryparis.ca/trivia-night-7/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-10",
+      "date": "2026-12-10"
+    },
+    {
+      "id": "library-arlington-hotel-paris-trivia-2026-12-17",
+      "venueId": "library-arlington-hotel-paris",
+      "name": "Trivia Night",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thelibraryparis.ca/trivia-night-6/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-17",
+      "date": "2026-12-17"
+    },
+    {
+      "id": "cassette-gladstone-house-trivia-2026-12-15",
+      "venueId": "cassette-gladstone-house",
+      "name": "Christmas Movies Trivia",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/christmas-movies-trivia-at-cassette-tickets-2004903941660?aff=odcleoeventsincollection",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-15",
+      "hostId": "quizmaster-jess",
+      "date": "2026-12-15"
+    },
+    {
+      "id": "la-forge-resto-bar-sherbrooke-trivia-2026-12-07",
+      "venueId": "la-forge-resto-bar-sherbrooke",
+      "name": "Soirée pub quiz",
+      "days": [],
+      "time": "18:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://poudingchomeur.com/evenement/soirees-pub-quiz-a-la-forge-2026-12-07",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-07",
+      "date": "2026-12-07"
+    },
+    {
+      "id": "king-hall-sherbrooke-trivia",
+      "venueId": "king-hall-sherbrooke",
+      "name": "Pub Quiz du lundi",
+      "days": [
+        1
+      ],
+      "time": "19:30",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://poudingchomeur.com/sherbrooke/quiz",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "moulin-7-val-des-sources-trivia-2026-12-16",
+      "venueId": "moulin-7-val-des-sources",
+      "name": "Pub Quiz",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://moulin7.com/pub-microbrasserie-moulin-7/evenements/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-16",
+      "date": "2026-12-16"
+    },
+    {
+      "id": "devil-may-care-winnipeg-trivia-2026-12-04",
+      "venueId": "devil-may-care-winnipeg",
+      "name": "Lez Go To Trivia",
+      "days": [],
+      "time": "18:30",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.editundoom.ca/devil-may-care-brewing-lez-go-to-trivia-2026-12-04/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-04",
+      "date": "2026-12-04"
     }
   ],
   "hosts": [
