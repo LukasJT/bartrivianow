@@ -9333,6 +9333,74 @@
         -73.520146
       ],
       "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=8628+rue+Hochelaga%2C+Montr%C3%A9al%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "parle-bistro-gatineau",
+      "name": "Pärlē Bistro ludique",
+      "city": "Gatineau",
+      "province": "QC",
+      "address": "325 boulevard Gréber",
+      "website": "https://www.parlebistro.com/evenements",
+      "regions": [
+        "outaouais"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.478225,
+        -75.700429
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=325+boulevard+Gr%C3%A9ber%2C+Gatineau%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "minotaure-gatineau",
+      "name": "Minotaure",
+      "city": "Gatineau",
+      "province": "QC",
+      "address": "3 rue Kent",
+      "website": "https://www.minotaure.ca/",
+      "regions": [
+        "outaouais"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.427111,
+        -75.715686
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=3+rue+Kent%2C+Gatineau%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "manigances-oka",
+      "name": "Manigances – Brasserie d’Oka",
+      "city": "Oka",
+      "province": "QC",
+      "address": "96 rue Notre-Dame",
+      "website": "https://www.bieresmanigances.com/evenements/soiree-quiz16-decembre-2026",
+      "regions": [
+        "laurentides"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        45.462297,
+        -74.084721
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=96+rue+Notre-Dame%2C+Oka%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
+    },
+    {
+      "id": "bar-rendez-vous-val-dor",
+      "name": "Bar Rendez-Vous",
+      "city": "Val-d’Or",
+      "province": "QC",
+      "address": "888 3e Avenue",
+      "website": "https://www.tourismevaldor.com/evenement/soiree-quiz-de-val-dor-bar-rendez-vous-5/",
+      "regions": [
+        "abitibi"
+      ],
+      "timezone": "America/Montreal",
+      "point": [
+        48.103527,
+        -77.789228
+      ],
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=888+3e+Avenue%2C+Val-d%27Or%2C+QC&countryCode=CAN&f=json&outFields=Addr_type%2CAddNum%2CCity%2CRegion&maxLocations=3"
     }
   ],
   "series": [
@@ -24248,6 +24316,90 @@
       },
       "validUntil": "2026-12-01",
       "date": "2026-12-01"
+    },
+    {
+      "id": "parle-bistro-gatineau-trivia",
+      "venueId": "parle-bistro-gatineau",
+      "name": "Soirée quiz",
+      "days": [
+        7
+      ],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.parlebistro.com/evenements",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-22",
+      "teamMax": 6,
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-01",
+        "sourceUrl": "https://www.parlebistro.com/evenements",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 850
+          }
+        ]
+      }
+    },
+    {
+      "id": "minotaure-gatineau-trivia",
+      "venueId": "minotaure-gatineau",
+      "name": "Mardi Quiz",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.minotaure.ca/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "manigances-oka-trivia",
+      "venueId": "manigances-oka",
+      "name": "Soirée Quiz",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.bieresmanigances.com/evenements/soiree-quiz16-decembre-2026",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-16",
+      "date": "2026-12-16",
+      "teamMax": 4
+    },
+    {
+      "id": "bar-rendez-vous-val-dor-trivia",
+      "venueId": "bar-rendez-vous-val-dor",
+      "name": "Soirée Quiz de Val-d’Or",
+      "days": [],
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.tourismevaldor.com/evenement/soiree-quiz-de-val-dor-bar-rendez-vous-5/",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-09",
+      "date": "2026-12-09"
     }
   ],
   "hosts": [
