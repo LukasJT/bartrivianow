@@ -1,4 +1,6 @@
 export const zones = {
+ lanark: ['Lanark County','Comté de Lanark',44.899,-76.249],
+ selkirk: ['Selkirk area','Région de Selkirk',50.143,-96.884],
  'quebec-city': ['Québec City','Québec',46.8139,-71.2080],
  denver: ['Denver & Front Range','Denver et Front Range',39.7392,-104.9903],
  dufferin: ['Dufferin County','Comté de Dufferin',44.078,-80.205],
