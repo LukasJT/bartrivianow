@@ -49,6 +49,11 @@ export const zones = {
  moncton: ['Moncton & Southeast New Brunswick','Moncton et sud-est du Nouveau-Brunswick',46.0878,-64.7782],
  halifax: ['Halifax & Dartmouth','Halifax et Dartmouth',44.6488,-63.5752],
  capebreton: ['Cape Breton','Cap-Breton',46.1368,-60.1942],
+ calgary: ['Calgary area','Région de Calgary',51.0447,-114.0719],
+ edmonton: ['Edmonton area','Région d’Edmonton',53.5461,-113.4938],
+ reddeer: ['Red Deer','Red Deer',52.2681,-113.8112],
+ fortmcmurray: ['Fort McMurray','Fort McMurray',56.7267,-111.381],
+ brooks: ['Brooks & Southeast Alberta','Brooks et sud-est de l’Alberta',50.5642,-111.8989],
 } as const;
 export type Region = keyof typeof zones;
 export type Locale = 'en' | 'fr';

@@ -5,7 +5,7 @@ import {citySuggestions,findLocations} from '../src/lib/locations.ts';
 test('new Ontario and New York cities resolve without a geocoder request',async()=>{
  // An aborted signal would reject a network request; built-in centres remain available offline.
  const signal=AbortSignal.abort();
- for(const city of ['Barrie, ON','Peterborough, ON','Kingston, ON','Sarnia, ON','Windsor, ON','Buffalo, NY','Williamsville, NY','Amherst, NY','Stratford, ON','Orillia, ON','Collingwood, ON','Belleville, ON','Cobourg, ON','Rochester, NY','Syracuse, NY','Albany, NY','Ithaca, NY','White Plains, NY','Saratoga Springs, NY','Utica, NY','Glens Falls, NY','Winnipeg, MB','Val-des-Monts, QC','Boisbriand, QC','Whitehorse, YT','Charlottetown, PE','Summerside, PE','Moncton, NB','Halifax, NS','Dartmouth, NS','Sydney, NS']){
+ for(const city of ['Barrie, ON','Peterborough, ON','Kingston, ON','Sarnia, ON','Windsor, ON','Buffalo, NY','Williamsville, NY','Amherst, NY','Stratford, ON','Orillia, ON','Collingwood, ON','Belleville, ON','Cobourg, ON','Rochester, NY','Syracuse, NY','Albany, NY','Ithaca, NY','White Plains, NY','Saratoga Springs, NY','Utica, NY','Glens Falls, NY','Winnipeg, MB','Val-des-Monts, QC','Boisbriand, QC','Whitehorse, YT','Charlottetown, PE','Summerside, PE','Moncton, NB','Halifax, NS','Dartmouth, NS','Sydney, NS','Calgary, AB','Edmonton, AB','Red Deer, AB','Fort McMurray, AB','Brooks, AB','Airdrie, AB','Sherwood Park, AB','St. Albert, AB','Leduc, AB']){
   assert.ok(citySuggestions.includes(city));
   const hits=await findLocations(city,'en',signal);
   assert.equal(hits.length,1);

@@ -175,3 +175,21 @@ May 2025), Stanley's Pub at the Bella Vista (one-off Nov 9), Casa Amigos (past C
 Trivia in the Loft, Theatre Hill and St. John's Elks Club 245 (search hits with no current event pages),
 plus library and heritage-centre events. Outport communities are covered by the hub searches;
 Newfoundland pub trivia appears to be posted almost entirely on Facebook.
+
+## December 2: Phase 4 — Alberta cities and province-wide hosts
+
+Method: trivianearme.net pages for every Alberta city it lists (Calgary 54, Edmonton 46, Leduc, St. Albert,
+Fort McMurray, Okotoks, Cochrane, Carstairs, Brooks, Tofield, Red Deer, Lethbridge; venue pages updated
+since June 2026), The Canadian Brewhouse's official weekly-events list, and Boston Pizza's events feed.
+Venue pins use NRCan geocoder matches; where NRCan had no street-number match the aggregator's map pin
+for the venue is used and cited.
+
+Added 103 venues across Calgary, Edmonton, Red Deer, Fort McMurray and Brooks areas, with hosts Tipsy
+Trivia, People Over Phones, Wiseguy Trivia, Out Of Our Heads Trivia, Passing The Bar Trivia, Trivial
+Instinct and Trivia Daddy. Canadian Brewhouse days and times follow the chain's own list (Manning,
+Fort Saskatchewan, Leduc, Red Deer, Spruce Grove); six Brewhouse entries the aggregator listed as trivia
+are karaoke nights on the official list and were dropped.
+
+Held back: Bottlescrew Bill's (every other Wednesday, no anchor), Dickens (monthly), Canadian Brewhouse
+Mahogany/Northgate (last Sunday), Owl Acoustic Lounge (alternating hosts, recheck), Canadian Brewhouse
+Lethbridge (address not published), Telus World of Science and Glitch Gaming Lounge (not bars).

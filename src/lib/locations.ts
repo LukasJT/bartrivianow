@@ -56,6 +56,15 @@ const supportedCities = [
   ['Halifax', 'NS', zones.halifax[2], zones.halifax[3]],
   ['Dartmouth', 'NS', 44.6713, -63.5772],
   ['Sydney', 'NS', zones.capebreton[2], zones.capebreton[3]],
+  ['Calgary', 'AB', zones.calgary[2], zones.calgary[3]],
+  ['Edmonton', 'AB', zones.edmonton[2], zones.edmonton[3]],
+  ['Red Deer', 'AB', zones.reddeer[2], zones.reddeer[3]],
+  ['Fort McMurray', 'AB', zones.fortmcmurray[2], zones.fortmcmurray[3]],
+  ['Brooks', 'AB', zones.brooks[2], zones.brooks[3]],
+  ['Airdrie', 'AB', 51.2917, -114.0144],
+  ['Sherwood Park', 'AB', 53.5413, -113.2958],
+  ['St. Albert', 'AB', 53.6305, -113.6256],
+  ['Leduc', 'AB', 53.2594, -113.5492],
 ] as const;
 
 export const citySuggestions = supportedCities.map(([name, province]) => name+', '+province);

@@ -10200,6 +10200,1757 @@
       "locationEvidence": "https://www.eventbrite.ca/e/jeopardy-trivia-at-the-old-triangle-tickets-2005226532538",
       "website": "https://www.eventbrite.ca/e/jeopardy-trivia-at-the-old-triangle-tickets-2005226532538",
       "timezone": "America/Halifax"
+    },
+    {
+      "id": "boston-pizza-1323-2-st-w-brooks",
+      "name": "Boston Pizza – 1323 2 St W",
+      "city": "Brooks",
+      "province": "AB",
+      "address": "1323 2 St W",
+      "regions": [
+        "brooks"
+      ],
+      "point": [
+        50.585675,
+        -111.897134
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://bostonpizza.com/en/locations/brooks.html",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "bitter-sisters-brewing-co-calgary",
+      "name": "Bitter Sisters Brewing Co.",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "510 Heritage Dr SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        50.979626,
+        -114.075741
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/calgary/venues/bitter-sisters-brewing-co",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "blowers-grafton-calgary",
+      "name": "Blowers & Grafton",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "70 Shawville Blvd SE #500",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        50.905791,
+        -114.066504
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/blowers-grafton",
+      "website": "https://blowersgrafton.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "blowers-grafton-creekside-calgary",
+      "name": "Blowers & Grafton (Creekside)",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "12650 Symons Valley Rd NW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.167668,
+        -114.128999
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/blowers-grafton-creekside",
+      "website": "https://blowersgrafton.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "boston-pizza-235-shawville-blvd-se-calgary",
+      "name": "Boston Pizza – 235 Shawville Blvd SE",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "235 Shawville Blvd SE",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        50.902815,
+        -114.065754
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/boston-pizza-9",
+      "website": "https://bostonpizza.com/en/locations/shawnessy.html",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "boston-pizza-8560-8a-ave-sw-calgary",
+      "name": "Boston Pizza – 8560 8A Ave SW",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "8560 8A Ave SW #305",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.062312,
+        -114.210628
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/boston-pizza",
+      "website": "https://bostonpizza.com/en/locations/west-springs.html",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "boston-pizza-1313-33-st-sw-calgary",
+      "name": "Boston Pizza – 1313 33 St SW",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "1313 33 St SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.041025,
+        -114.136428
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/boston-pizza-10",
+      "website": "https://bostonpizza.com/en/locations/bow-trail.html",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "boston-pizza-19587-seton-crescent-se-calgary",
+      "name": "Boston Pizza – 19587 Seton Crescent SE",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "19587 Seton Crescent SE #200",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        50.878639,
+        -113.960317
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/boston-pizza-2",
+      "website": "https://bostonpizza.com/en/locations/seton.html",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "bow-river-brewing-calgary",
+      "name": "Bow River Brewing",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "5769 4 St SE #110",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.002776,
+        -114.054254
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/bow-river-brewing",
+      "website": "https://trivianearme.net/calgary/venues/bow-river-brewing",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "brewsters-brewing-company-restaurant-airdrie-airdrie",
+      "name": "Brewsters Brewing Company & Restaurant – Airdrie",
+      "city": "Airdrie",
+      "province": "AB",
+      "address": "3 Stonegate Dr NW Unit 200",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.301467,
+        -114.014035
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/calgary/venues/brewsters-brewing-company-restaurant-airdrie",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "brewsters-brewing-company-restaurant-crowfoot-calgary",
+      "name": "Brewsters Brewing Company & Restaurant – Crowfoot",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "25 Crowfoot Terrace NW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.124733,
+        -114.210635
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/calgary/venues/brewsters-brewing-company-restaurant-crowfoot",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "brewsters-brewing-company-restaurant-lake-bonavist-calgary",
+      "name": "Brewsters Brewing Company & Restaurant – Lake Bonavista",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "755 Lake Bonavista Dr SE #176",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        50.943434,
+        -114.047578
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://brewsters.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "brewsters-brewing-company-restaurant-mckenzie-town-calgary",
+      "name": "Brewsters Brewing Company and Restaurant – McKenzie Towne",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "11 McKenzie Towne Ave SE",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        50.916698,
+        -113.961002
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://brewsters.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "browns-socialhouse-britannia-calgary",
+      "name": "Browns Socialhouse Britannia",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "5139 Elbow Dr SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.0083,
+        -114.0814
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/browns-socialhouse-britannia",
+      "website": "https://trivianearme.net/calgary/venues/browns-socialhouse-britannia",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "browns-socialhouse-mount-royal-village-calgary",
+      "name": "Browns Socialhouse Mount Royal Village",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "880 16 Ave SW #140",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.038247,
+        -114.081209
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/browns-socialhouse-mount-royal-village",
+      "website": "https://trivianearme.net/calgary/venues/browns-socialhouse-mount-royal-village",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "cleaver-on-17th-calgary",
+      "name": "Cleaver on 17th",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "524 17 Ave SW #102",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.037973,
+        -114.07282
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/cleaver-on-17th",
+      "website": "https://cleavercalgary.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "fionn-maccool-s-rocky-view",
+      "name": "Fionn MacCool’s",
+      "city": "Rocky View",
+      "province": "AB",
+      "address": "261055 Crossiron Blvd #512",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.202592,
+        -113.991914
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/fionn-maccool-s",
+      "website": "https://www.fionnmaccools.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "high-line-brewing-calgary",
+      "name": "High Line Brewing",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "1318 9 Ave SE #113",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.041003,
+        -114.03292
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/high-line-brewing",
+      "website": "https://trivianearme.net/calgary/venues/high-line-brewing",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "hudsons-canada-s-pub-16061-macleod-trl-se-calgary",
+      "name": "Hudsons Canada’s Pub – 16061 Macleod Trl SE",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "16061 Macleod Trl SE",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        50.908797,
+        -114.065337
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/hudsons-canada-s-pub-3",
+      "website": "https://hudsonscanadaspub.com/locations/shawnessy/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "hudsons-canada-s-pub-1201-5-st-sw-calgary",
+      "name": "Hudsons Canada’s Pub – 1201 5 St SW",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "1201 5 St SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.041566,
+        -114.074427
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/hudsons-canada-s-pub-2",
+      "website": "https://trivianearme.net/calgary/venues/hudsons-canada-s-pub-2",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "local-public-eatery-barclay-calgary",
+      "name": "LOCAL Public Eatery Barclay",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "201 Barclay Parade SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.052137,
+        -114.069749
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://localpubliceatery.com/neighbourhoods/barclay/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "last-best-brewing-distilling-calgary",
+      "name": "Last Best Brewing & Distilling",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "607 11 Ave SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.042601,
+        -114.074573
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/last-best-brewing-distilling",
+      "website": "https://trivianearme.net/calgary/venues/last-best-brewing-distilling",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "madisons-restaurant-bar-calgary",
+      "name": "Madisons Restaurant & Bar",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "8120 Beddington Blvd NW #315",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.125291,
+        -114.072962
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://madisonspub.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "mickelson-national-golf-club-calgary",
+      "name": "Mickelson National Golf Club",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "34122 E Harmony Trl",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.120454,
+        -114.384516
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/mickelson-national-golf-club",
+      "website": "https://www.mickelsonnational.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "molly-malone-s-irish-pub-calgary",
+      "name": "Molly Malone’s Irish Pub",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "1153 Kensington Crescent NW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.052301,
+        -114.088849
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/calgary/venues/molly-malone-s-irish-pub-2",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "moose-s-beanery-bar-room-calgary",
+      "name": "Moose’s Beanery & Bar Room",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "779 Northmount Dr NW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.083125,
+        -114.095438
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/calgary/venues/moose-s-beanery-bar-room",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "mugs-pub-calgary",
+      "name": "Mugs Pub",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "1330 15 Ave SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.0394,
+        -114.0932
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/mugs-pub",
+      "website": "https://mugspubyyc.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "offside-pub-eatery-calgary",
+      "name": "Offside Pub & Eatery",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "2820 Centre St N",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.077839,
+        -114.062546
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.offsidepubeatery.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "pazzi-pizzeria-calgary",
+      "name": "Pazzi Pizzeria",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "524 10 Ave SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.043843,
+        -114.072589
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/pazzi-pizzeria",
+      "website": "https://pazziyyc.com/?utm_source=Google&utm_medium=GMB&utm_campaign=Calgary",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "penny-black-bar-kitchen-calgary",
+      "name": "Penny Black Bar & Kitchen",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "11520 24 St SE",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        50.952473,
+        -113.99859
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/penny-black-bar-kitchen",
+      "website": "https://www.pennyblackcalgary.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "pinbar-calgary",
+      "name": "PinBar",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "501 17 Ave SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.037758,
+        -114.071812
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/pinbar",
+      "website": "https://trivianearme.net/calgary/venues/pinbar",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "prairie-dog-brewing-calgary",
+      "name": "Prairie Dog Brewing",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "105D 58 Ave SE",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.000978,
+        -114.063381
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/prairie-dog-brewing",
+      "website": "https://prairiedog.bbq.beer/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "railyard-brewing-calgary",
+      "name": "Railyard Brewing",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "10301 19 St NE Unit 121",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.145562,
+        -114.014112
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/railyard-brewing",
+      "website": "https://trivianearme.net/calgary/venues/railyard-brewing",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "side-street-pub-grill-calgary",
+      "name": "Side Street Pub & Grill",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "1167 Kensington Crescent NW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.052139,
+        -114.089694
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/calgary/venues/side-street-pub-grill",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "stonegate-pub-calgary",
+      "name": "Stonegate Pub",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "7640 Fairmount Dr SE",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        50.985403,
+        -114.060005
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://vltcalgary.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "tailgunner-brewing-acme-pizza-co-calgary",
+      "name": "Tailgunner Brewing & Acme Pizza Co",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "1602 10 Ave SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.044389,
+        -114.096896
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/tailgunner-brewing-acme-pizza-co",
+      "website": "https://acmepizza.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "banquet-mahogany-calgary",
+      "name": "The Banquet (Mahogany)",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "80 Mahogany Rd SE #1000",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        50.895259,
+        -113.9409
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/the-banquet-mahogany",
+      "website": "https://thebanquetbar.com/calgary-mahogany/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "berwick-public-house-calgary",
+      "name": "The Berwick Public House",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "356 Cranston Rd SE #1010",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        50.88053,
+        -113.97811
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/the-berwick-public-house",
+      "website": "https://trivianearme.net/calgary/venues/the-berwick-public-house",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "cat-n-fiddle-pub-calgary",
+      "name": "The Cat ’n Fiddle Pub",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "540 16 Ave NW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.067097,
+        -114.073589
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/the-cat-n-fiddle-pub",
+      "website": "https://trivianearme.net/calgary/venues/the-cat-n-fiddle-pub",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "den-calgary",
+      "name": "The Den",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "2500 University Dr NW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.078331,
+        -114.1307
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/the-den-2",
+      "website": "https://trivianearme.net/calgary/venues/the-den-2",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "hose-hound-neighbourhood-pub-calgary",
+      "name": "The Hose and Hound Neighbourhood Pub",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "1030 9 Ave SE",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.042639,
+        -114.037128
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/the-hose-and-hound-neighbourhood-pub",
+      "website": "https://trivianearme.net/calgary/venues/the-hose-and-hound-neighbourhood-pub",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "king-s-head-eatery-music-room-calgary",
+      "name": "The King’s Head Eatery & Music Room",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "9116 Macleod Trail S",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        50.972187,
+        -114.071496
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/calgary/venues/the-king-s-head-eatery-music-room",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "rec-room-deerfoot-calgary",
+      "name": "The Rec Room Deerfoot",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "901 64 Ave NE #1180",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.109364,
+        -114.043783
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/the-rec-room-deerfoot",
+      "website": "https://www.therecroom.com/?location=calgary-deerfoot",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "royal-pub-bankview-calgary",
+      "name": "The Royal Pub Bankview",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "2905 14 St SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.02842,
+        -114.095179
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/the-royal-pub-bankview",
+      "website": "https://royalyyc.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "ship-anchor-calgary",
+      "name": "The Ship & Anchor",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "534 17 Ave SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.037992,
+        -114.073677
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/the-ship-anchor",
+      "website": "https://trivianearme.net/calgary/venues/the-ship-anchor",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "station-pub-grill-riverbend-calgary",
+      "name": "The Station Pub + Grill (Riverbend)",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "40 Riverglen Dr SE",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        50.975925,
+        -114.013918
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/calgary/venues/the-station-pub-grill-riverbend",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "unicorn-calgary",
+      "name": "The Unicorn",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "223 8 Ave SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.04577,
+        -114.06679
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/the-unicorn",
+      "website": "https://trivianearme.net/calgary/venues/the-unicorn",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "unicorn-on-4-calgary",
+      "name": "The Unicorn on 4",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "1919 4 St SW",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.035442,
+        -114.071693
+      ],
+      "locationEvidence": "https://trivianearme.net/calgary/venues/the-unicorn-on-4",
+      "website": "https://superpub.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "woody-s-taphouse-calgary",
+      "name": "Woody’s Taphouse",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "500 Country Hills Blvd NE",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.15428,
+        -114.054115
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/calgary/venues/woody-s-taphouse",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "twisted-lizard-carstairs",
+      "name": "The Twisted Lizard",
+      "city": "Carstairs",
+      "province": "AB",
+      "address": "103 9 Ave S",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.566116,
+        -114.09848
+      ],
+      "locationEvidence": "https://trivianearme.net/carstairs-ab-ca/venues/the-twisted-lizard",
+      "website": "https://trivianearme.net/carstairs-ab-ca/venues/the-twisted-lizard",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "rocky-view-brewing-company-cochrane",
+      "name": "Rocky View Brewing Company",
+      "city": "Cochrane",
+      "province": "AB",
+      "address": "420 1 St W",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.1896,
+        -114.4774
+      ],
+      "locationEvidence": "https://trivianearme.net/cochrane/venues/rocky-view-brewing-company",
+      "website": "https://www.rockyviewbrewing.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "blowers-grafton-whyte-ave-edmonton",
+      "name": "Blowers & Grafton (Whyte Ave)",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "10550 Whyte Ave NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.518297,
+        -113.502802
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/blowers-grafton-whyte-ave",
+      "website": "https://blowersgrafton.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "blowers-grafton-windermere-edmonton",
+      "name": "Blowers & Grafton (Windermere)",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "6255 Currents Dr NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.436649,
+        -113.60636
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/blowers-grafton-windermere",
+      "website": "https://blowersgrafton.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "boston-pizza-180-mayfield-common-northwest-edmonton",
+      "name": "Boston Pizza – 180 Mayfield Common Northwest",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "180 Mayfield Common Northwest",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.541733,
+        -113.612632
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/boston-pizza-13",
+      "website": "https://bostonpizza.com/en/locations/mayfield-common.html",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "boston-pizza-11440-106-st-edmonton",
+      "name": "Boston Pizza – 11440 106 St",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "11440 106 St",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.564402,
+        -113.504447
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/boston-pizza-3",
+      "website": "https://bostonpizza.com/en/locations/kingsway-mall.html",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "brewsters-brewing-company-restaurant-meadowlark-edmonton",
+      "name": "Brewsters Brewing Company & Restaurant – Meadowlark",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "15820 87 Ave NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.51981,
+        -113.596079
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/brewsters-brewing-company-restaurant-meadowlark",
+      "website": "https://trivianearme.net/edmonton/venues/brewsters-brewing-company-restaurant-meadowlark",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "brewsters-unity-square-edmonton",
+      "name": "Brewsters Unity Square",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "11736 104 Ave NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.546553,
+        -113.52357
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/brewsters-unity-square",
+      "website": "https://trivianearme.net/edmonton/venues/brewsters-unity-square",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "caffrey-s-in-park-sherwood-park",
+      "name": "Caffrey’s In The Park",
+      "city": "Sherwood Park",
+      "province": "AB",
+      "address": "99 Wye Rd #1",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.511626,
+        -113.331946
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/caffrey-s-in-the-park",
+      "website": "https://trivianearme.net/edmonton/venues/caffrey-s-in-the-park",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "campio-brewing-edmonton",
+      "name": "Campio Brewing",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "9570 76 Ave NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.512539,
+        -113.476387
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/campio-brewing",
+      "website": "https://campiobrewingco.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "central-social-hall-edmonton",
+      "name": "Central Social Hall",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "10014 12 Ave SW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.424244,
+        -113.488511
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/central-social-hall",
+      "website": "https://centralsocialhall.com/locations",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "cork-barley-edmonton",
+      "name": "Cork & Barley",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "4274 137 Ave NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.59786,
+        -113.408482
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/cork-barley",
+      "website": "https://trivianearme.net/edmonton/venues/cork-barley",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "crooked-mouth-pub-sherwood-park",
+      "name": "Crooked Mouth Pub",
+      "city": "Sherwood Park",
+      "province": "AB",
+      "address": "221 Chippewa Rd",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.539658,
+        -113.324113
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://thecrookedmouth.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "doyle-s-pub-edmonton",
+      "name": "Doyle’s Pub",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "2619 151 Avenue Northwest",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.612679,
+        -113.379123
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/doyle-s-pub",
+      "website": "https://trivianearme.net/edmonton/venues/doyle-s-pub",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "duggan-s-boundary-irish-pub-edmonton",
+      "name": "Duggan’s Boundary Irish Pub",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "9013 88 Ave NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.52367,
+        -113.46615
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/duggan-s-boundary-irish-pub",
+      "website": "https://trivianearme.net/edmonton/venues/duggan-s-boundary-irish-pub",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "evolution-wonderlounge-aka-evo-edmonton",
+      "name": "Evolution Wonderlounge aka EVO",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "11508 Jasper Ave",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.540957,
+        -113.519796
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://yourgaybar.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "fargos-on-50th-edmonton",
+      "name": "Fargos on 50th",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "4976 98 Ave NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.53787,
+        -113.417176
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/fargos-on-50th",
+      "website": "https://trivianearme.net/edmonton/venues/fargos-on-50th",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "frank-s-community-pub-edmonton",
+      "name": "Frank’s Community Pub",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "8815 99 St NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.524197,
+        -113.485672
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/frank-s-community-pub",
+      "website": "https://www.frankspub.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "hudsons-canada-s-pub-10307-82-ave-nw-edmonton",
+      "name": "Hudsons Canada’s Pub – 10307 82 Ave NW",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "10307 82 Ave NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.517878,
+        -113.495211
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/hudsons-canada-s-pub",
+      "website": "https://trivianearme.net/edmonton/venues/hudsons-canada-s-pub",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "joey-s-seafood-restaurants-sherwood-park-sherwood-park",
+      "name": "Joey’s Seafood Restaurants – Sherwood Park",
+      "city": "Sherwood Park",
+      "province": "AB",
+      "address": "114 Athabascan Ave",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.536384,
+        -113.323762
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://joeysfishshack.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "local-public-eatery-sherwood-sherwood-park",
+      "name": "LOCAL Public Eatery Sherwood",
+      "city": "Sherwood Park",
+      "province": "AB",
+      "address": "222 Baseline Rd #360",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.541952,
+        -113.319158
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/local-public-eatery-sherwood",
+      "website": "https://localpubliceatery.com/neighbourhoods/sherwood-park/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "mkt-fresh-food-beer-market-edmonton",
+      "name": "MKT Fresh Food | Beer Market",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "8101 Gateway Blvd NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.517577,
+        -113.494859
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://centuryhospitality.com/mkt/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "mimi-s-pub-edmonton",
+      "name": "Mimi’s Pub",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "11403 40 Ave NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.475657,
+        -113.526822
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/mimi-s-pub",
+      "website": "https://www.mimispub.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "next-5-brewing-devon",
+      "name": "Next 5 Brewing",
+      "city": "Devon",
+      "province": "AB",
+      "address": "17 Athabasca Ave",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.365827,
+        -113.730262
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/edmonton/venues/next-5-brewing",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "original-joe-s-2323-rabbit-hill-rd-nw-edmonton",
+      "name": "Original Joe’s – 2323 Rabbit Hill Rd NW",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "2323 Rabbit Hill Rd NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.455452,
+        -113.563763
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/original-joe-s-5",
+      "website": "https://www.originaljoes.ca/en/locations/ab/edmonton/2323-rabbit-hill-road-nw",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "rendezvous-pub-edmonton",
+      "name": "Rendezvous Pub",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "10108 149 St",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.542012,
+        -113.578176
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/edmonton/venues/rendezvous-pub-2",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "shenanigans-pub-grill-edmonton",
+      "name": "Shenanigans Pub & Grill",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "550 Clareview Rd NW Unit 108",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.59331,
+        -113.384395
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.shenaniganspubandgrill.com/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "tavern-on-whyte-edmonton",
+      "name": "Tavern on Whyte",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "10507 Whyte Ave NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.51834,
+        -113.50094
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/tavern-on-whyte",
+      "website": "https://trivianearme.net/edmonton/venues/tavern-on-whyte",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "bell-in-scona-brewery-edmonton",
+      "name": "The Bell in Scona Brewery",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "10416 80 Ave NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.516344,
+        -113.498719
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/the-bell-in-scona-brewery",
+      "website": "https://trivianearme.net/edmonton/venues/the-bell-in-scona-brewery",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "black-dog-freehouse-edmonton",
+      "name": "The Black Dog Freehouse",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "10425 Whyte Ave NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.517899,
+        -113.498631
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/the-black-dog-freehouse",
+      "website": "https://trivianearme.net/edmonton/venues/the-black-dog-freehouse",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "canadian-brewhouse-fort-saskatchewan-fort-saskatchewan",
+      "name": "The Canadian Brewhouse – Fort Saskatchewan",
+      "city": "Fort Saskatchewan",
+      "province": "AB",
+      "address": "60 Westpark Blvd",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.682601,
+        -113.247923
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://thecanadianbrewhouse.com/locations/fort-saskatchewan/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "canadian-brewhouse-manning-edmonton",
+      "name": "The Canadian Brewhouse – Manning",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "15513 37 St NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.616204,
+        -113.397324
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/the-canadian-brewhouse-manning",
+      "website": "https://thecanadianbrewhouse.com/locations/edmonton/#manning",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "canadian-brewhouse-spruce-grove-spruce-grove",
+      "name": "The Canadian Brewhouse – Spruce Grove",
+      "city": "Spruce Grove",
+      "province": "AB",
+      "address": "4 McLeod Ave #310",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.544444,
+        -113.931408
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://thecanadianbrewhouse.com/locations/spruce-grove/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "den-pub-nisku",
+      "name": "The Den Pub",
+      "city": "Nisku",
+      "province": "AB",
+      "address": "1101 4 St",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.309882,
+        -113.537109
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.coasthotels.com/coast-nisku-inn-and-conference-centre/services/dining/the-den-pub",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "druid-irish-pub-edmonton",
+      "name": "The Druid Irish Pub",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "10363 104 Street NW Unit 100",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.545937,
+        -113.498703
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/the-druid-irish-pub",
+      "website": "https://trivianearme.net/edmonton/venues/the-druid-irish-pub",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "pint-public-house-edmonton",
+      "name": "The Pint Public House",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "10125 109 St NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.542223,
+        -113.507876
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/the-pint-public-house",
+      "website": "https://trivianearme.net/edmonton/venues/the-pint-public-house",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "provincial-bar-lounge-edmonton",
+      "name": "The Provincial Bar & Lounge",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "4211 106 St Unit 160",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.479999,
+        -113.501077
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/the-provincial-bar-lounge",
+      "website": "https://theprovincialbarandlounge.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "rec-room-south-edmonton-common-edmonton",
+      "name": "The Rec Room South Edmonton Common",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "1725 99 St NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.446057,
+        -113.484175
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/the-rec-room-south-edmonton-common",
+      "website": "https://www.therecroom.com/south-edmonton?utm_source=google-my-business_SouthEdmonton&utm_medium=profile&utm_campaign=owned_media",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "rec-room-west-edmonton-mall-edmonton",
+      "name": "The Rec Room West Edmonton Mall",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "8882 170 St NW #2065",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.521735,
+        -113.619969
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/the-rec-room-west-edmonton-mall",
+      "website": "https://www.therecroom.com/west-edmonton-mall?utm_source=google-my-business_WestEdmontonMall&utm_medium=profile&utm_campaign=owned_media",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "sherlock-holmes-pub-campus-edmonton",
+      "name": "The Sherlock Holmes Pub Campus",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "8519 112 St NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.521573,
+        -113.520196
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/the-sherlock-holmes-pub-campus",
+      "website": "https://thesherlockspubs.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "sherlock-holmes-pub-downtown-edmonton",
+      "name": "The Sherlock Holmes Pub Downtown",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "10012 101A Ave",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.542263,
+        -113.490492
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/edmonton/venues/the-sherlock-holmes-pub-downtown",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "sherlock-holmes-pub-north-edmonton",
+      "name": "The Sherlock Holmes Pub North",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "13580 137 Ave NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.599934,
+        -113.555281
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/the-sherlock-holmes-pub-north",
+      "website": "https://thesherlockspubs.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "sherlock-holmes-pub-gaming-lounge-sherwood-park-sherwood-par",
+      "name": "The Sherlock Holmes Pub and Gaming Lounge Sherwood Park",
+      "city": "Sherwood Park",
+      "province": "AB",
+      "address": "800 Broadmoor Blvd #200",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.537873,
+        -113.321121
+      ],
+      "locationEvidence": "https://trivianearme.net/edmonton/venues/the-sherlock-holmes-pub-and-gaming-lounge-sherwood-park",
+      "website": "https://thesherlockspubs.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "blackhorse-pub-fort-mcmurray",
+      "name": "Blackhorse Pub",
+      "city": "Fort McMurray",
+      "province": "AB",
+      "address": "700 Signal Rd",
+      "regions": [
+        "fortmcmurray"
+      ],
+      "point": [
+        56.730521,
+        -111.448044
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/fort-mcmurray-ab-ca/venues/blackhorse-pub",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "kickin-horse-saloon-fort-mcmurray",
+      "name": "Kickin Horse Saloon",
+      "city": "Fort McMurray",
+      "province": "AB",
+      "address": "320 Thickwood Blvd",
+      "regions": [
+        "fortmcmurray"
+      ],
+      "point": [
+        56.733326,
+        -111.426943
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/fort-mcmurray-ab-ca/venues/kickin-horse-saloon",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "leduc-brewing-company-leduc",
+      "name": "Leduc Brewing Company",
+      "city": "Leduc",
+      "province": "AB",
+      "address": "4901 50th Ave",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.264493,
+        -113.550826
+      ],
+      "locationEvidence": "https://trivianearme.net/leduc/venues/leduc-brewing-company",
+      "website": "https://www.leducbrewing.ca/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "smitty-s-restaurant-lounge-leduc-leduc",
+      "name": "Smitty’s Restaurant & Lounge – Leduc",
+      "city": "Leduc",
+      "province": "AB",
+      "address": "5004 50th Ave",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.2652,
+        -113.553089
+      ],
+      "locationEvidence": "https://trivianearme.net/leduc/venues/smitty-s-restaurant-lounge-leduc",
+      "website": "https://smittys.ca/location/leduc/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "canadian-brewhouse-leduc-leduc",
+      "name": "The Canadian Brewhouse – Leduc",
+      "city": "Leduc",
+      "province": "AB",
+      "address": "5404 Discovery Way #201",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.271138,
+        -113.564781
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://thecanadianbrewhouse.com/locations/leduc/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "big-beaver-brewing-okotoks",
+      "name": "Big Beaver Brewing",
+      "city": "Okotoks",
+      "province": "AB",
+      "address": "200 Southridge Dr #1013",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.65118,
+        -114.138714
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/okotoks/venues/big-beaver-brewing",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "canadian-brewhouse-red-deer-red-deer",
+      "name": "The Canadian Brewhouse – Red Deer",
+      "city": "Red Deer",
+      "province": "AB",
+      "address": "12 Conway St",
+      "regions": [
+        "reddeer"
+      ],
+      "point": [
+        52.286829,
+        -113.770827
+      ],
+      "locationEvidence": "https://trivianearme.net/red-deer/venues/the-canadian-brewhouse-red-deer",
+      "website": "https://thecanadianbrewhouse.com/locations/red-deer/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "st-louis-bar-grill-375-st-albert-trl-st-albert",
+      "name": "St. Louis Bar & Grill – 375 St Albert Trl",
+      "city": "St. Albert",
+      "province": "AB",
+      "address": "375 St Albert Trl",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.642721,
+        -113.622506
+      ],
+      "locationEvidence": "https://trivianearme.net/st-albert-ab-ca/venues/st-louis-bar-grill-13",
+      "website": "https://locations.stlouiswings.com/ab-st-albert-8201/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "last-chance-pub-grill-tofield",
+      "name": "Last Chance Pub and Grill",
+      "city": "Tofield",
+      "province": "AB",
+      "address": "5018 51 Ave",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.368287,
+        -112.668078
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.facebook.com/lastchancepub?mibextid=LQQJ4d",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "boston-pizza-westmount-edmonton",
+      "name": "Boston Pizza Westmount",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "11320 Groat Road NW",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.562397,
+        -113.551978
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://events.bostonpizza.com/events/details/boston-pizza-westmount-presents-trivia-tuesdays-at-boston-pizza-westmount-2026-12-08/",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "boston-pizza-ordze-sherwood-park",
+      "name": "Boston Pizza Sherwood Park",
+      "city": "Sherwood Park",
+      "province": "AB",
+      "address": "967 Ordze Road",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.513008,
+        -113.329404
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://events.bostonpizza.com/events/details/boston-pizza-sherwood-park-presents-thursday-trivia-night-extravaganza-19/",
+      "timezone": "America/Edmonton"
     }
   ],
   "series": [
@@ -26285,6 +28036,2391 @@
         "checked": "2026-12-02"
       },
       "validUntil": "2026-12-06"
+    },
+    {
+      "id": "boston-pizza-1323-2-st-w-brooks-trivia",
+      "venueId": "boston-pizza-1323-2-st-w-brooks",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/brooks-ab-ca/venues/boston-pizza-12",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "bitter-sisters-brewing-co-calgary-trivia",
+      "venueId": "bitter-sisters-brewing-co-calgary",
+      "hostId": "out-of-our-heads-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/bitter-sisters-brewing-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "blowers-grafton-calgary-trivia",
+      "venueId": "blowers-grafton-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2,
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/blowers-grafton",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/blowers-grafton",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "blowers-grafton-creekside-calgary-trivia",
+      "venueId": "blowers-grafton-creekside-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/blowers-grafton-creekside",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/blowers-grafton-creekside",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "boston-pizza-235-shawville-blvd-se-calgary-trivia",
+      "venueId": "boston-pizza-235-shawville-blvd-se-calgary",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/boston-pizza-9",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "boston-pizza-8560-8a-ave-sw-calgary-trivia",
+      "venueId": "boston-pizza-8560-8a-ave-sw-calgary",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        6
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/boston-pizza",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/boston-pizza",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "boston-pizza-1313-33-st-sw-calgary-trivia",
+      "venueId": "boston-pizza-1313-33-st-sw-calgary",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        6
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/boston-pizza-10",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "boston-pizza-19587-seton-crescent-se-calgary-trivia",
+      "venueId": "boston-pizza-19587-seton-crescent-se-calgary",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        5
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/boston-pizza-2",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/boston-pizza-2",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "bow-river-brewing-calgary-trivia",
+      "venueId": "bow-river-brewing-calgary",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/bow-river-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "brewsters-brewing-company-restaurant-airdrie-airdrie-trivia",
+      "venueId": "brewsters-brewing-company-restaurant-airdrie-airdrie",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "18:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/brewsters-brewing-company-restaurant-airdrie",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/brewsters-brewing-company-restaurant-airdrie",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "brewsters-brewing-company-restaurant-crowfoot-calgary-trivia",
+      "venueId": "brewsters-brewing-company-restaurant-crowfoot-calgary",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/brewsters-brewing-company-restaurant-crowfoot",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/brewsters-brewing-company-restaurant-crowfoot",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "brewsters-brewing-company-restaurant-lake-bonavist-calgary-trivia",
+      "venueId": "brewsters-brewing-company-restaurant-lake-bonavist-calgary",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/brewsters-brewing-company-restaurant-lake-bonavista",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/brewsters-brewing-company-restaurant-lake-bonavista",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "brewsters-brewing-company-restaurant-mckenzie-town-calgary-trivia",
+      "venueId": "brewsters-brewing-company-restaurant-mckenzie-town-calgary",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/brewsters-brewing-company-and-restaurant-mckenzie-towne",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/brewsters-brewing-company-and-restaurant-mckenzie-towne",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "browns-socialhouse-britannia-calgary-trivia",
+      "venueId": "browns-socialhouse-britannia-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/browns-socialhouse-britannia",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "browns-socialhouse-mount-royal-village-calgary-trivia",
+      "venueId": "browns-socialhouse-mount-royal-village-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/browns-socialhouse-mount-royal-village",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "cleaver-on-17th-calgary-trivia",
+      "venueId": "cleaver-on-17th-calgary",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/cleaver-on-17th",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/cleaver-on-17th",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "fionn-maccool-s-rocky-view-trivia",
+      "venueId": "fionn-maccool-s-rocky-view",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/fionn-maccool-s",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/fionn-maccool-s",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "high-line-brewing-calgary-trivia",
+      "venueId": "high-line-brewing-calgary",
+      "hostId": "trivia-daddy",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/high-line-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "hudsons-canada-s-pub-16061-macleod-trl-se-calgary-trivia",
+      "venueId": "hudsons-canada-s-pub-16061-macleod-trl-se-calgary",
+      "hostId": "wiseguy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/hudsons-canada-s-pub-3",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "hudsons-canada-s-pub-1201-5-st-sw-calgary-trivia",
+      "venueId": "hudsons-canada-s-pub-1201-5-st-sw-calgary",
+      "hostId": "wiseguy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/hudsons-canada-s-pub-2",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "local-public-eatery-barclay-calgary-trivia",
+      "venueId": "local-public-eatery-barclay-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/local-public-eatery-barclay",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "last-best-brewing-distilling-calgary-trivia",
+      "venueId": "last-best-brewing-distilling-calgary",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/last-best-brewing-distilling",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/last-best-brewing-distilling",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "madisons-restaurant-bar-calgary-trivia",
+      "venueId": "madisons-restaurant-bar-calgary",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/madisons-restaurant-bar",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/madisons-restaurant-bar",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "mickelson-national-golf-club-calgary-trivia",
+      "venueId": "mickelson-national-golf-club-calgary",
+      "hostId": "out-of-our-heads-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "18:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/mickelson-national-golf-club",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "molly-malone-s-irish-pub-calgary-trivia",
+      "venueId": "molly-malone-s-irish-pub-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/molly-malone-s-irish-pub-2",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "moose-s-beanery-bar-room-calgary-trivia",
+      "venueId": "moose-s-beanery-bar-room-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/moose-s-beanery-bar-room",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/moose-s-beanery-bar-room",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "mugs-pub-calgary-trivia",
+      "venueId": "mugs-pub-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/mugs-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "offside-pub-eatery-calgary-trivia",
+      "venueId": "offside-pub-eatery-calgary",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/offside-pub-eatery",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/offside-pub-eatery",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "pazzi-pizzeria-calgary-trivia",
+      "venueId": "pazzi-pizzeria-calgary",
+      "hostId": "out-of-our-heads-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/pazzi-pizzeria",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "penny-black-bar-kitchen-calgary-trivia",
+      "venueId": "penny-black-bar-kitchen-calgary",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "13:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/penny-black-bar-kitchen",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/penny-black-bar-kitchen",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "pinbar-calgary-trivia",
+      "venueId": "pinbar-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/pinbar",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "prairie-dog-brewing-calgary-trivia",
+      "venueId": "prairie-dog-brewing-calgary",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/prairie-dog-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/prairie-dog-brewing",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "railyard-brewing-calgary-trivia",
+      "venueId": "railyard-brewing-calgary",
+      "hostId": "wiseguy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/railyard-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "side-street-pub-grill-calgary-trivia",
+      "venueId": "side-street-pub-grill-calgary",
+      "hostId": "wiseguy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/side-street-pub-grill",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "stonegate-pub-calgary-trivia",
+      "venueId": "stonegate-pub-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/stonegate-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/stonegate-pub",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "tailgunner-brewing-acme-pizza-co-calgary-trivia",
+      "venueId": "tailgunner-brewing-acme-pizza-co-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/tailgunner-brewing-acme-pizza-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "banquet-mahogany-calgary-trivia",
+      "venueId": "banquet-mahogany-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/the-banquet-mahogany",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/the-banquet-mahogany",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "berwick-public-house-calgary-trivia",
+      "venueId": "berwick-public-house-calgary",
+      "hostId": "wiseguy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/the-berwick-public-house",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "cat-n-fiddle-pub-calgary-trivia",
+      "venueId": "cat-n-fiddle-pub-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/the-cat-n-fiddle-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "den-calgary-trivia",
+      "venueId": "den-calgary",
+      "hostId": "out-of-our-heads-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/the-den-2",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "hose-hound-neighbourhood-pub-calgary-trivia",
+      "venueId": "hose-hound-neighbourhood-pub-calgary",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/the-hose-and-hound-neighbourhood-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/the-hose-and-hound-neighbourhood-pub",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "king-s-head-eatery-music-room-calgary-trivia",
+      "venueId": "king-s-head-eatery-music-room-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/the-king-s-head-eatery-music-room",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "rec-room-deerfoot-calgary-trivia",
+      "venueId": "rec-room-deerfoot-calgary",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/the-rec-room-deerfoot",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "royal-pub-bankview-calgary-trivia",
+      "venueId": "royal-pub-bankview-calgary",
+      "hostId": "out-of-our-heads-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/the-royal-pub-bankview",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "ship-anchor-calgary-trivia",
+      "venueId": "ship-anchor-calgary",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/the-ship-anchor",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/the-ship-anchor",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "station-pub-grill-riverbend-calgary-trivia",
+      "venueId": "station-pub-grill-riverbend-calgary",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/the-station-pub-grill-riverbend",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/calgary/venues/the-station-pub-grill-riverbend",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "unicorn-calgary-trivia",
+      "venueId": "unicorn-calgary",
+      "hostId": "wiseguy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "18:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/the-unicorn",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "unicorn-on-4-calgary-trivia",
+      "venueId": "unicorn-on-4-calgary",
+      "hostId": "wiseguy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/the-unicorn-on-4",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "woody-s-taphouse-calgary-trivia",
+      "venueId": "woody-s-taphouse-calgary",
+      "hostId": "wiseguy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/calgary/venues/woody-s-taphouse",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "twisted-lizard-carstairs-trivia",
+      "venueId": "twisted-lizard-carstairs",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        5
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/carstairs-ab-ca/venues/the-twisted-lizard",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "rocky-view-brewing-company-cochrane-trivia",
+      "venueId": "rocky-view-brewing-company-cochrane",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/cochrane/venues/rocky-view-brewing-company",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "blowers-grafton-whyte-ave-edmonton-trivia",
+      "venueId": "blowers-grafton-whyte-ave-edmonton",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/blowers-grafton-whyte-ave",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "blowers-grafton-windermere-edmonton-trivia",
+      "venueId": "blowers-grafton-windermere-edmonton",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/blowers-grafton-windermere",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/edmonton/venues/blowers-grafton-windermere",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "boston-pizza-180-mayfield-common-northwest-edmonton-trivia",
+      "venueId": "boston-pizza-180-mayfield-common-northwest-edmonton",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/boston-pizza-13",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "boston-pizza-11440-106-st-edmonton-trivia",
+      "venueId": "boston-pizza-11440-106-st-edmonton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        5
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/boston-pizza-3",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/edmonton/venues/boston-pizza-3",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "brewsters-brewing-company-restaurant-meadowlark-edmonton-trivia",
+      "venueId": "brewsters-brewing-company-restaurant-meadowlark-edmonton",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/brewsters-brewing-company-restaurant-meadowlark",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/edmonton/venues/brewsters-brewing-company-restaurant-meadowlark",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "brewsters-unity-square-edmonton-trivia",
+      "venueId": "brewsters-unity-square-edmonton",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "18:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/brewsters-unity-square",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/edmonton/venues/brewsters-unity-square",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "caffrey-s-in-park-sherwood-park-trivia",
+      "venueId": "caffrey-s-in-park-sherwood-park",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/caffrey-s-in-the-park",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/edmonton/venues/caffrey-s-in-the-park",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "campio-brewing-edmonton-trivia",
+      "venueId": "campio-brewing-edmonton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/campio-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "central-social-hall-edmonton-trivia",
+      "venueId": "central-social-hall-edmonton",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/central-social-hall",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/edmonton/venues/central-social-hall",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "cork-barley-edmonton-trivia",
+      "venueId": "cork-barley-edmonton",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/cork-barley",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "crooked-mouth-pub-sherwood-park-trivia",
+      "venueId": "crooked-mouth-pub-sherwood-park",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "20:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/crooked-mouth-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "doyle-s-pub-edmonton-trivia",
+      "venueId": "doyle-s-pub-edmonton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/doyle-s-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "duggan-s-boundary-irish-pub-edmonton-trivia",
+      "venueId": "duggan-s-boundary-irish-pub-edmonton",
+      "hostId": "passing-the-bar-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/duggan-s-boundary-irish-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "evolution-wonderlounge-aka-evo-edmonton-trivia",
+      "venueId": "evolution-wonderlounge-aka-evo-edmonton",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/evolution-wonderlounge-aka-evo",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/edmonton/venues/evolution-wonderlounge-aka-evo",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "fargos-on-50th-edmonton-trivia",
+      "venueId": "fargos-on-50th-edmonton",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/fargos-on-50th",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "frank-s-community-pub-edmonton-trivia",
+      "venueId": "frank-s-community-pub-edmonton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/frank-s-community-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "hudsons-canada-s-pub-10307-82-ave-nw-edmonton-trivia",
+      "venueId": "hudsons-canada-s-pub-10307-82-ave-nw-edmonton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/hudsons-canada-s-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "joey-s-seafood-restaurants-sherwood-park-sherwood-park-trivia",
+      "venueId": "joey-s-seafood-restaurants-sherwood-park-sherwood-park",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/joey-s-seafood-restaurants-sherwood-park",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "local-public-eatery-sherwood-sherwood-park-trivia",
+      "venueId": "local-public-eatery-sherwood-sherwood-park",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "20:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/local-public-eatery-sherwood",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "mkt-fresh-food-beer-market-edmonton-trivia",
+      "venueId": "mkt-fresh-food-beer-market-edmonton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/mkt-fresh-food-beer-market",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "mimi-s-pub-edmonton-trivia",
+      "venueId": "mimi-s-pub-edmonton",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/mimi-s-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "next-5-brewing-devon-trivia",
+      "venueId": "next-5-brewing-devon",
+      "hostId": "trivial-instinct",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/next-5-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/edmonton/venues/next-5-brewing",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "original-joe-s-2323-rabbit-hill-rd-nw-edmonton-trivia",
+      "venueId": "original-joe-s-2323-rabbit-hill-rd-nw-edmonton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/original-joe-s-5",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "rendezvous-pub-edmonton-trivia",
+      "venueId": "rendezvous-pub-edmonton",
+      "hostId": "trivial-instinct",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/rendezvous-pub-2",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/edmonton/venues/rendezvous-pub-2",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "shenanigans-pub-grill-edmonton-trivia",
+      "venueId": "shenanigans-pub-grill-edmonton",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/shenanigans-pub-grill-2",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/edmonton/venues/shenanigans-pub-grill-2",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "tavern-on-whyte-edmonton-trivia",
+      "venueId": "tavern-on-whyte-edmonton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/tavern-on-whyte",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "bell-in-scona-brewery-edmonton-trivia",
+      "venueId": "bell-in-scona-brewery-edmonton",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/the-bell-in-scona-brewery",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/edmonton/venues/the-bell-in-scona-brewery",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "black-dog-freehouse-edmonton-trivia",
+      "venueId": "black-dog-freehouse-edmonton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "18:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/the-black-dog-freehouse",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "canadian-brewhouse-fort-saskatchewan-fort-saskatchewan-trivia",
+      "venueId": "canadian-brewhouse-fort-saskatchewan-fort-saskatchewan",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "canadian-brewhouse-manning-edmonton-trivia",
+      "venueId": "canadian-brewhouse-manning-edmonton",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "canadian-brewhouse-spruce-grove-spruce-grove-trivia",
+      "venueId": "canadian-brewhouse-spruce-grove-spruce-grove",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "den-pub-nisku-trivia",
+      "venueId": "den-pub-nisku",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/the-den-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "druid-irish-pub-edmonton-trivia",
+      "venueId": "druid-irish-pub-edmonton",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/the-druid-irish-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "pint-public-house-edmonton-trivia",
+      "venueId": "pint-public-house-edmonton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/the-pint-public-house",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "provincial-bar-lounge-edmonton-trivia",
+      "venueId": "provincial-bar-lounge-edmonton",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        5
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/the-provincial-bar-lounge",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "rec-room-south-edmonton-common-edmonton-trivia",
+      "venueId": "rec-room-south-edmonton-common-edmonton",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/the-rec-room-south-edmonton-common",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "rec-room-west-edmonton-mall-edmonton-trivia",
+      "venueId": "rec-room-west-edmonton-mall-edmonton",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/the-rec-room-west-edmonton-mall",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "sherlock-holmes-pub-campus-edmonton-trivia-2-1900",
+      "venueId": "sherlock-holmes-pub-campus-edmonton",
+      "hostId": "passing-the-bar-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/the-sherlock-holmes-pub-campus",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "sherlock-holmes-pub-campus-edmonton-trivia-4-2000",
+      "venueId": "sherlock-holmes-pub-campus-edmonton",
+      "hostId": "passing-the-bar-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/the-sherlock-holmes-pub-campus",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "sherlock-holmes-pub-downtown-edmonton-trivia",
+      "venueId": "sherlock-holmes-pub-downtown-edmonton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/the-sherlock-holmes-pub-downtown",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "sherlock-holmes-pub-north-edmonton-trivia",
+      "venueId": "sherlock-holmes-pub-north-edmonton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/the-sherlock-holmes-pub-north",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "sherlock-holmes-pub-gaming-lounge-sherwood-park-sherwood-par-trivia",
+      "venueId": "sherlock-holmes-pub-gaming-lounge-sherwood-park-sherwood-par",
+      "hostId": "passing-the-bar-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/edmonton/venues/the-sherlock-holmes-pub-and-gaming-lounge-sherwood-park",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "blackhorse-pub-fort-mcmurray-trivia",
+      "venueId": "blackhorse-pub-fort-mcmurray",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/fort-mcmurray-ab-ca/venues/blackhorse-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "kickin-horse-saloon-fort-mcmurray-trivia",
+      "venueId": "kickin-horse-saloon-fort-mcmurray",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/fort-mcmurray-ab-ca/venues/kickin-horse-saloon",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/fort-mcmurray-ab-ca/venues/kickin-horse-saloon",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "leduc-brewing-company-leduc-trivia",
+      "venueId": "leduc-brewing-company-leduc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/leduc/venues/leduc-brewing-company",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/leduc/venues/leduc-brewing-company",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "smitty-s-restaurant-lounge-leduc-leduc-trivia",
+      "venueId": "smitty-s-restaurant-lounge-leduc-leduc",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/leduc/venues/smitty-s-restaurant-lounge-leduc",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "canadian-brewhouse-leduc-leduc-trivia",
+      "venueId": "canadian-brewhouse-leduc-leduc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "big-beaver-brewing-okotoks-trivia",
+      "venueId": "big-beaver-brewing-okotoks",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/okotoks/venues/big-beaver-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "canadian-brewhouse-red-deer-red-deer-trivia",
+      "venueId": "canadian-brewhouse-red-deer-red-deer",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "st-louis-bar-grill-375-st-albert-trl-st-albert-trivia",
+      "venueId": "st-louis-bar-grill-375-st-albert-trl-st-albert",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        5
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/st-albert-ab-ca/venues/st-louis-bar-grill-13",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "last-chance-pub-grill-tofield-trivia",
+      "venueId": "last-chance-pub-grill-tofield",
+      "hostId": "tipsy-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/tofield-ab-ca/venues/last-chance-pub-and-grill",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "boston-pizza-westmount-edmonton-trivia",
+      "venueId": "boston-pizza-westmount-edmonton",
+      "name": "Trivia Tuesdays",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-westmount-presents-trivia-tuesdays-at-boston-pizza-westmount-2026-12-08/",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-15"
+    },
+    {
+      "id": "boston-pizza-ordze-sherwood-park-2026-12-03",
+      "venueId": "boston-pizza-ordze-sherwood-park",
+      "name": "Thursday Trivia Night Extravaganza",
+      "kind": "trivia",
+      "date": "2026-12-03",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "end": "21:00",
+      "fee": "paid",
+      "prize": "cash",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-sherwood-park-presents-thursday-trivia-night-extravaganza-19/",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-03",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://events.bostonpizza.com/events/details/boston-pizza-sherwood-park-presents-thursday-trivia-night-extravaganza-19/",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "person",
+            "amountCents": 200
+          }
+        ]
+      }
     }
   ],
   "hosts": [
@@ -26449,6 +30585,41 @@
       "id": "halifax-trivia",
       "name": "Halifax Trivia",
       "website": "https://trivianearme.net/companies/halifax-trivia"
+    },
+    {
+      "id": "tipsy-trivia",
+      "name": "Tipsy Trivia",
+      "website": "https://trivianearme.net/companies/tipsy-trivia"
+    },
+    {
+      "id": "out-of-our-heads-trivia",
+      "name": "Out Of Our Heads Trivia",
+      "website": "https://trivianearme.net/companies/out-of-our-heads-trivia"
+    },
+    {
+      "id": "people-over-phones-inc",
+      "name": "People Over Phones",
+      "website": "https://trivianearme.net/companies/people-over-phones-inc"
+    },
+    {
+      "id": "trivia-daddy",
+      "name": "Trivia Daddy",
+      "website": "https://trivianearme.net/companies/trivia-daddy-passing-time-with-craig"
+    },
+    {
+      "id": "wiseguy-trivia",
+      "name": "Wiseguy Trivia",
+      "website": "https://trivianearme.net/companies/wiseguy-trivia"
+    },
+    {
+      "id": "passing-the-bar-trivia",
+      "name": "Passing The Bar Trivia",
+      "website": "https://trivianearme.net/companies/passing-the-bar-trivia"
+    },
+    {
+      "id": "trivial-instinct",
+      "name": "Trivial Instinct",
+      "website": "https://trivianearme.net/companies/trivial-instinct"
     }
   ],
   "exceptions": [
