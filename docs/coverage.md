@@ -111,3 +111,14 @@ Re-read four host schedules and extended each still-listed recurring schedule to
 - **Syracuse Trivia Company** (weekly schedule): all 45 unchanged. The host still writes Home Team Pub’s time as “7:30” without “pm”.
 - **Trivia Nights Live** (the same anonymous public schedule query as before): all 43 unchanged.
 - **[Private Label Trivia](https://www.privatelabeltrivia.com/our-trivia-events):** 25 schedules match by venue, weekday and time. Match Eatery North Bay is now limited to the 2nd and 4th Wednesdays, as the host states. Eight venues listed with Ruby’s :29/:59 start times were left unchanged. Wild Wing “Toronto” was not added because no location was given.
+
+## December 2: Nunavut, Northwest Territories, Yukon and Labrador
+
+Searched every inhabited community in the three territories and in Labrador for bar trivia, using web searches, local event calendars and Eventbrite. The local calendars were What's Up Yukon, Cabin Radio, Gateway Labrador and the Yukon Inn. Eventbrite trivia and quiz searches covered the 17 largest communities. Two current listings were found, both in Whitehorse and both dated events. Yukon Brewing's [After Dark Series: Christmas Trivia](https://www.eventbrite.ca/e/after-dark-series-christmas-trivia-tickets-2005716677575) is on December 12 at 8pm, with CAD 20 Eventbrite tickets. Queer Yukon's [Queers & Beers Trivia Night](https://whatsupyukon.com/event/queers-and-beers-trivia-night/) at Baked Café, Whitehorse, on December 15 at 6:30pm, with teams of up to five. Whitehorse has a new regional page and a built-in search centre.
+
+Held back:
+- **Whitehorse:** the Boiler Room Bar's Thursday trivia (Yukon Inn) has a listing dated only July 2023, and the hotel's events page currently shows none. Winterlong Brewing's themed trivia nights are one-off; the last was February 28, 2026.
+- **Yellowknife:** The Underground hosted a one-off trivia night in July 2026 and drag trivia, with no current dates.
+- **Iqaluit:** the Storehouse Bar & Grill appears only in undated reviews mentioning a trivia night.
+
+No current schedule was found anywhere else in Yukon, the Northwest Territories, Nunavut or Labrador, including Happy Valley-Goose Bay and Labrador City. Several Nunavut communities restrict alcohol sales. Small-community trivia is often posted only on Facebook, which this research did not cover, so absence here is not proof that none exists.

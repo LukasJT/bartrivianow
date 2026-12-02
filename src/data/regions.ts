@@ -44,6 +44,7 @@ export const zones = {
  centralny: ['Central New York','Centre de l’État de New York',43.0481,-76.1474],
  capitalny: ['Capital Region & Upper Hudson','Région de la capitale et Haut-Hudson',42.6526,-73.7562],
  hudsonvalley: ['Lower Hudson Valley','Basse vallée de l’Hudson',41.0340,-73.7629],
+ whitehorse: ['Whitehorse & Yukon','Whitehorse et Yukon',60.7212,-135.0568],
 } as const;
 export type Region = keyof typeof zones;
 export type Locale = 'en' | 'fr';

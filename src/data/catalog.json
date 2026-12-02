@@ -9673,6 +9673,40 @@
       "website": "https://www.tourismeoutaouais.com/en/where-to-eat/pub-demonts/",
       "timezone": "America/Toronto",
       "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "baked-cafe-whitehorse",
+      "name": "Baked Café",
+      "city": "Whitehorse",
+      "province": "YT",
+      "address": "100 Main Street, Horwoods Mall",
+      "regions": [
+        "whitehorse"
+      ],
+      "point": [
+        60.720169,
+        -135.050835
+      ],
+      "website": "https://whatsupyukon.com/event/queers-and-beers-trivia-night/",
+      "timezone": "America/Whitehorse",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "yukon-brewing-whitehorse",
+      "name": "Yukon Brewing",
+      "city": "Whitehorse",
+      "province": "YT",
+      "address": "102 Copper Road",
+      "regions": [
+        "whitehorse"
+      ],
+      "point": [
+        60.737624,
+        -135.07894
+      ],
+      "website": "https://www.eventbrite.ca/e/after-dark-series-christmas-trivia-tickets-2005716677575",
+      "timezone": "America/Whitehorse",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
     }
   ],
   "series": [
@@ -25106,6 +25140,58 @@
         "checked": "2026-12-02"
       },
       "validUntil": "2027-01-01"
+    },
+    {
+      "id": "baked-cafe-whitehorse-queers-beers-2026-12-15",
+      "venueId": "baked-cafe-whitehorse",
+      "hostId": "queer-yukon",
+      "name": "Queers & Beers Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-15",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "other",
+      "language": "unknown",
+      "teamMax": 5,
+      "evidence": {
+        "url": "https://whatsupyukon.com/event/queers-and-beers-trivia-night/",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-15"
+    },
+    {
+      "id": "yukon-brewing-whitehorse-christmas-trivia-2026-12-12",
+      "venueId": "yukon-brewing-whitehorse",
+      "name": "After Dark Series: Christmas Trivia",
+      "kind": "trivia",
+      "date": "2026-12-12",
+      "days": [
+        6
+      ],
+      "time": "20:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/after-dark-series-christmas-trivia-tickets-2005716677575",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-12",
+      "buyIn": {
+        "currency": "CAD",
+        "sourceUrl": "https://www.eventbrite.ca/e/after-dark-series-christmas-trivia-tickets-2005716677575",
+        "checked": "2026-12-02",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "person",
+            "amountCents": 2000
+          }
+        ]
+      }
     }
   ],
   "hosts": [
@@ -25260,6 +25346,11 @@
       "id": "binge-thinkers",
       "name": "Binge Thinkers Trivia",
       "website": "https://www.eventbrite.ca/o/binge-thinkers-29271978493"
+    },
+    {
+      "id": "queer-yukon",
+      "name": "Queer Yukon Society",
+      "website": "https://www.queeryukon.com/upcoming-events"
     }
   ],
   "exceptions": [
