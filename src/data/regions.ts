@@ -22,6 +22,7 @@ export const zones = {
  waterloo: ['Waterloo Region','Région de Waterloo',43.450,-80.490],
  london: ['London area','Région de London',42.9849,-81.2453],
  ottawa: ['Ottawa area','Région d’Ottawa',45.4215,-75.6972],
+ cornwall: ['Cornwall & SD&G','Cornwall et SDG',45.0213,-74.7303],
  montreal: ['Montréal area','Région de Montréal',45.5019,-73.5674],
  estrie: ['Eastern Townships','Cantons-de-l’Est',45.205,-72.750],
  cotenord: ['Côte-Nord','Côte-Nord',50.213,-66.375],

@@ -16,6 +16,7 @@ const supportedCities = [
   ['Waterloo', 'ON', 43.4643, -80.5204],
   ['London', 'ON', zones.london[2], zones.london[3]],
   ['Ottawa', 'ON', zones.ottawa[2], zones.ottawa[3]],
+  ['Cornwall', 'ON', zones.cornwall[2], zones.cornwall[3]],
   ['Montréal', 'QC', zones.montreal[2], zones.montreal[3]],
   ['Thunder Bay', 'ON', zones.thunderbay[2], zones.thunderbay[3]],
   ['Sudbury', 'ON', zones.sudbury[2], zones.sudbury[3]],

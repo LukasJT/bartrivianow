@@ -280,3 +280,23 @@ Re-checked every series that had expired or was due to expire within a week.
 - Left to expire, no current listing found: the five Randolph TTMC nights (series ended Nov 24),
   Exchange Brewery's weekly trivia, Brutopia (page not updated past early November), Local Hollow
   (gone from DJ Trivia), Tuco's, Torque Brewing, and the one-off events that have already happened.
+
+## December 2: Ontario small-town Eventbrite sweep
+
+Method: Eventbrite `/d/canada--<town>/trivia/` for 61 Ontario cities and towns on the phase-10 gap
+list, each new lead opened for its date, time, organizer and price; Team Trivia's Denver index
+re-checked at the same time (its only two unlisted venues run music bingo, not trivia).
+
+Added 16 venues. Weekly: ruby PUB TRIVIA at Barnacles Beerhouse (Port Stanley), The Tipsy Fox
+(Listowel), Fox & John's (Whitby) and Kings Tavern (Keswick); Hub of Trivia & Events at Boston Pizza
+Rockland; Kelly's Travelling Trivia Show at The Red Lion (Port Perry); People Over Phones at The Brew
+House on the Grand (Fergus); Jazzy's (Perth, $5). Dated: Four Fathers Brewing (Cambridge, four
+Tuesdays), Kelsey's Cornwall (ruby PUB TRIVIA starts Jan 5; new Cornwall & SD&G area), Boston Pizza
+Ajax, Aurora and Lindsay themed nights, The Toad Stool (Oshawa), Donaleigh's (Barrie) and Thornbury
+Craft Co.
+
+Held back: Kōna Lakeshore (ticketed all-you-can-eat sushi dinners), Lindsay Golf & Country Club and
+Royal Stouffville Golf Course (golf clubs), a singles mixer, library, church, college, university and
+community-club quizzes, and the undated Durham Region tourism roundup (Chronicle Brewery, 99 King,
+Tilted Glass, Waltzing Weasel, Torchbearer, Bollocks), with no current listing for those nights. Eventbrite
+showed no local trivia for Dryden, Kenora, Sault Ste. Marie, Chatham, Kapuskasing or Kirkland Lake.

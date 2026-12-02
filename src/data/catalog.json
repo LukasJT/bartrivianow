@@ -18122,6 +18122,278 @@
       "locationEvidence": "https://www.eventbrite.com/e/broadway-trivia-tickets-2004694826190",
       "website": "https://www.eventbrite.com/e/broadway-trivia-tickets-2004694826190",
       "timezone": "America/Vancouver"
+    },
+    {
+      "id": "four-fathers-brewing-cambridge",
+      "name": "Four Fathers Brewing Co.",
+      "city": "Cambridge",
+      "province": "ON",
+      "address": "125 Guelph Avenue",
+      "regions": [
+        "waterloo"
+      ],
+      "point": [
+        43.434762,
+        -80.311649
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.eventbrite.ca/e/marvel-trivia-at-four-fathers-brewing-co-tickets-2005472063929",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "boston-pizza-ajax",
+      "name": "Boston Pizza",
+      "city": "Ajax",
+      "province": "ON",
+      "address": "8 Salem Road South",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.862882,
+        -79.015709
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.eventbrite.ca/e/elf-trivia-night-boston-pizza-ajax-tickets-2003687878382",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "boston-pizza-aurora",
+      "name": "Boston Pizza",
+      "city": "Aurora",
+      "province": "ON",
+      "address": "8 First Commerce Drive",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        44.011959,
+        -79.414415
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.eventbrite.ca/e/the-office-trivia-night-dwight-edition-boston-pizza-aurora-tickets-2005632339317",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "boston-pizza-lindsay",
+      "name": "Boston Pizza",
+      "city": "Lindsay",
+      "province": "ON",
+      "address": "435 Kent Street West",
+      "regions": [
+        "kawarthas"
+      ],
+      "point": [
+        44.348452,
+        -78.764617
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/the-office-trivia-night-holiday-episodes-boston-pizza-lindsay-tickets-2003687737962",
+      "website": "https://www.eventbrite.ca/e/the-office-trivia-night-holiday-episodes-boston-pizza-lindsay-tickets-2003687737962",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "boston-pizza-rockland",
+      "name": "Boston Pizza",
+      "city": "Clarence-Rockland",
+      "province": "ON",
+      "address": "3002 Richelieu Street",
+      "regions": [
+        "ottawa"
+      ],
+      "point": [
+        45.533537,
+        -75.30626
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.eventbrite.ca/e/wednesday-trivia-at-boston-pizza-rockland-tickets-1979735649621",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "barnacles-beerhouse-port-stanley",
+      "name": "The Barnacles Beerhouse",
+      "city": "Port Stanley",
+      "province": "ON",
+      "address": "170 William Street",
+      "regions": [
+        "london"
+      ],
+      "point": [
+        42.662596,
+        -81.216306
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/monday-night-trivia-at-barnacles-beerhouse-in-port-stanley-tickets-1999216584622",
+      "website": "https://www.eventbrite.ca/e/monday-night-trivia-at-barnacles-beerhouse-in-port-stanley-tickets-1999216584622",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "kelseys-cornwall",
+      "name": "Kelsey's",
+      "city": "Cornwall",
+      "province": "ON",
+      "address": "960 Brookdale Avenue",
+      "regions": [
+        "cornwall"
+      ],
+      "point": [
+        45.023869,
+        -74.74899
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-kelseys-in-cornwall-tickets-2005597114960",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "tipsy-fox-listowel",
+      "name": "The Tipsy Fox",
+      "city": "Listowel",
+      "province": "ON",
+      "address": "300 Mitchell Road South",
+      "regions": [
+        "stratford"
+      ],
+      "point": [
+        43.734294,
+        -80.966236
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/monday-night-trivia-at-the-tipsy-fox-in-listowel-tickets-2004547893711",
+      "website": "https://www.eventbrite.ca/e/monday-night-trivia-at-the-tipsy-fox-in-listowel-tickets-2004547893711",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "fox-and-johns-whitby",
+      "name": "Fox & John's",
+      "city": "Whitby",
+      "province": "ON",
+      "address": "304 Taunton Road East",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.91751,
+        -78.947425
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-fox-johns-in-whitby-tickets-2005597029705",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "toad-stool-pub-oshawa",
+      "name": "The Toad Stool Pub",
+      "city": "Oshawa",
+      "province": "ON",
+      "address": "701 Grandview Street North",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.923074,
+        -78.838568
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.eventbrite.ca/e/trivia-night-oshawa-on-the-toadstool-pub-tickets-1998747769383",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "red-lion-port-perry",
+      "name": "The Red Lion Bar & Grill",
+      "city": "Port Perry",
+      "province": "ON",
+      "address": "15 Water Street",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        44.101829,
+        -78.939241
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/trivia-night-port-perry-on-the-red-lion-tickets-1998749583810",
+      "website": "https://www.eventbrite.ca/e/trivia-night-port-perry-on-the-red-lion-tickets-1998749583810",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "thornbury-craft-co",
+      "name": "Thornbury Craft Co. Cider & Brew House",
+      "city": "Thornbury",
+      "province": "ON",
+      "address": "90 King Street East",
+      "regions": [
+        "simcoe"
+      ],
+      "point": [
+        44.559887,
+        -80.446341
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/holiday-trivia-tickets-2005046243288",
+      "website": "https://www.eventbrite.ca/e/holiday-trivia-tickets-2005046243288",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "donaleighs-irish-public-house-barrie",
+      "name": "Donaleigh's Irish Public House",
+      "city": "Barrie",
+      "province": "ON",
+      "address": "28 Dunlop Street East",
+      "regions": [
+        "simcoe"
+      ],
+      "point": [
+        44.389269,
+        -79.68936
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.eventbrite.com/e/christmas-trivia-tickets-2004743646212",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "jazzys-perth",
+      "name": "Jazzy's",
+      "city": "Perth",
+      "province": "ON",
+      "address": "39 Gore Street East",
+      "regions": [
+        "lanark"
+      ],
+      "point": [
+        44.90042,
+        -76.250099
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.eventbrite.com/e/jazzys-trivia-night-tickets-2003525358280",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "brew-house-on-the-grand-fergus",
+      "name": "The Brew House on the Grand",
+      "city": "Fergus",
+      "province": "ON",
+      "address": "170 St. David Street South",
+      "regions": [
+        "waterloo"
+      ],
+      "point": [
+        43.705714,
+        -80.377141
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/fergus-ontario-pop-quiz-tuesday-brew-house-on-the-grand-tickets-2000199110383",
+      "website": "https://www.eventbrite.ca/e/fergus-ontario-pop-quiz-tuesday-brew-house-on-the-grand-tickets-2000199110383",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "kings-tavern-keswick",
+      "name": "Kings Tavern",
+      "city": "Keswick",
+      "province": "ON",
+      "address": "213 The Queensway South, Unit 14/15",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        44.22891,
+        -79.464633
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/monday-night-trivia-at-kings-tavern-in-keswick-tickets-1993268166744",
+      "website": "https://www.eventbrite.ca/e/monday-night-trivia-at-kings-tavern-in-keswick-tickets-1993268166744",
+      "timezone": "America/Toronto"
     }
   ],
   "series": [
@@ -43088,6 +43360,749 @@
       },
       "validUntil": "2026-12-19",
       "teamMax": 6
+    },
+    {
+      "id": "four-fathers-brewing-cambridge-trivia-2026-12-08",
+      "venueId": "four-fathers-brewing-cambridge",
+      "name": "Under the Sea Trivia",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/under-the-sea-trivia-at-four-fathers-brewing-co-tickets-2005534511712",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-08",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/under-the-sea-trivia-at-four-fathers-brewing-co-tickets-2005534511712",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "four-fathers-brewing-cambridge-trivia-2026-12-15",
+      "venueId": "four-fathers-brewing-cambridge",
+      "name": "Marvel Trivia",
+      "kind": "trivia",
+      "date": "2026-12-15",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/marvel-trivia-at-four-fathers-brewing-co-tickets-2005472063929",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-15",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/marvel-trivia-at-four-fathers-brewing-co-tickets-2005472063929",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "four-fathers-brewing-cambridge-trivia-2026-12-22",
+      "venueId": "four-fathers-brewing-cambridge",
+      "name": "Everything Christmas Trivia",
+      "kind": "trivia",
+      "date": "2026-12-22",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/everything-christmas-trivia-at-four-fathers-brewing-co-tickets-2005469387925",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-22",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/everything-christmas-trivia-at-four-fathers-brewing-co-tickets-2005469387925",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "four-fathers-brewing-cambridge-trivia-2026-12-29",
+      "venueId": "four-fathers-brewing-cambridge",
+      "name": "2026: A Year in Review Trivia",
+      "kind": "trivia",
+      "date": "2026-12-29",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/2026-a-year-in-review-trivia-at-four-fathers-brewing-co-tickets-2005469458135",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-29",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/2026-a-year-in-review-trivia-at-four-fathers-brewing-co-tickets-2005469458135",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "boston-pizza-ajax-trivia-2026-12-08",
+      "venueId": "boston-pizza-ajax",
+      "hostId": "hub-of-trivia",
+      "name": "ELF Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/elf-trivia-night-boston-pizza-ajax-tickets-2003687878382",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-08",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/elf-trivia-night-boston-pizza-ajax-tickets-2003687878382",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "boston-pizza-aurora-trivia-2027-01-05",
+      "venueId": "boston-pizza-aurora",
+      "hostId": "hub-of-trivia",
+      "name": "The Office Trivia Night: Dwight Edition",
+      "kind": "trivia",
+      "date": "2027-01-05",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-office-trivia-night-dwight-edition-boston-pizza-aurora-tickets-2005632339317",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-05",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/the-office-trivia-night-dwight-edition-boston-pizza-aurora-tickets-2005632339317",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "boston-pizza-lindsay-trivia-2026-12-03",
+      "venueId": "boston-pizza-lindsay",
+      "hostId": "hub-of-trivia",
+      "name": "The Office Trivia Night: Holiday Episodes",
+      "kind": "trivia",
+      "date": "2026-12-03",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-office-trivia-night-holiday-episodes-boston-pizza-lindsay-tickets-2003687737962",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-03",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/the-office-trivia-night-holiday-episodes-boston-pizza-lindsay-tickets-2003687737962",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "boston-pizza-lindsay-trivia-2026-12-17",
+      "venueId": "boston-pizza-lindsay",
+      "hostId": "hub-of-trivia",
+      "name": "Home Alone Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-17",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/home-alone-trivia-night-boston-pizza-lindsay-tickets-2005289269185",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-17",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/home-alone-trivia-night-boston-pizza-lindsay-tickets-2005289269185",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "boston-pizza-rockland-trivia",
+      "venueId": "boston-pizza-rockland",
+      "hostId": "hub-of-trivia",
+      "name": "Wednesday Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/wednesday-trivia-at-boston-pizza-rockland-tickets-1979735649621",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/wednesday-trivia-at-boston-pizza-rockland-tickets-1979735649621",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "barnacles-beerhouse-port-stanley-trivia",
+      "venueId": "barnacles-beerhouse-port-stanley",
+      "hostId": "ruby-pub-trivia",
+      "name": "ruby PUB TRIVIA",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:30",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/monday-night-trivia-at-barnacles-beerhouse-in-port-stanley-tickets-1999216584622",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/monday-night-trivia-at-barnacles-beerhouse-in-port-stanley-tickets-1999216584622",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "kelseys-cornwall-trivia-2027-01-05",
+      "venueId": "kelseys-cornwall",
+      "hostId": "ruby-pub-trivia",
+      "name": "ruby PUB TRIVIA",
+      "kind": "trivia",
+      "date": "2027-01-05",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-kelseys-in-cornwall-tickets-2005597114960",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-05",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-kelseys-in-cornwall-tickets-2005597114960",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "kelseys-cornwall-trivia-2027-01-12",
+      "venueId": "kelseys-cornwall",
+      "hostId": "ruby-pub-trivia",
+      "name": "ruby PUB TRIVIA",
+      "kind": "trivia",
+      "date": "2027-01-12",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-kelseys-in-cornwall-tickets-2005597114960",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-12",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-kelseys-in-cornwall-tickets-2005597114960",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "kelseys-cornwall-trivia-2027-01-19",
+      "venueId": "kelseys-cornwall",
+      "hostId": "ruby-pub-trivia",
+      "name": "ruby PUB TRIVIA",
+      "kind": "trivia",
+      "date": "2027-01-19",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-kelseys-in-cornwall-tickets-2005597114960",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-19",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-kelseys-in-cornwall-tickets-2005597114960",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "kelseys-cornwall-trivia-2027-01-26",
+      "venueId": "kelseys-cornwall",
+      "hostId": "ruby-pub-trivia",
+      "name": "ruby PUB TRIVIA",
+      "kind": "trivia",
+      "date": "2027-01-26",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-kelseys-in-cornwall-tickets-2005597114960",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-26",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-kelseys-in-cornwall-tickets-2005597114960",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "tipsy-fox-listowel-trivia",
+      "venueId": "tipsy-fox-listowel",
+      "hostId": "ruby-pub-trivia",
+      "name": "ruby PUB TRIVIA",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "20:00",
+      "end": "21:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/monday-night-trivia-at-the-tipsy-fox-in-listowel-tickets-2004547893711",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/monday-night-trivia-at-the-tipsy-fox-in-listowel-tickets-2004547893711",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "fox-and-johns-whitby-trivia",
+      "venueId": "fox-and-johns-whitby",
+      "hostId": "ruby-pub-trivia",
+      "name": "ruby PUB TRIVIA",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-fox-johns-in-whitby-tickets-2005597029705",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-fox-johns-in-whitby-tickets-2005597029705",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "toad-stool-pub-oshawa-trivia-2026-12-08",
+      "venueId": "toad-stool-pub-oshawa",
+      "hostId": "kellys-travelling-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "22:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-night-oshawa-on-the-toadstool-pub-tickets-1998747769383",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-08",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/trivia-night-oshawa-on-the-toadstool-pub-tickets-1998747769383",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "red-lion-port-perry-trivia",
+      "venueId": "red-lion-port-perry",
+      "hostId": "kellys-travelling-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "18:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-night-port-perry-on-the-red-lion-tickets-1998749583810",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/trivia-night-port-perry-on-the-red-lion-tickets-1998749583810",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "thornbury-craft-co-trivia-2026-12-18",
+      "venueId": "thornbury-craft-co",
+      "name": "Holiday Trivia",
+      "kind": "trivia",
+      "date": "2026-12-18",
+      "days": [
+        5
+      ],
+      "time": "19:00",
+      "end": "22:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/holiday-trivia-tickets-2005046243288",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-18",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/holiday-trivia-tickets-2005046243288",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "donaleighs-irish-public-house-barrie-trivia-2026-12-14",
+      "venueId": "donaleighs-irish-public-house-barrie",
+      "name": "Christmas Trivia",
+      "kind": "trivia",
+      "date": "2026-12-14",
+      "days": [
+        1
+      ],
+      "time": "18:30",
+      "end": "20:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.com/e/christmas-trivia-tickets-2004743646212",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-14",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.com/e/christmas-trivia-tickets-2004743646212",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "jazzys-perth-trivia",
+      "venueId": "jazzys-perth",
+      "name": "Weekly Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "18:00",
+      "end": "19:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.com/e/jazzys-trivia-night-tickets-2003525358280",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.com/e/jazzys-trivia-night-tickets-2003525358280",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 500
+          }
+        ]
+      }
+    },
+    {
+      "id": "brew-house-on-the-grand-fergus-trivia",
+      "venueId": "brew-house-on-the-grand-fergus",
+      "hostId": "people-over-phones-inc",
+      "name": "POP Quiz",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "end": "22:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/fergus-ontario-pop-quiz-tuesday-brew-house-on-the-grand-tickets-2000199110383",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/fergus-ontario-pop-quiz-tuesday-brew-house-on-the-grand-tickets-2000199110383",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "kings-tavern-keswick-trivia",
+      "venueId": "kings-tavern-keswick",
+      "hostId": "ruby-pub-trivia",
+      "name": "ruby PUB TRIVIA",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:30",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/monday-night-trivia-at-kings-tavern-in-keswick-tickets-1993268166744",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/monday-night-trivia-at-kings-tavern-in-keswick-tickets-1993268166744",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
     }
   ],
   "hosts": [
@@ -43362,6 +44377,16 @@
       "id": "brass-facts-trivia",
       "name": "Brass Facts Trivia",
       "website": "https://trivianearme.net/companies/brass-facts-trivia"
+    },
+    {
+      "id": "hub-of-trivia",
+      "name": "Hub of Trivia & Events",
+      "website": "https://www.eventbrite.ca/e/wednesday-trivia-at-boston-pizza-rockland-tickets-1979735649621"
+    },
+    {
+      "id": "kellys-travelling-trivia",
+      "name": "Kelly's Travelling Trivia Show",
+      "website": "https://www.eventbrite.ca/e/trivia-night-port-perry-on-the-red-lion-tickets-1998749583810"
     }
   ],
   "exceptions": [
