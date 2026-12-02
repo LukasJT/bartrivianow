@@ -341,3 +341,12 @@ Bar-BQ and Shawn & Ed's Wednesday nights were re-verified.
 Held back: The Rec Room's Fandom Trivia (its listing mixes two venues and days), a ticketed burlesque show,
 Time Out Market (food hall), singles mixers, a curling club, a winery, a cinema, a community arts space,
 cultural-club fundraisers and an art gallery.
+
+## December 2: 1,000-place allevents sweep
+
+allevents.in trivia pages for the first 1,000 unswept places on the national list (ON 330, BC 200, AB 150,
+SK 90, NS 90, NB 60, NL 50, PE 30). 73 places returned events, but allevents falls back to similarly named
+U.S. towns for most small places, so only two new bar listings came out of it: the Kinsmen Christmas trivia
+at Match Eatery & Public House (Campbell River) and a holiday trivia night at The Lock Tender (Lockport, NY).
+Held back: a racetrack casino (Balzac), a sportsplex, a golf club, school and team fundraisers, and a
+cultural club.

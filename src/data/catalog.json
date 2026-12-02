@@ -18939,6 +18939,40 @@
       "locationEvidence": "https://www.eventbrite.ca/e/bingpot-trivia-game-show-south-vancouver-tickets-2005174557078",
       "website": "https://www.eventbrite.ca/e/bingpot-trivia-game-show-south-vancouver-tickets-2005174557078",
       "timezone": "America/Vancouver"
+    },
+    {
+      "id": "match-eatery-campbell-river",
+      "name": "Match Eatery & Public House",
+      "city": "Campbell River",
+      "province": "BC",
+      "address": "111 Saint Anns Road",
+      "regions": [
+        "campbellriver"
+      ],
+      "point": [
+        50.024214,
+        -125.242083
+      ],
+      "locationEvidence": "https://allevents.in/campbell-river/kinsmen-christmas-trivia-night/100002005203344181",
+      "website": "https://allevents.in/campbell-river/kinsmen-christmas-trivia-night/100002005203344181",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "lock-tender-lockport",
+      "name": "The Lock Tender",
+      "city": "Lockport",
+      "province": "NY",
+      "address": "4 Lock Street",
+      "regions": [
+        "buffalo"
+      ],
+      "point": [
+        43.171407,
+        -78.693361
+      ],
+      "locationEvidence": "https://allevents.in/lockport/home-alone-and-elf-holiday-trivia/100002004743707395",
+      "website": "https://allevents.in/lockport/home-alone-and-elf-holiday-trivia/100002004743707395",
+      "timezone": "America/New_York"
     }
   ],
   "series": [
@@ -45666,6 +45700,58 @@
             "type": "entry",
             "unit": "unspecified",
             "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "match-eatery-campbell-river-kinsmen-christmas-2026-12-15",
+      "venueId": "match-eatery-campbell-river",
+      "name": "Kinsmen Christmas Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-15",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/campbell-river/kinsmen-christmas-trivia-night/100002005203344181",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-15"
+    },
+    {
+      "id": "lock-tender-lockport-home-alone-elf-2026-12-03",
+      "venueId": "lock-tender-lockport",
+      "name": "Home Alone & Elf Holiday Trivia",
+      "kind": "trivia",
+      "date": "2026-12-03",
+      "days": [
+        4
+      ],
+      "time": "18:30",
+      "end": "20:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/lockport/home-alone-and-elf-holiday-trivia/100002004743707395",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-03",
+      "buyIn": {
+        "currency": "USD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://allevents.in/lockport/home-alone-and-elf-holiday-trivia/100002004743707395",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "person",
+            "amountCents": 1200
           }
         ]
       }
