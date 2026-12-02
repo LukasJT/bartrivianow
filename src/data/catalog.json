@@ -17918,6 +17918,210 @@
       "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
       "website": "https://www.eventbrite.ca/e/2003430013100",
       "timezone": "America/Regina"
+    },
+    {
+      "id": "mariner-brewing-coquitlam",
+      "name": "Mariner Brewing",
+      "city": "Coquitlam",
+      "province": "BC",
+      "address": "1100 Lansdowne Drive, Unit H",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.2773,
+        -122.809743
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.eventbrite.ca/e/monday-night-trivia-at-mariner-brewing-tickets-1978897748436",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "tumbleweeds-neighbourhood-pub-kamloops",
+      "name": "Tumbleweeds Neighbourhood Pub",
+      "city": "Kamloops",
+      "province": "BC",
+      "address": "5220 Bogetti Place",
+      "regions": [
+        "kamloops"
+      ],
+      "point": [
+        50.668365,
+        -120.182431
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/kamloops-pop-quiz-tuesday-tumbleweeds-pub-tickets-2004392988385",
+      "website": "https://www.eventbrite.ca/e/kamloops-pop-quiz-tuesday-tumbleweeds-pub-tickets-2004392988385",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "tonics-pub-grill-kelowna",
+      "name": "Tonics Pub & Grill",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "1654 Ellis Street",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.884603,
+        -119.493711
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/kelowna-pop-quiz-thursday-tonics-pub-tickets-2003379700614",
+      "website": "https://www.eventbrite.ca/e/kelowna-pop-quiz-thursday-tonics-pub-tickets-2003379700614",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "predator-ridge-vernon",
+      "name": "Predator Ridge",
+      "city": "Vernon",
+      "province": "BC",
+      "address": "301 Village Centre Place",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        50.188424,
+        -119.388002
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/vernon-pop-quiz-thursday-predator-ridge-tickets-2003413756476",
+      "website": "https://www.eventbrite.ca/e/vernon-pop-quiz-thursday-predator-ridge-tickets-2003413756476",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "macaloneys-distillery-brewery-saanich",
+      "name": "Macaloney's Distillery & Brewery",
+      "city": "Saanich",
+      "province": "BC",
+      "address": "761 Enterprise Crescent",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.484585,
+        -123.387072
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/macaloneys-wednesday-trivia-tickets-1990025655305",
+      "website": "https://www.eventbrite.ca/e/macaloneys-wednesday-trivia-tickets-1990025655305",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "whiski-jacks-pub-west-kelowna",
+      "name": "Whiski-Jack's Pub",
+      "city": "West Kelowna",
+      "province": "BC",
+      "address": "2442 Drought Road",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.8307,
+        -119.6278
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/west-kelowna-pop-quiz-thursday-whiski-jacks-tickets-2003379458891",
+      "website": "https://www.eventbrite.ca/e/west-kelowna-pop-quiz-thursday-whiski-jacks-tickets-2003379458891",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "original-joes-west-kelowna",
+      "name": "Original Joe's",
+      "city": "West Kelowna",
+      "province": "BC",
+      "address": "3000 Louie Drive, Unit 114",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.836671,
+        -119.617788
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/west-kelowna-pop-quiz-tuesday-original-joes-tickets-2002102910701",
+      "website": "https://www.eventbrite.ca/e/west-kelowna-pop-quiz-tuesday-original-joes-tickets-2002102910701",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "howe-sound-brewing-squamish",
+      "name": "Howe Sound Brewing",
+      "city": "Squamish",
+      "province": "BC",
+      "address": "37801 Cleveland Avenue",
+      "regions": [
+        "seatosky"
+      ],
+      "point": [
+        49.695451,
+        -123.156572
+      ],
+      "locationEvidence": "https://www.openstreetmap.org/search?query=Howe%20Sound%20Brewing%2C%2037801%20Cleveland%20Avenue%2C%20Squamish",
+      "website": "https://www.howesound.com/event-details/thirsty-thursday-trivia-squamish-2026-11-19-19-30",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "old-yale-brewing-chilliwack",
+      "name": "Old Yale Brewing",
+      "city": "Chilliwack",
+      "province": "BC",
+      "address": "44550 South Sumas Road, #404",
+      "regions": [
+        "fraservalley"
+      ],
+      "point": [
+        49.118083,
+        -121.991715
+      ],
+      "locationEvidence": "https://www.openstreetmap.org/search?query=Old%20Yale%20Brewing%2C%2044550%20South%20Sumas%20Road%2C%20Chilliwack",
+      "website": "https://bcaletrail.ca/event/trivia-tuesdays-at-old-yale-chilliwack/2024-07-30/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "fernie-taphouse-fernie",
+      "name": "The Fernie Taphouse",
+      "city": "Fernie",
+      "province": "BC",
+      "address": "691 1st Avenue",
+      "regions": [
+        "elkvalley"
+      ],
+      "point": [
+        49.504379,
+        -115.059517
+      ],
+      "locationEvidence": "https://www.openstreetmap.org/search?query=The%20Fernie%20Taphouse%2C%20691%201st%20Avenue%2C%20Fernie",
+      "website": "https://tourismfernie.com/events",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "the-pub-park-place-lodge-fernie",
+      "name": "The Pub Bar & Grill (Park Place Lodge)",
+      "city": "Fernie",
+      "province": "BC",
+      "address": "742 Highway 3",
+      "regions": [
+        "elkvalley"
+      ],
+      "point": [
+        49.507333,
+        -115.064741
+      ],
+      "locationEvidence": "https://www.openstreetmap.org/search?query=Park%20Place%20Lodge%2C%20742%20Highway%203%2C%20Fernie",
+      "website": "https://tourismfernie.com/events",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "thirsty-moose-pub-prince-george",
+      "name": "Thirsty Moose Pub",
+      "city": "Prince George",
+      "province": "BC",
+      "address": "3333 University Way",
+      "regions": [
+        "princegeorge"
+      ],
+      "point": [
+        53.891803,
+        -122.815093
+      ],
+      "locationEvidence": "https://www.eventbrite.com/e/broadway-trivia-tickets-2004694826190",
+      "website": "https://www.eventbrite.com/e/broadway-trivia-tickets-2004694826190",
+      "timezone": "America/Vancouver"
     }
   ],
   "series": [
@@ -44015,6 +44219,350 @@
         "checked": "2026-12-02"
       },
       "validUntil": "2027-01-01"
+    },
+    {
+      "id": "mariner-brewing-coquitlam-trivia",
+      "venueId": "mariner-brewing-coquitlam",
+      "name": "Monday Night Trivia",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "17:30",
+      "end": "20:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/monday-night-trivia-at-mariner-brewing-tickets-1978897748436",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "tumbleweeds-neighbourhood-pub-kamloops-trivia",
+      "venueId": "tumbleweeds-neighbourhood-pub-kamloops",
+      "hostId": "people-over-phones-inc",
+      "name": "POP Quiz",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "end": "20:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/kamloops-pop-quiz-tuesday-tumbleweeds-pub-tickets-2004392988385",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/kamloops-pop-quiz-tuesday-tumbleweeds-pub-tickets-2004392988385",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "tonics-pub-grill-kelowna-trivia",
+      "venueId": "tonics-pub-grill-kelowna",
+      "hostId": "people-over-phones-inc",
+      "name": "POP Quiz",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "18:00",
+      "end": "20:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/kelowna-pop-quiz-thursday-tonics-pub-tickets-2003379700614",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/kelowna-pop-quiz-thursday-tonics-pub-tickets-2003379700614",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "predator-ridge-vernon-trivia",
+      "venueId": "predator-ridge-vernon",
+      "hostId": "people-over-phones-inc",
+      "name": "POP Quiz",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "17:00",
+      "end": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/vernon-pop-quiz-thursday-predator-ridge-tickets-2003413756476",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/vernon-pop-quiz-thursday-predator-ridge-tickets-2003413756476",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "macaloneys-distillery-brewery-saanich-trivia",
+      "venueId": "macaloneys-distillery-brewery-saanich",
+      "name": "Wednesday Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "17:30",
+      "end": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/macaloneys-wednesday-trivia-tickets-1990025655305",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/macaloneys-wednesday-trivia-tickets-1990025655305",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "whiski-jacks-pub-west-kelowna-trivia",
+      "venueId": "whiski-jacks-pub-west-kelowna",
+      "hostId": "people-over-phones-inc",
+      "name": "POP Quiz",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "18:00",
+      "end": "20:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/west-kelowna-pop-quiz-thursday-whiski-jacks-tickets-2003379458891",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/west-kelowna-pop-quiz-thursday-whiski-jacks-tickets-2003379458891",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "original-joes-west-kelowna-trivia",
+      "venueId": "original-joes-west-kelowna",
+      "hostId": "people-over-phones-inc",
+      "name": "POP Quiz",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "17:00",
+      "end": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/west-kelowna-pop-quiz-tuesday-original-joes-tickets-2002102910701",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/west-kelowna-pop-quiz-tuesday-original-joes-tickets-2002102910701",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "howe-sound-brewing-squamish-trivia",
+      "venueId": "howe-sound-brewing-squamish",
+      "name": "Thirsty Thursday Trivia",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.howesound.com/event-details/thirsty-thursday-trivia-squamish-2026-11-19-19-30",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.howesound.com/event-details/thirsty-thursday-trivia-squamish-2026-11-19-19-30",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "old-yale-brewing-chilliwack-trivia",
+      "venueId": "old-yale-brewing-chilliwack",
+      "name": "Trivia Tuesdays",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "end": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://bcaletrail.ca/event/trivia-tuesdays-at-old-yale-chilliwack/2024-07-30/",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://bcaletrail.ca/event/trivia-tuesdays-at-old-yale-chilliwack/2024-07-30/",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "fernie-taphouse-fernie-trivia",
+      "venueId": "fernie-taphouse-fernie",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "gift-card",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://tourismfernie.com/events",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "the-pub-park-place-lodge-fernie-trivia",
+      "venueId": "the-pub-park-place-lodge-fernie",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "end": "22:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 8,
+      "evidence": {
+        "url": "https://tourismfernie.com/events",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://tourismfernie.com/events",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "thirsty-moose-pub-prince-george-broadway-2026-12-12",
+      "venueId": "thirsty-moose-pub-prince-george",
+      "name": "Broadway Trivia",
+      "kind": "trivia",
+      "date": "2026-12-12",
+      "days": [
+        6
+      ],
+      "time": "17:00",
+      "end": "19:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.com/e/broadway-trivia-tickets-2004694826190",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-12"
     }
   ],
   "hosts": [

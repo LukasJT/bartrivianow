@@ -243,3 +243,24 @@ every other Monday from Feb 9, 2026.
 Held back: 12 every-other-week or last-week-of-month nights with no anchor date, non-bar venues (CIBC
 Square, STACKT, Eataly, golf course, sports complex, escape room, coffee houses), and Canadian Brewhouse
 Winnipeg (paint night on the chain's list).
+
+## December 2: Phases 7–9 supplement — BC towns
+
+Method: Eventbrite `/d/canada--<town>/trivia/` for 37 BC towns outside the aggregator's city pages
+(Vancouver Island, Sunshine Coast, Sea-to-Sky, Fraser Valley, Okanagan, Kootenays, North), plus
+searches of Tourism Fernie, Explore Squamish and the BC Ale Trail calendars.
+
+Added 12 venues: Mariner Brewing (Coquitlam), Macaloney's (Saanich), Old Yale Brewing (Chilliwack),
+People Over Phones nights at Tumbleweeds (Kamloops), Tonics (Kelowna), Predator Ridge (Vernon),
+Whiski-Jack's and Original Joe's (West Kelowna), Howe Sound Brewing (new Squamish & Sea-to-Sky area),
+Fernie Taphouse and The Pub at Park Place Lodge (new Fernie & Elk Valley area), and a dated Broadway
+Trivia at the Thirsty Moose (Prince George).
+
+Held back: Fox & Oak and Locavore (Squamish), Backroads Brewing (Nelson), Barnside Brewing and Tapley's
+(Whistler) — listings with no current date; Tremendous Trivia Okanagan Eventbrite pages (latest dates
+2024–25); a Kinsmen fundraiser dinner (Campbell River), a convention-centre quiz (Prince Rupert), an
+art-gallery quiz (Brackendale) and an antakshari night (Surrey). Eventbrite showed no local trivia for
+Nanaimo, Duncan, Parksville, Port Alberni, Powell River, Sechelt, Mission, Maple Ridge, Revelstoke,
+Golden, Nelson, Castlegar, Trail, Cranbrook, Invermere, Williams Lake, Quesnel, Smithers, Terrace,
+Fort St. John, Dawson Creek, Kitimat, Osoyoos, Oliver or Hope (their searches returned Vancouver or
+Okanagan events only).

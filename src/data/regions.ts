@@ -60,6 +60,8 @@ export const zones = {
  comoxvalley: ['Comox Valley','Vallée de Comox',49.6866,-124.9936],
  kamloops: ['Kamloops & Thompson','Kamloops et Thompson',50.6745,-120.3273],
  okanagan: ['Okanagan','Okanagan',49.888,-119.496],
+ seatosky: ['Squamish & Sea-to-Sky','Squamish et Sea-to-Sky',49.7016,-123.1558],
+ elkvalley: ['Fernie & Elk Valley','Fernie et vallée de l’Elk',49.504,-115.0628],
  princegeorge: ['Prince George','Prince George',53.9171,-122.7497],
  regina: ['Regina','Regina',50.4452,-104.6189],
  saskatoon: ['Saskatoon','Saskatoon',52.1332,-106.67],
