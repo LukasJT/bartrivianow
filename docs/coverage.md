@@ -329,3 +329,15 @@ already listed.
 Refreshed: Brutopia's Monday trivia and the five Randolph Tuesday TTMC quiz nights (season still running).
 Exchange Brewery's weekly Wednesday trivia was replaced this week by a dated Christmas trivia night, so the
 weekly schedule stays expired. The other expired entries were one-off dated events.
+
+## December 2: major-city Eventbrite sweep
+
+Eventbrite trivia searches for 32 major cities. Weekly: Wentworth Sports Bar (Hamilton) and Kelsey's
+Georgetown (ruby PUB TRIVIA, Wednesdays), Mascot Brewery Etobicoke (Question Everything, Tuesdays), Taylight
+(Tuesdays) and Dublin Crossing (Wednesdays) in Vancouver (BINGPOT!), and High Fives Sports Pub (Ottawa,
+Trivia Fiends, alternate Thursdays). Dated: Dominion Tavern (Ottawa) and Bar Maaya (Toronto). The Forge
+Bar-BQ and Shawn & Ed's Wednesday nights were re-verified.
+
+Held back: The Rec Room's Fandom Trivia (its listing mixes two venues and days), a ticketed burlesque show,
+Time Out Market (food hall), singles mixers, a curling club, a winery, a cinema, a community arts space,
+cultural-club fundraisers and an art gallery.

@@ -18802,6 +18802,143 @@
       "locationEvidence": "https://www.eventbrite.ca/e/spruce-grove-boston-pizza-general-knowledge-digital-trivia-dec-4-7pm-tickets-2003744125619",
       "website": "https://www.eventbrite.ca/e/spruce-grove-boston-pizza-general-knowledge-digital-trivia-dec-4-7pm-tickets-2003744125619",
       "timezone": "America/Edmonton"
+    },
+    {
+      "id": "wentworth-sports-bar-hamilton",
+      "name": "Wentworth Sports Bar",
+      "city": "Hamilton",
+      "province": "ON",
+      "address": "2100 Main Street West",
+      "regions": [
+        "horseshoe"
+      ],
+      "point": [
+        43.247922,
+        -79.946037
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-wentworth-sports-bar-complex-in-hamilton-tickets-2003571296683",
+      "website": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-wentworth-sports-bar-complex-in-hamilton-tickets-2003571296683",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "kelseys-georgetown",
+      "name": "Kelsey's Georgetown",
+      "city": "Halton Hills",
+      "province": "ON",
+      "address": "256 Guelph Street",
+      "regions": [
+        "gta",
+        "horseshoe"
+      ],
+      "point": [
+        43.649181,
+        -79.895916
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-kelseys-in-georgetown-tickets-1984230238056",
+      "website": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-kelseys-in-georgetown-tickets-1984230238056",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "high-fives-sports-pub-ottawa",
+      "name": "High Fives Sports Pub",
+      "city": "Ottawa",
+      "province": "ON",
+      "address": "1876 Robertson Road",
+      "regions": [
+        "ottawa"
+      ],
+      "point": [
+        45.326686,
+        -75.820809
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/ottawa-bi-weekly-pub-trivia-tickets-2003939315437",
+      "website": "https://www.eventbrite.ca/e/ottawa-bi-weekly-pub-trivia-tickets-2003939315437",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "dominion-tavern-ottawa",
+      "name": "Dominion Tavern",
+      "city": "Ottawa",
+      "province": "ON",
+      "address": "33 York Street",
+      "regions": [
+        "ottawa"
+      ],
+      "point": [
+        45.428005,
+        -75.69384
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/metal-goth-horror-trivia-night-tickets-2004988868679",
+      "website": "https://www.eventbrite.ca/e/metal-goth-horror-trivia-night-tickets-2004988868679",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "bar-maaya-toronto",
+      "name": "Bar Maaya",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "244 Adelaide Street West",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.648358,
+        -79.388958
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/friends-trivia-christmas-episode-edition-at-bar-maaya-tickets-2005099276913",
+      "website": "https://www.eventbrite.ca/e/friends-trivia-christmas-episode-edition-at-bar-maaya-tickets-2005099276913",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "mascot-brewery-etobicoke",
+      "name": "Mascot Brewery Etobicoke",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "37 Advance Road",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.633359,
+        -79.52785
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/question-everything-trivia-mascot-brewery-tickets-1993820234995",
+      "website": "https://www.eventbrite.ca/e/question-everything-trivia-mascot-brewery-tickets-1993820234995",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "taylight-vancouver",
+      "name": "Taylight Local Craft Beer & Kitchen",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "990 Smithe Street",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.281883,
+        -123.124164
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/bingpot-trivia-game-show-downtown-vancouver-tickets-2005174834909",
+      "website": "https://www.eventbrite.ca/e/bingpot-trivia-game-show-downtown-vancouver-tickets-2005174834909",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "dublin-crossing-vancouver",
+      "name": "Dublin Crossing",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "466 Southwest Marine Drive",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.209508,
+        -123.116192
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/bingpot-trivia-game-show-south-vancouver-tickets-2005174557078",
+      "website": "https://www.eventbrite.ca/e/bingpot-trivia-game-show-south-vancouver-tickets-2005174557078",
+      "timezone": "America/Vancouver"
     }
   ],
   "series": [
@@ -20672,10 +20809,10 @@
       "prize": "unknown",
       "language": "unknown",
       "evidence": {
-        "url": "https://www.eventbrite.com/o/hub-of-the-hammer-event-planning-18008483100",
-        "checked": "2026-11-16"
+        "url": "https://www.eventbrite.ca/e/wednesday-trivia-at-shawn-and-eds-dundas-tickets-1979483412172",
+        "checked": "2026-12-02"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-13",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://www.eventbrite.com/o/hub-of-the-hammer-event-planning-18008483100",
@@ -29593,10 +29730,10 @@
       "prize": "unknown",
       "language": "unknown",
       "evidence": {
-        "url": "https://www.rubyentertainment.ca/where-to-play-ruby-pub-trivia",
-        "checked": "2026-11-17"
+        "url": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-the-forge-bar-bq-in-ancaster-tickets-1999857913855",
+        "checked": "2026-12-02"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-13"
     },
     {
       "id": "kelsey-s-georgetown-georgetown-ruby-pub-trivia-3",
@@ -45286,6 +45423,252 @@
           }
         ]
       }
+    },
+    {
+      "id": "wentworth-sports-bar-hamilton-trivia",
+      "venueId": "wentworth-sports-bar-hamilton",
+      "hostId": "ruby-pub-trivia",
+      "name": "ruby PUB TRIVIA",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "end": "21:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-wentworth-sports-bar-complex-in-hamilton-tickets-2003571296683",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-13",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-wentworth-sports-bar-complex-in-hamilton-tickets-2003571296683",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "kelseys-georgetown-trivia",
+      "venueId": "kelseys-georgetown",
+      "hostId": "ruby-pub-trivia",
+      "name": "ruby PUB TRIVIA",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "end": "21:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-kelseys-in-georgetown-tickets-1984230238056",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-13",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-kelseys-in-georgetown-tickets-1984230238056",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "high-fives-sports-pub-ottawa-trivia",
+      "venueId": "high-fives-sports-pub-ottawa",
+      "hostId": "trivia-fiends",
+      "name": "Bi-Weekly Pub Trivia",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "interval": 2,
+      "anchor": "2026-12-10",
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/ottawa-bi-weekly-pub-trivia-tickets-2003939315437",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-21",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/ottawa-bi-weekly-pub-trivia-tickets-2003939315437",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "dominion-tavern-ottawa-metal-goth-horror-2026-12-03",
+      "venueId": "dominion-tavern-ottawa",
+      "name": "Metal, Goth & Horror Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-03",
+      "days": [
+        4
+      ],
+      "time": "18:30",
+      "end": "21:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/metal-goth-horror-trivia-night-tickets-2004988868679",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-03",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/metal-goth-horror-trivia-night-tickets-2004988868679",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "bar-maaya-toronto-friends-2026-12-17",
+      "venueId": "bar-maaya-toronto",
+      "name": "Friends Trivia: Christmas Episode Edition",
+      "kind": "trivia",
+      "date": "2026-12-17",
+      "days": [
+        4
+      ],
+      "time": "18:30",
+      "end": "21:30",
+      "fee": "paid",
+      "prize": "cash",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/friends-trivia-christmas-episode-edition-at-bar-maaya-tickets-2005099276913",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "mascot-brewery-etobicoke-trivia",
+      "venueId": "mascot-brewery-etobicoke",
+      "hostId": "question-everything",
+      "name": "Question Everything Trivia",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "22:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/question-everything-trivia-mascot-brewery-tickets-1993820234995",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-05",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/question-everything-trivia-mascot-brewery-tickets-1993820234995",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "taylight-vancouver-trivia",
+      "venueId": "taylight-vancouver",
+      "hostId": "bingpot",
+      "name": "BINGPOT! Trivia Game Show",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "end": "20:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/bingpot-trivia-game-show-downtown-vancouver-tickets-2005174834909",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-05",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/bingpot-trivia-game-show-downtown-vancouver-tickets-2005174834909",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "dublin-crossing-vancouver-trivia",
+      "venueId": "dublin-crossing-vancouver",
+      "hostId": "bingpot",
+      "name": "BINGPOT! Trivia Game Show",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "18:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/bingpot-trivia-game-show-south-vancouver-tickets-2005174557078",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-06",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/bingpot-trivia-game-show-south-vancouver-tickets-2005174557078",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
     }
   ],
   "hosts": [
@@ -45584,6 +45967,10 @@
     {
       "id": "twisted-trivia-whistler",
       "name": "Twisted Trivia Whistler"
+    },
+    {
+      "id": "trivia-fiends",
+      "name": "Trivia Fiends"
     }
   ],
   "exceptions": [
