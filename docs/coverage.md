@@ -160,3 +160,18 @@ reindeer games (one-off club/games events), Truro's Victoria Park drop-in (summe
 Annapolis Brewing (day not published), Two Islands Brewery and Berwick Legion (old listings). The
 Sydney aggregator page lists Sydney, Australia venues only. No current trivia was found for the
 Valley, South Shore, Truro, Pictou County, Antigonish, Yarmouth, Amherst or the remaining towns.
+
+## December 2: Phase 3 — Newfoundland (778 places)
+
+Method: Eventbrite trivia searches for 14 hubs (St. John's, Mount Pearl, Paradise, Conception Bay South,
+Torbay, Bay Roberts, Carbonear, Clarenville, Marystown, Gander, Grand Falls-Windsor, Deer Lake, Corner
+Brook, Stephenville), trivianearme.net (no Newfoundland venues), Destination St. John's events search
+and iCal feed, Boston Pizza's events feed, and web searches.
+
+Added: none. No listing with a current date and start time was found.
+
+Held back: Bitters Pub (MUN; undated "Thursday trivia is back"), Ninepenny Brewing CBS (last listed
+May 2025), Stanley's Pub at the Bella Vista (one-off Nov 9), Casa Amigos (past Chic Socials listing),
+Trivia in the Loft, Theatre Hill and St. John's Elks Club 245 (search hits with no current event pages),
+plus library and heritage-centre events. Outport communities are covered by the hub searches;
+Newfoundland pub trivia appears to be posted almost entirely on Facebook.
