@@ -103,3 +103,11 @@ Held back:
 - Bistro des Balcons (Baie-Saint-Paul): only 2025 dates were found.
 
 No current listing was found in the smaller Manitoba towns, the Québec villages, the Cree communities or the Nunavik communities. Eventbrite rate-limited this research (HTTP 429) partway through, so many small towns were checked by web search only. Coverage is evidence-limited, not complete.
+
+### December 2 host re-check
+
+Re-read four host schedules and extended each still-listed recurring schedule to January 1, 2027, keeping its recurrence rule:
+- **DJ Trivia** (live finder, same 50-mile searches as November): 108 of 110 unchanged. West End Inn (Hamburg) moved from Friday 8:30pm to Sunday 4pm. Local Hollow Brewing (Clarence) is no longer listed, so its schedule now ends December 2.
+- **Syracuse Trivia Company** (weekly schedule): all 45 unchanged. The host still writes Home Team Pub’s time as “7:30” without “pm”.
+- **Trivia Nights Live** (the same anonymous public schedule query as before): all 43 unchanged.
+- **[Private Label Trivia](https://www.privatelabeltrivia.com/our-trivia-events):** 25 schedules match by venue, weekday and time. Match Eatery North Bay is now limited to the 2nd and 4th Wednesdays, as the host states. Eight venues listed with Ruby’s :29/:59 start times were left unchanged. Wild Wing “Toronto” was not added because no location was given.
