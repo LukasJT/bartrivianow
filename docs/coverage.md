@@ -325,3 +325,7 @@ listing (start time unclear) and The Commons on Sparks Street (venue type unclea
 An Eventbrite "quiz" keyword sweep of 30 Québec regional cities (Sherbrooke, Trois-Rivières, Saguenay,
 Rimouski, Lévis, Gatineau, Laval, Longueuil and others) returned no quiz or trivia events beyond those
 already listed.
+
+Refreshed: Brutopia's Monday trivia and the five Randolph Tuesday TTMC quiz nights (season still running).
+Exchange Brewery's weekly Wednesday trivia was replaced this week by a dated Christmas trivia night, so the
+weekly schedule stays expired. The other expired entries were one-off dated events.
