@@ -61,6 +61,13 @@ export const zones = {
  kamloops: ['Kamloops & Thompson','Kamloops et Thompson',50.6745,-120.3273],
  okanagan: ['Okanagan','Okanagan',49.888,-119.496],
  princegeorge: ['Prince George','Prince George',53.9171,-122.7497],
+ regina: ['Regina','Regina',50.4452,-104.6189],
+ saskatoon: ['Saskatoon','Saskatoon',52.1332,-106.67],
+ meadowlake: ['Meadow Lake','Meadow Lake',54.1245,-108.4358],
+ rainyriver: ['Fort Frances & Rainy River','Fort Frances et Rainy River',48.6094,-93.4011],
+ saguenay: ['Saguenay','Saguenay',48.4284,-71.0686],
+ beauce: ['Beauce','Beauce',46.1189,-70.6694],
+ mauricie: ['Mauricie','Mauricie',46.5517,-72.7449],
 } as const;
 export type Region = keyof typeof zones;
 export type Locale = 'en' | 'fr';

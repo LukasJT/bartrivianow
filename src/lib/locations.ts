@@ -78,6 +78,12 @@ const supportedCities = [
   ['Kelowna', 'BC', zones.okanagan[2], zones.okanagan[3]],
   ['Penticton', 'BC', 49.4991, -119.5937],
   ['Prince George', 'BC', zones.princegeorge[2], zones.princegeorge[3]],
+  ['Regina', 'SK', zones.regina[2], zones.regina[3]],
+  ['Saskatoon', 'SK', zones.saskatoon[2], zones.saskatoon[3]],
+  ['Fort Frances', 'ON', zones.rainyriver[2], zones.rainyriver[3]],
+  ['Saguenay', 'QC', zones.saguenay[2], zones.saguenay[3]],
+  ['Saint-Georges', 'QC', zones.beauce[2], zones.beauce[3]],
+  ['Shawinigan', 'QC', zones.mauricie[2], zones.mauricie[3]],
 ] as const;
 
 export const citySuggestions = supportedCities.map(([name, province]) => name+', '+province);

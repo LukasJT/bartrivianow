@@ -207,3 +207,39 @@ Fandom Trivia, Drink & Think Trivia, Benji's Pub Quiz and People Over Phones.
 
 Held back: Dublin Calling and Parallel 49 (every other week, no anchor), The ANZA Club (last Tuesday),
 Forecast Coffee (two coffee shops), Angry Otter Liquor (duplicate of Peacock's Perch Pub).
+
+## December 2: Phase 5 — rest of Alberta; Phase 6 — Saskatchewan
+
+Method: Eventbrite trivia searches for 27 Alberta hubs (Grande Prairie, Medicine Hat, Lethbridge,
+Lloydminster, Camrose, Canmore, Banff, Cold Lake, Wetaskiwin, Lacombe, Olds, Hinton, Whitecourt, Peace
+River, Slave Lake, Drumheller, Strathmore, High River, Taber, Stettler, Vegreville, Athabasca,
+Bonnyville, St. Paul, Edson, Jasper, Pincher Creek) and 17 Saskatchewan hubs; trivianearme.net Regina
+and Saskatoon pages; The Canadian Brewhouse list.
+
+Eventbrite series listings (People Over Phones "POP Quiz" and others, each showing upcoming sessions)
+corrected seven Phase 4 schedules (Brewhouse Fort Saskatchewan, Shenanigans, Doyle's, Central Social
+Hall, Fionn MacCool's CrossIron, Railyard, Pazzi) and restored three Brewhouse nights the chain's own
+page omits (North Edmonton, Windermere, Chestermere). Added Brewhouse Mahogany (every other Wednesday
+from Dec 9), Beercade, Sea Change OG, Kampus, Dixon's, Rockwell, Brewsters 4th Street, The
+Establishment (dated) and Boston Pizza Meadow Lake (new Meadow Lake area).
+
+Saskatchewan: 17 venues in Regina and Saskatoon (Inquizitive Industries, Toon Town Trivia, People Over
+Phones, Brewhouse Regina East/Grasslands/Stonebridge/West).
+
+Held back: Fargo's 119th and Sea Change Beaumont (no reliable pin), Boston Pizza Spruce Grove and EVO
+digital trivia (dated screen-based events), Trivia Boys at Blowers & Grafton Mission (today only),
+Cabin "Name That Tune" (music game). No trivia was found for the other listed Alberta and Saskatchewan
+towns, villages, hamlets and rural municipalities beyond the hubs above.
+
+## December 2: Phase 10 — Ontario, Québec and Manitoba gap-fill
+
+Method: every trivianearme.net city page in those provinces compared with the catalog by name, street
+address and 350 m proximity (112 duplicates skipped).
+
+Added 181 venues, mostly Toronto, Ottawa, Hamilton, Mississauga, Montréal, Québec City and Winnipeg, plus
+new Fort Frances & Rainy River, Saguenay, Beauce and Mauricie areas. Le Bal du Lézard (Québec) runs
+every other Monday from Feb 9, 2026.
+
+Held back: 12 every-other-week or last-week-of-month nights with no anchor date, non-bar venues (CIBC
+Square, STACKT, Eataly, golf course, sports complex, escape room, coffee houses), and Canadian Brewhouse
+Winnipeg (paint night on the chain's list).
