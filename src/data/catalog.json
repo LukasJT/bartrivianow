@@ -9775,6 +9775,431 @@
       "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
       "website": "https://ocreek.beer/",
       "timezone": "America/Moncton"
+    },
+    {
+      "id": "shooters-bar-grill-enfield",
+      "name": "Shooters Bar & Grill",
+      "city": "Enfield",
+      "province": "NS",
+      "address": "192 Hwy 2",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.93838,
+        -63.534535
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://shootersbargrill.ca/",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "armdale-yacht-club-halifax",
+      "name": "Armdale Yacht Club",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "75 Burgee Run",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.635571,
+        -63.613504
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/halifax/venues/armdale-yacht-club",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "bearly-s-house-of-blues-ribs-halifax",
+      "name": "Bearly's House of Blues & Ribs",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "1579 Grafton St",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.645366,
+        -63.574658
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/halifax/venues/bearly-s-house-of-blues-ribs",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "boston-pizza-lower-sackville",
+      "name": "Boston Pizza Lower Sackville",
+      "city": "Lower Sackville",
+      "province": "NS",
+      "address": "710 Sackville Dr #100",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.770664,
+        -63.690911
+      ],
+      "locationEvidence": "https://trivianearme.net/halifax/venues/boston-pizza-4",
+      "website": "https://bostonpizza.com/en/locations/sackville.html",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "brightwood-brewery-dartmouth",
+      "name": "Brightwood Brewery",
+      "city": "Dartmouth",
+      "province": "NS",
+      "address": "35 Portland St",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.664935,
+        -63.567343
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.brightwoodbrewery.com/",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "celtic-corner-public-house-dartmouth",
+      "name": "Celtic Corner Public House",
+      "city": "Dartmouth",
+      "province": "NS",
+      "address": "69 Alderney Dr",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.664636,
+        -63.568706
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/halifax/venues/celtic-corner-public-house",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "chain-yard-urban-cidery-taproom-halifax",
+      "name": "Chain Yard Urban Cidery & Taproom",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "2606 Agricola St",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.655518,
+        -63.593812
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.chainyardcider.com/",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "clayton-park-bar-grill-halifax",
+      "name": "Clayton Park Bar & Grill",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "278 Lacewood Dr",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.662443,
+        -63.65638
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://claytonparkbar.ca/menu",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "durty-nelly-s-irish-pub-halifax",
+      "name": "Durty Nelly's Irish Pub",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "1645 Argyle St",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.646539,
+        -63.574518
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/halifax/venues/durty-nelly-s-irish-pub-2",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "good-robot-brewing-robie-st-halifax",
+      "name": "Good Robot Brewing",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "2736 Robie St",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.656529,
+        -63.597837
+      ],
+      "locationEvidence": "https://trivianearme.net/halifax/venues/good-robot-brewing-robie-st-pub-craft-beer-restaurant-venue-rentals",
+      "website": "https://goodrobotbrewing.ca/good-robot-brewing-company-robie-street-taproom/",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "latitude-44-restaurant-taproom-halifax",
+      "name": "Latitude 44 Restaurant + Taproom",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "1496 Hollis St",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.644852,
+        -63.571636
+      ],
+      "locationEvidence": "https://trivianearme.net/halifax/venues/latitude-44-restaurant-taproom",
+      "website": "https://trivianearme.net/halifax/venues/latitude-44-restaurant-taproom",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "lion-s-head-tavern-halifax",
+      "name": "Lion's Head Tavern",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "3085 Robie St",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.659512,
+        -63.601832
+      ],
+      "locationEvidence": "https://trivianearme.net/halifax/venues/lion-s-head-tavern",
+      "website": "https://trivianearme.net/halifax/venues/lion-s-head-tavern",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "niche-lounge-halifax",
+      "name": "Niche Lounge",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "1645 Granville St",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.646601,
+        -63.572825
+      ],
+      "locationEvidence": "https://trivianearme.net/halifax/venues/niche-lounge",
+      "website": "https://trivianearme.net/halifax/venues/niche-lounge",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "parkside-pub-smokehouse-dartmouth",
+      "name": "Parkside Pub & Smokehouse",
+      "city": "Dartmouth",
+      "province": "NS",
+      "address": "14 Highfield Park Dr",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.690743,
+        -63.584406
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/halifax/venues/parkside-pub-smokehouse",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "propeller-gottingen-taproom-halifax",
+      "name": "Propeller Gottingen Taproom",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "2015 Gottingen St",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.650492,
+        -63.581065
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/halifax/venues/propeller-gottingen-taproom",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "st-louis-bar-grill-dartmouth",
+      "name": "St. Louis Bar & Grill",
+      "city": "Dartmouth",
+      "province": "NS",
+      "address": "547 Portland Street, Units 1 & 2",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.671421,
+        -63.538577
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/jeopardy-trivia-at-st-louis-dartmouth-tickets-2003553513493",
+      "website": "https://locations.stlouiswings.com/ns-dartmouth-2201/",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "beavers-den-halifax",
+      "name": "The Beaver’s Den",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "6273 Quinpool Rd",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.645314,
+        -63.598064
+      ],
+      "locationEvidence": "https://trivianearme.net/halifax/venues/the-beavers-den",
+      "website": "https://thebeaversden.ca/",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "board-room-game-cafe-halifax",
+      "name": "The Board Room Game Cafe",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "1256 Barrington St",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.641069,
+        -63.570932
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/halifax/venues/the-board-room-game-cafe",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "foggy-goggle-halifax",
+      "name": "The Foggy Goggle",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "2057 Gottingen St",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.651376,
+        -63.582466
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://trivianearme.net/halifax/venues/the-foggy-goggle",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "pint-public-house-halifax",
+      "name": "The Pint Public House",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "1575 Argyle St",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.645462,
+        -63.573955
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://thepinthfx.com/",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "stillwell-freehouse-halifax",
+      "name": "The Stillwell Freehouse",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "2534 Agricola St",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.654557,
+        -63.592642
+      ],
+      "locationEvidence": "https://trivianearme.net/halifax/venues/the-stillwell-freehouse",
+      "website": "https://www.barstillwell.com/freehouse",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "boston-pizza-portland-street-dartmouth",
+      "name": "Boston Pizza Portland Street",
+      "city": "Dartmouth",
+      "province": "NS",
+      "address": "611 Portland Street",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.670869,
+        -63.529984
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://events.bostonpizza.com/events/details/boston-pizza-portland-street-dartmouth-presents-monday-night-trivia-2026-12-07/",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "breton-brewing-sydney",
+      "name": "Breton Brewing",
+      "city": "Sydney",
+      "province": "NS",
+      "address": "364 Keltic Drive",
+      "regions": [
+        "capebreton"
+      ],
+      "point": [
+        46.119407,
+        -60.232202
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.novascotia.com/eat-drink/taste/breton-brewing/7708",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "frolicn-folk-pub-iona",
+      "name": "The Frolic’n Folk Pub & Grill",
+      "city": "Iona",
+      "province": "NS",
+      "address": "4115 Highway 223",
+      "regions": [
+        "capebreton"
+      ],
+      "point": [
+        45.950516,
+        -60.834473
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://www.cbisland.com/en/listing/trivia-night-at-the-frolic-89f66c",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "old-triangle-halifax",
+      "name": "The Old Triangle Irish Alehouse",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "5136 Prince Street",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.64749,
+        -63.572409
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/jeopardy-trivia-at-the-old-triangle-tickets-2005226532538",
+      "website": "https://www.eventbrite.ca/e/jeopardy-trivia-at-the-old-triangle-tickets-2005226532538",
+      "timezone": "America/Halifax"
     }
   ],
   "series": [
@@ -25374,6 +25799,492 @@
           }
         ]
       }
+    },
+    {
+      "id": "shooters-bar-grill-enfield-trivia",
+      "venueId": "shooters-bar-grill-enfield",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/enfield-ns/venues/shooters-bar-grill",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/enfield-ns/venues/shooters-bar-grill",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "armdale-yacht-club-halifax-trivia",
+      "venueId": "armdale-yacht-club-halifax",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "gift-card",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/armdale-yacht-club",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "bearly-s-house-of-blues-ribs-halifax-trivia",
+      "venueId": "bearly-s-house-of-blues-ribs-halifax",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "22:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/bearly-s-house-of-blues-ribs",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "boston-pizza-lower-sackville-trivia",
+      "venueId": "boston-pizza-lower-sackville",
+      "hostId": "halifax-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/boston-pizza-4",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "brightwood-brewery-dartmouth-trivia",
+      "venueId": "brightwood-brewery-dartmouth",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/brightwood-brewery",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "celtic-corner-public-house-dartmouth-trivia",
+      "venueId": "celtic-corner-public-house-dartmouth",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/celtic-corner-public-house",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "chain-yard-urban-cidery-taproom-halifax-trivia",
+      "venueId": "chain-yard-urban-cidery-taproom-halifax",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "11:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/chain-yard-urban-cidery-taproom",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "clayton-park-bar-grill-halifax-trivia",
+      "venueId": "clayton-park-bar-grill-halifax",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/clayton-park-bar-grill",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "durty-nelly-s-irish-pub-halifax-trivia",
+      "venueId": "durty-nelly-s-irish-pub-halifax",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/durty-nelly-s-irish-pub-2",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "good-robot-brewing-robie-st-halifax-trivia",
+      "venueId": "good-robot-brewing-robie-st-halifax",
+      "hostId": "halifax-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/good-robot-brewing-robie-st-pub-craft-beer-restaurant-venue-rentals",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "latitude-44-restaurant-taproom-halifax-trivia",
+      "venueId": "latitude-44-restaurant-taproom-halifax",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "gift-card",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/latitude-44-restaurant-taproom",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "lion-s-head-tavern-halifax-trivia",
+      "venueId": "lion-s-head-tavern-halifax",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/lion-s-head-tavern",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "niche-lounge-halifax-trivia",
+      "venueId": "niche-lounge-halifax",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/niche-lounge",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "parkside-pub-smokehouse-dartmouth-trivia",
+      "venueId": "parkside-pub-smokehouse-dartmouth",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/parkside-pub-smokehouse",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "propeller-gottingen-taproom-halifax-trivia",
+      "venueId": "propeller-gottingen-taproom-halifax",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/propeller-gottingen-taproom",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "st-louis-bar-grill-dartmouth-jeopardy-2026-12-03",
+      "venueId": "st-louis-bar-grill-dartmouth",
+      "name": "Jeopardy Trivia",
+      "kind": "trivia",
+      "date": "2026-12-03",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/jeopardy-trivia-at-st-louis-dartmouth-tickets-2003553513493",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-03"
+    },
+    {
+      "id": "beavers-den-halifax-trivia",
+      "venueId": "beavers-den-halifax",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/the-beavers-den",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "board-room-game-cafe-halifax-trivia",
+      "venueId": "board-room-game-cafe-halifax",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "18:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/the-board-room-game-cafe",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "foggy-goggle-halifax-trivia",
+      "venueId": "foggy-goggle-halifax",
+      "hostId": "halifax-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/the-foggy-goggle",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "pint-public-house-halifax-trivia",
+      "venueId": "pint-public-house-halifax",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/the-pint-public-house-halifax",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "stillwell-freehouse-halifax-trivia",
+      "venueId": "stillwell-freehouse-halifax",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/halifax/venues/the-stillwell-freehouse",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "boston-pizza-portland-street-dartmouth-trivia",
+      "venueId": "boston-pizza-portland-street-dartmouth",
+      "name": "Monday Night Trivia",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "other",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-portland-street-dartmouth-presents-monday-night-trivia-2026-12-07/",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "breton-brewing-sydney-trivia",
+      "venueId": "breton-brewing-sydney",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "18:00",
+      "end": "20:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.novascotia.com/eat-drink/taste/breton-brewing/7708",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-31",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.novascotia.com/eat-drink/taste/breton-brewing/7708",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "person",
+            "amountCents": 500
+          }
+        ]
+      }
+    },
+    {
+      "id": "frolicn-folk-pub-iona-trivia",
+      "venueId": "frolicn-folk-pub-iona",
+      "name": "Trivia Night at The Frolic",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.cbisland.com/en/listing/trivia-night-at-the-frolic-89f66c",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "old-triangle-halifax-jeopardy-2026-12-06",
+      "venueId": "old-triangle-halifax",
+      "name": "Jeopardy Trivia Lunch",
+      "kind": "trivia",
+      "date": "2026-12-06",
+      "days": [
+        7
+      ],
+      "time": "12:00",
+      "end": "14:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/jeopardy-trivia-at-the-old-triangle-tickets-2005226532538",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-06"
     }
   ],
   "hosts": [
@@ -25533,6 +26444,11 @@
       "id": "queer-yukon",
       "name": "Queer Yukon Society",
       "website": "https://www.queeryukon.com/upcoming-events"
+    },
+    {
+      "id": "halifax-trivia",
+      "name": "Halifax Trivia",
+      "website": "https://trivianearme.net/companies/halifax-trivia"
     }
   ],
   "exceptions": [

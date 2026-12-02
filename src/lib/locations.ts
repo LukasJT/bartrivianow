@@ -53,6 +53,9 @@ const supportedCities = [
   ['Charlottetown', 'PE', zones.pei[2], zones.pei[3]],
   ['Summerside', 'PE', 46.3934, -63.7902],
   ['Moncton', 'NB', zones.moncton[2], zones.moncton[3]],
+  ['Halifax', 'NS', zones.halifax[2], zones.halifax[3]],
+  ['Dartmouth', 'NS', 44.6713, -63.5772],
+  ['Sydney', 'NS', zones.capebreton[2], zones.capebreton[3]],
 ] as const;
 
 export const citySuggestions = supportedCities.map(([name, province]) => name+', '+province);

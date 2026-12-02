@@ -47,6 +47,8 @@ export const zones = {
  whitehorse: ['Whitehorse & Yukon','Whitehorse et Yukon',60.7212,-135.0568],
  pei: ['Prince Edward Island','Île-du-Prince-Édouard',46.2382,-63.1311],
  moncton: ['Moncton & Southeast New Brunswick','Moncton et sud-est du Nouveau-Brunswick',46.0878,-64.7782],
+ halifax: ['Halifax & Dartmouth','Halifax et Dartmouth',44.6488,-63.5752],
+ capebreton: ['Cape Breton','Cap-Breton',46.1368,-60.1942],
 } as const;
 export type Region = keyof typeof zones;
 export type Locale = 'en' | 'fr';

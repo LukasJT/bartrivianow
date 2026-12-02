@@ -141,3 +141,22 @@ Bar Fredericton (old Eventbrite listing), Magnetic Hill Winery Moncton (summer).
 for Bathurst, Miramichi, Edmundston, Campbellton, Caraquet, Tracadie, Sackville, Shediac, Sussex,
 Woodstock, Grand Falls, Oromocto or the PEI towns outside Charlottetown and Summerside; much NB/PEI
 pub trivia is posted only on Facebook, which was not searched.
+
+## December 2: Phase 2 — Nova Scotia (516 places)
+
+Method: trivianearme.net Halifax, Enfield and Sydney pages (venue pages updated Oct 20–27, 2026), Boston
+Pizza's events feed, Eventbrite trivia searches for 18 NS hub towns, novascotia.com and Cape Breton
+Island tourism listings, and town-by-town web searches.
+
+Added 25 venues: 21 weekly Halifax-area nights (Halifax, Dartmouth, Lower Sackville, Enfield), Boston
+Pizza Portland Street (Mondays through Dec 28), Breton Brewing in Sydney (Thursdays, $5 charity cover),
+The Frolic'n Folk Pub in Iona (Thursdays through Dec 17), and dated Jeopardy nights at St. Louis
+Dartmouth (Dec 3, listed on Eventbrite as Thursday; the aggregator's Wednesday listing was not used)
+and The Old Triangle (Dec 6 lunch).
+
+Held back: Gus' Pub (last Wednesday monthly, not expressible), Cozy Gull Cafe Mahone Bay (monthly cafe
+night), Tide & Trail Outfitters Lunenburg (retail store), Banook Canoe Club and Village Taphouse
+reindeer games (one-off club/games events), Truro's Victoria Park drop-in (summer park event),
+Annapolis Brewing (day not published), Two Islands Brewery and Berwick Legion (old listings). The
+Sydney aggregator page lists Sydney, Australia venues only. No current trivia was found for the
+Valley, South Shore, Truro, Pictou County, Antigonish, Yarmouth, Amherst or the remaining towns.
