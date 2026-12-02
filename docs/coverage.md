@@ -300,3 +300,24 @@ Royal Stouffville Golf Course (golf clubs), a singles mixer, library, church, co
 community-club quizzes, and the undated Durham Region tourism roundup (Chronicle Brewery, 99 King,
 Tilted Glass, Waltzing Weasel, Torchbearer, Bollocks), with no current listing for those nights. Eventbrite
 showed no local trivia for Dryden, Kenora, Sault Ste. Marie, Chatham, Kapuskasing or Kirkland Lake.
+
+## December 2: allevents and Atlantic/Prairie Eventbrite sweep
+
+allevents.in city listings for Atlantic Canada, the Prairies, Ontario, BC and Québec, plus an Eventbrite town
+sweep of New Brunswick, Nova Scotia, Newfoundland, PEI, Saskatchewan, Manitoba and smaller Alberta towns.
+
+Weekly: Brass Monkey Taproom (Victoria, Sixty Watt Trivia, Mondays), Cinnamon Bear Bar & Grille (Whistler,
+Twisted Trivia, Thursdays), Fargos 119th (Edmonton, People Over Phones, Wednesdays), The Rabbid Fox
+(Kitchener, Wednesdays through Dec 16), Candid Brewing (Antigonish; new Antigonish & Pictou area). East End
+Social's Tuesday ruby PUB TRIVIA was re-verified. Dated: HostedByNikita's themed nights at Boston Pizza
+Courtney Park (Mississauga), Boston Pizza Orléans and Barrhaven, Boston Pizza Calahoo (Spruce Grove), Meyers
+Creek Brewing (Belleville; new Belleville & Quinte area), Valley Bar & Grill (Sudbury), Beck's Bar (new Sault
+Ste. Marie area), Gilly's Pubhouse (Stratford, $5), Painter's Lodge (new Campbell River area), Café La Ligne
+Verte (Montréal), Cabin Brewing's Name That Tune (Calgary), Sea Change Beaumont, Stardust (Halifax), Bings
+(Spruce Grove), Igloo Pub (Moncton), Amigos Cantina (Saskatoon), Kickin Horse Saloon and The Canadian
+Brewhouse (Fort McMurray), and Factory Cookhouse and Cask & Kettle (Saint John area).
+
+Held back: Casino Victoria's themed nights (casino), a church fundraiser (Welland), a mall food-court quiz
+(Nanaimo), a hobby café (Mahone Bay), an outfitter shop (Lunenburg), legion, canoe-club, community-centre
+and heritage-site quizzes, an event at an unnamed Calgary address, Copper Brewing's Tremendous Trivia
+listing (start time unclear) and The Commons on Sparks Street (venue type unclear).

@@ -18394,6 +18394,414 @@
       "locationEvidence": "https://www.eventbrite.ca/e/monday-night-trivia-at-kings-tavern-in-keswick-tickets-1993268166744",
       "website": "https://www.eventbrite.ca/e/monday-night-trivia-at-kings-tavern-in-keswick-tickets-1993268166744",
       "timezone": "America/Toronto"
+    },
+    {
+      "id": "factory-cookhouse-dancehall-charlottetown",
+      "name": "The Factory Cookhouse & Dancehall",
+      "city": "Charlottetown",
+      "province": "PE",
+      "address": "189 Kent Street",
+      "regions": [
+        "pei"
+      ],
+      "point": [
+        46.237535,
+        -63.12597
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://allevents.in/charlottetown/friday-night-trivia/200031160508017",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "cask-and-kettle-grand-bay-westfield",
+      "name": "Cask & Kettle Irish Gastropub",
+      "city": "Grand Bay-Westfield",
+      "province": "NB",
+      "address": "8 Golf Club Road",
+      "regions": [
+        "saintjohn"
+      ],
+      "point": [
+        45.336967,
+        -66.221283
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://allevents.in/saint-john/trivia-night-at-cask-and-kettle-westfield/200031057298425",
+      "timezone": "America/Moncton"
+    },
+    {
+      "id": "candid-brewing-antigonish",
+      "name": "Candid Brewing Company",
+      "city": "Antigonish",
+      "province": "NS",
+      "address": "88 College Street",
+      "regions": [
+        "antigonish"
+      ],
+      "point": [
+        45.623006,
+        -61.991606
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://allevents.in/antigonish/brain-drain-trivia/200031160506702",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "igloo-pub-steakhouse-moncton",
+      "name": "Igloo Pub and Steakhouse",
+      "city": "Moncton",
+      "province": "NB",
+      "address": "300 Elmwood Drive",
+      "regions": [
+        "moncton"
+      ],
+      "point": [
+        46.112406,
+        -64.775153
+      ],
+      "locationEvidence": "https://allevents.in/moncton/rotary-trivia-night/200031112721423",
+      "website": "https://allevents.in/moncton/rotary-trivia-night/200031112721423",
+      "timezone": "America/Moncton"
+    },
+    {
+      "id": "amigos-cantina-saskatoon",
+      "name": "Amigos Cantina",
+      "city": "Saskatoon",
+      "province": "SK",
+      "address": "806 Dufferin Avenue",
+      "regions": [
+        "saskatoon"
+      ],
+      "point": [
+        52.117576,
+        -106.654184
+      ],
+      "locationEvidence": "https://allevents.in/saskatoon/trivia-night-amigos/200031088052509",
+      "website": "https://allevents.in/saskatoon/trivia-night-amigos/200031088052509",
+      "timezone": "America/Regina"
+    },
+    {
+      "id": "canadian-brewhouse-fort-mcmurray",
+      "name": "The Canadian Brewhouse",
+      "city": "Fort McMurray",
+      "province": "AB",
+      "address": "108 Riverstone Ridge",
+      "regions": [
+        "fortmcmurray"
+      ],
+      "point": [
+        56.75972,
+        -111.43775
+      ],
+      "locationEvidence": "https://allevents.in/fort-mcmurray/fort-mcmurray-cnd-brewhouse-christmas-trivia-night-dec-23-7pm/200031116934159",
+      "website": "https://allevents.in/fort-mcmurray/fort-mcmurray-cnd-brewhouse-christmas-trivia-night-dec-23-7pm/200031116934159",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "boston-pizza-courtney-park-mississauga",
+      "name": "Boston Pizza Courtney Park",
+      "city": "Mississauga",
+      "province": "ON",
+      "address": "50 Courtneypark Drive East",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.63649,
+        -79.69236
+      ],
+      "locationEvidence": "https://allevents.in/mississauga/sitcom-trivia-boston-pizza-mississauga-courtney-park/200031038299705",
+      "website": "https://allevents.in/mississauga/sitcom-trivia-boston-pizza-mississauga-courtney-park/200031038299705",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "boston-pizza-orleans-ottawa",
+      "name": "Boston Pizza Orléans",
+      "city": "Ottawa",
+      "province": "ON",
+      "address": "3884 Innes Road",
+      "regions": [
+        "ottawa"
+      ],
+      "point": [
+        45.453048,
+        -75.510237
+      ],
+      "locationEvidence": "https://allevents.in/ottawa/friends-tv-show-trivia-night/100002005025240468",
+      "website": "https://allevents.in/ottawa/friends-tv-show-trivia-night/100002005025240468",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "boston-pizza-barrhaven-ottawa",
+      "name": "Boston Pizza Barrhaven",
+      "city": "Ottawa",
+      "province": "ON",
+      "address": "1681 Greenbank Road",
+      "regions": [
+        "ottawa"
+      ],
+      "point": [
+        45.273011,
+        -75.747344
+      ],
+      "locationEvidence": "https://allevents.in/ottawa/christmas-trivia-party-boston-pizza-barrhaven/100002005051149964",
+      "website": "https://allevents.in/ottawa/christmas-trivia-party-boston-pizza-barrhaven/100002005051149964",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "rabbid-fox-kitchener",
+      "name": "The Rabbid Fox",
+      "city": "Kitchener",
+      "province": "ON",
+      "address": "123 Pioneer Drive",
+      "regions": [
+        "waterloo"
+      ],
+      "point": [
+        43.39415,
+        -80.43278
+      ],
+      "locationEvidence": "https://allevents.in/kitchener/trivia-night-at-the-fox/200031081296101",
+      "website": "https://allevents.in/kitchener/trivia-night-at-the-fox/200031081296101",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "meyers-creek-brewing-belleville",
+      "name": "Meyers Creek Brewing Company",
+      "city": "Belleville",
+      "province": "ON",
+      "address": "60 Dundas Street East",
+      "regions": [
+        "quinte"
+      ],
+      "point": [
+        44.16176,
+        -77.37996
+      ],
+      "locationEvidence": "https://allevents.in/belleville/beers-and-brains-trivia-night/200031159349945",
+      "website": "https://allevents.in/belleville/beers-and-brains-trivia-night/200031159349945",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "valley-bar-grill-sudbury",
+      "name": "Valley Bar & Grill",
+      "city": "Greater Sudbury",
+      "province": "ON",
+      "address": "2987 Old Highway 69 North",
+      "regions": [
+        "sudbury"
+      ],
+      "point": [
+        46.6099,
+        -81.00752
+      ],
+      "locationEvidence": "https://allevents.in/sudbury/90s-music-trivia/200031105812321",
+      "website": "https://allevents.in/sudbury/90s-music-trivia/200031105812321",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "becks-bar-sault-ste-marie",
+      "name": "Beck's Bar",
+      "city": "Sault Ste. Marie",
+      "province": "ON",
+      "address": "232 Goulais Avenue",
+      "regions": [
+        "sault"
+      ],
+      "point": [
+        46.52896,
+        -84.38108
+      ],
+      "locationEvidence": "https://allevents.in/sault-ste-marie/trivia-night-~-with-craig-ryan/200031143898204",
+      "website": "https://allevents.in/sault-ste-marie/trivia-night-~-with-craig-ryan/200031143898204",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "gillys-pubhouse-stratford",
+      "name": "Gilly's Pubhouse",
+      "city": "Stratford",
+      "province": "ON",
+      "address": "92 Downie Street",
+      "regions": [
+        "stratford"
+      ],
+      "point": [
+        43.36915,
+        -80.98184
+      ],
+      "locationEvidence": "https://allevents.in/stratford/stratford-gillys-trivia-night/200031192980914",
+      "website": "https://allevents.in/stratford/stratford-gillys-trivia-night/200031192980914",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "brass-monkey-taproom-victoria",
+      "name": "Brass Monkey Taproom",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "350 Bay Street",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.43512,
+        -123.37549
+      ],
+      "locationEvidence": "https://allevents.in/victoria/monday-trivia-at-brass-monkey/200031183003940",
+      "website": "https://allevents.in/victoria/monday-trivia-at-brass-monkey/200031183003940",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "painters-lodge-campbell-river",
+      "name": "Painter's Lodge",
+      "city": "Campbell River",
+      "province": "BC",
+      "address": "1575 McDonald Road",
+      "regions": [
+        "campbellriver"
+      ],
+      "point": [
+        50.056143,
+        -125.264473
+      ],
+      "locationEvidence": "https://allevents.in/campbell-river/mixed-bag-of-themes-for-music-trivia-at-painters-lodge-dec-3rd/200031177976739",
+      "website": "https://allevents.in/campbell-river/mixed-bag-of-themes-for-music-trivia-at-painters-lodge-dec-3rd/200031177976739",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "cinnamon-bear-whistler",
+      "name": "Cinnamon Bear Bar & Grille",
+      "city": "Whistler",
+      "province": "BC",
+      "address": "4050 Whistler Way",
+      "regions": [
+        "seatosky"
+      ],
+      "point": [
+        50.11303,
+        -122.95565
+      ],
+      "locationEvidence": "https://allevents.in/whistler/holiday-chaos-%E2%80%A2%E2%80%A2-win-a-pair-of-skis-%E2%80%A2%E2%80%A2-twisted-trivia-and-spicy-sports/200031090168724",
+      "website": "https://allevents.in/whistler/holiday-chaos-%E2%80%A2%E2%80%A2-win-a-pair-of-skis-%E2%80%A2%E2%80%A2-twisted-trivia-and-spicy-sports/200031090168724",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "cafe-la-ligne-verte-montreal",
+      "name": "Café La Ligne Verte",
+      "city": "Montréal",
+      "province": "QC",
+      "address": "2531 Rue Ontario Est",
+      "regions": [
+        "montreal"
+      ],
+      "point": [
+        45.532909,
+        -73.553032
+      ],
+      "locationEvidence": "https://allevents.in/montr%C3%A9al/le-grand-nimporte-quizz/100002005713064769",
+      "website": "https://allevents.in/montr%C3%A9al/le-grand-nimporte-quizz/100002005713064769",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "sea-change-brewing-beaumont",
+      "name": "Sea Change Brewing Co. Beaumont",
+      "city": "Beaumont",
+      "province": "AB",
+      "address": "5302 50 Street",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.35567,
+        -113.4168
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/trivia-night-sea-change-beaumont-tickets-1980401082950",
+      "website": "https://www.eventbrite.ca/e/trivia-night-sea-change-beaumont-tickets-1980401082950",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "cabin-brewing-calgary",
+      "name": "Cabin Brewing Company",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "505 36 Avenue Southeast",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.021213,
+        -114.053576
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/name-that-tune-at-cabin-december-21-tickets-2001395445654",
+      "website": "https://www.eventbrite.ca/e/name-that-tune-at-cabin-december-21-tickets-2001395445654",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "fargos-119th-edmonton",
+      "name": "Fargos 119th",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "11998 109A Avenue Northwest",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.555909,
+        -113.528543
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/edmonton-pop-quiz-wednesday-fargos-119th-tickets-2003223019978",
+      "website": "https://www.eventbrite.ca/e/edmonton-pop-quiz-wednesday-fargos-119th-tickets-2003223019978",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "stardust-bar-kitchen-halifax",
+      "name": "Stardust Bar + Kitchen",
+      "city": "Halifax",
+      "province": "NS",
+      "address": "1688 Barrington Street",
+      "regions": [
+        "halifax"
+      ],
+      "point": [
+        44.647142,
+        -63.57415
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/trivia-night-at-stardust-hosted-by-brad-hatcher-tickets-2005658595851",
+      "website": "https://www.eventbrite.ca/e/trivia-night-at-stardust-hosted-by-brad-hatcher-tickets-2005658595851",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "bings-restaurant-spruce-grove",
+      "name": "Bings Restaurant",
+      "city": "Spruce Grove",
+      "province": "AB",
+      "address": "21 Westway Road",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.542665,
+        -113.923447
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/christmas-trivia-musical-bingo-tickets-2005611847024",
+      "website": "https://www.eventbrite.ca/e/christmas-trivia-musical-bingo-tickets-2005611847024",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "boston-pizza-calahoo-spruce-grove",
+      "name": "Boston Pizza Calahoo",
+      "city": "Spruce Grove",
+      "province": "AB",
+      "address": "201 Calahoo Road",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.542744,
+        -113.910736
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/spruce-grove-boston-pizza-general-knowledge-digital-trivia-dec-4-7pm-tickets-2003744125619",
+      "website": "https://www.eventbrite.ca/e/spruce-grove-boston-pizza-general-knowledge-digital-trivia-dec-4-7pm-tickets-2003744125619",
+      "timezone": "America/Edmonton"
     }
   ],
   "series": [
@@ -22018,10 +22426,10 @@
       "prize": "other",
       "language": "unknown",
       "evidence": {
-        "url": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-east-end-social-in-hamilton-tickets-1980323902100",
-        "checked": "2026-11-17"
+        "url": "https://allevents.in/hamilton/tuesday-night-trivia-at-east-end-social-in-hamilton/200031129280408",
+        "checked": "2026-12-02"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-05",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-east-end-social-in-hamilton-tickets-1980323902100",
@@ -44103,6 +44511,781 @@
           }
         ]
       }
+    },
+    {
+      "id": "factory-cookhouse-dancehall-charlottetown-trivia",
+      "venueId": "factory-cookhouse-dancehall-charlottetown",
+      "name": "Friday Night Trivia",
+      "kind": "trivia",
+      "days": [
+        5
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/charlottetown/friday-night-trivia/200031160508017",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "cask-and-kettle-grand-bay-westfield-trivia",
+      "venueId": "cask-and-kettle-grand-bay-westfield",
+      "hostId": "social-spark-entertainment",
+      "name": "Sunday Trivia",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "18:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/saint-john/trivia-night-at-cask-and-kettle-westfield/200031057298425",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "candid-brewing-antigonish-trivia",
+      "venueId": "candid-brewing-antigonish",
+      "name": "Brain Drain Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://allevents.in/antigonish/brain-drain-trivia/200031160506702",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "igloo-pub-steakhouse-moncton-rotary-2027-01-25",
+      "venueId": "igloo-pub-steakhouse-moncton",
+      "name": "Rotary Trivia Night",
+      "kind": "trivia",
+      "date": "2027-01-25",
+      "days": [
+        1
+      ],
+      "time": "18:30",
+      "end": "20:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/moncton/rotary-trivia-night/200031112721423",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-25",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://allevents.in/moncton/rotary-trivia-night/200031112721423",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "person",
+            "amountCents": 1000
+          }
+        ]
+      }
+    },
+    {
+      "id": "amigos-cantina-saskatoon-trivia-2027-01-06",
+      "venueId": "amigos-cantina-saskatoon",
+      "name": "Pub Trivia",
+      "kind": "trivia",
+      "date": "2027-01-06",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "end": "22:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/saskatoon/trivia-night-amigos/200031088052509",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-06"
+    },
+    {
+      "id": "kickin-horse-saloon-fort-mcmurray-grinch-2026-12-03",
+      "venueId": "kickin-horse-saloon-fort-mcmurray",
+      "hostId": "tipsy-trivia",
+      "name": "Grinch Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-03",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/fort-mcmurray/fort-mcmurray-kickin-horse-grinch-trivia-night-dec-3-7-30pm/200031034233303",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-03"
+    },
+    {
+      "id": "kickin-horse-saloon-fort-mcmurray-friends-2026-12-17",
+      "venueId": "kickin-horse-saloon-fort-mcmurray",
+      "hostId": "tipsy-trivia",
+      "name": "FRIENDS Christmas Trivia",
+      "kind": "trivia",
+      "date": "2026-12-17",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/fort-mcmurray/fort-mcmurray-kickin-horse-friends-christmas-trivia-dec-17-7-30pm/200031034239518",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "canadian-brewhouse-fort-mcmurray-christmas-2026-12-23",
+      "venueId": "canadian-brewhouse-fort-mcmurray",
+      "hostId": "tipsy-trivia",
+      "name": "Christmas Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-23",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/fort-mcmurray/fort-mcmurray-cnd-brewhouse-christmas-trivia-night-dec-23-7pm/200031116934159",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-23"
+    },
+    {
+      "id": "boston-pizza-courtney-park-mississauga-bollywood-2026-12-02",
+      "venueId": "boston-pizza-courtney-park-mississauga",
+      "hostId": "hostedbynikita",
+      "name": "Bollywood Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-02",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/mississauga/bollywood-trivia-night-6-boston-pizza-courtney-park-mississauga/100002002895317812",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-02"
+    },
+    {
+      "id": "boston-pizza-courtney-park-mississauga-sitcom-2026-12-10",
+      "venueId": "boston-pizza-courtney-park-mississauga",
+      "hostId": "hostedbynikita",
+      "name": "Sitcom Trivia",
+      "kind": "trivia",
+      "date": "2026-12-10",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/mississauga/sitcom-trivia-boston-pizza-mississauga-courtney-park/200031038299705",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-10"
+    },
+    {
+      "id": "boston-pizza-courtney-park-mississauga-harry-potter-2026-12-16",
+      "venueId": "boston-pizza-courtney-park-mississauga",
+      "hostId": "hostedbynikita",
+      "name": "Harry Potter Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-16",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/mississauga/harry-potter-trivia-night-boston-pizza-mississauga-courtney-park/100002004406124676",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-16"
+    },
+    {
+      "id": "boston-pizza-courtney-park-mississauga-year-review-2027-01-07",
+      "venueId": "boston-pizza-courtney-park-mississauga",
+      "hostId": "hostedbynikita",
+      "name": "2026: Year in Review Trivia",
+      "kind": "trivia",
+      "date": "2027-01-07",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/mississauga/2026-year-in-review-trivia-boston-pizza-courtney-park-mississauga/200031047159236",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-07"
+    },
+    {
+      "id": "boston-pizza-courtney-park-mississauga-bollywood-2027-01-21",
+      "venueId": "boston-pizza-courtney-park-mississauga",
+      "hostId": "hostedbynikita",
+      "name": "Bollywood Trivia Night 1",
+      "kind": "trivia",
+      "date": "2027-01-21",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/mississauga/bollywood-trivia-night-1-boston-pizza-mississauga-courtney-park/100002005054485942",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-21"
+    },
+    {
+      "id": "boston-pizza-courtney-park-mississauga-bollywood-2027-01-24",
+      "venueId": "boston-pizza-courtney-park-mississauga",
+      "hostId": "hostedbynikita",
+      "name": "Bollywood Trivia Night 2",
+      "kind": "trivia",
+      "date": "2027-01-24",
+      "days": [
+        7
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/mississauga/bollywood-trivia-night-2-boston-pizza-mississauga-courtney-park/100002005055242204",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-24"
+    },
+    {
+      "id": "boston-pizza-courtney-park-mississauga-bollywood-2027-01-25",
+      "venueId": "boston-pizza-courtney-park-mississauga",
+      "hostId": "hostedbynikita",
+      "name": "Bollywood Trivia Night 3",
+      "kind": "trivia",
+      "date": "2027-01-25",
+      "days": [
+        1
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/mississauga/bollywood-trivia-night-3-boston-pizza-mississauga-courtney-park/100002005055314420",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-25"
+    },
+    {
+      "id": "boston-pizza-orleans-ottawa-friends-2026-12-03",
+      "venueId": "boston-pizza-orleans-ottawa",
+      "name": "Friends TV Show Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-03",
+      "days": [
+        4
+      ],
+      "time": "18:30",
+      "end": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/ottawa/friends-tv-show-trivia-night/100002005025240468",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-03"
+    },
+    {
+      "id": "boston-pizza-orleans-ottawa-christmas-movies-2026-12-17",
+      "venueId": "boston-pizza-orleans-ottawa",
+      "name": "Christmas Movies Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-17",
+      "days": [
+        4
+      ],
+      "time": "18:30",
+      "end": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/ottawa/christmas-movies-trivia-night/100002004082837716",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "boston-pizza-barrhaven-ottawa-christmas-2026-12-14",
+      "venueId": "boston-pizza-barrhaven-ottawa",
+      "hostId": "hub-of-trivia",
+      "name": "Christmas Trivia Party",
+      "kind": "trivia",
+      "date": "2026-12-14",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/ottawa/christmas-trivia-party-boston-pizza-barrhaven/100002005051149964",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-14"
+    },
+    {
+      "id": "rabbid-fox-kitchener-trivia",
+      "venueId": "rabbid-fox-kitchener",
+      "name": "Trivia Night at the Fox",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/kitchener/trivia-night-at-the-fox/200031081296101",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-16"
+    },
+    {
+      "id": "meyers-creek-brewing-belleville-beers-brains-2026-12-14",
+      "venueId": "meyers-creek-brewing-belleville",
+      "name": "Beers & Brains Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-14",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/belleville/beers-and-brains-trivia-night/200031159349945",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-14"
+    },
+    {
+      "id": "valley-bar-grill-sudbury-90s-music-2026-12-09",
+      "venueId": "valley-bar-grill-sudbury",
+      "name": "90s Music Trivia",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/sudbury/90s-music-trivia/200031105812321",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "becks-bar-sault-ste-marie-craig-ryan-2026-12-07",
+      "venueId": "becks-bar-sault-ste-marie",
+      "name": "Trivia Night with Craig Ryan",
+      "kind": "trivia",
+      "date": "2026-12-07",
+      "days": [
+        1
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/sault-ste-marie/trivia-night-~-with-craig-ryan/200031143898204",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-07"
+    },
+    {
+      "id": "gillys-pubhouse-stratford-2027-01-05",
+      "venueId": "gillys-pubhouse-stratford",
+      "hostId": "noah-tall",
+      "name": "Stratford Gilly's Trivia Night",
+      "kind": "trivia",
+      "date": "2027-01-05",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:30",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://allevents.in/stratford/stratford-gillys-trivia-night/200031192980914",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-05",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://allevents.in/stratford/stratford-gillys-trivia-night/200031192980914",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "person",
+            "amountCents": 500
+          }
+        ]
+      }
+    },
+    {
+      "id": "brass-monkey-taproom-victoria-trivia",
+      "venueId": "brass-monkey-taproom-victoria",
+      "hostId": "sixty-watt-trivia",
+      "name": "Monday Trivia",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/victoria/monday-trivia-at-brass-monkey/200031183003940",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-04"
+    },
+    {
+      "id": "painters-lodge-campbell-river-music-2026-12-03",
+      "venueId": "painters-lodge-campbell-river",
+      "name": "Music Trivia: Mixed Bag of Themes",
+      "kind": "trivia",
+      "date": "2026-12-03",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "end": "22:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/campbell-river/mixed-bag-of-themes-for-music-trivia-at-painters-lodge-dec-3rd/200031177976739",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-03"
+    },
+    {
+      "id": "cinnamon-bear-whistler-trivia",
+      "venueId": "cinnamon-bear-whistler",
+      "hostId": "twisted-trivia-whistler",
+      "name": "Twisted Trivia",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/whistler/holiday-chaos-%E2%80%A2%E2%80%A2-win-a-pair-of-skis-%E2%80%A2%E2%80%A2-twisted-trivia-and-spicy-sports/200031090168724",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-07"
+    },
+    {
+      "id": "cafe-la-ligne-verte-montreal-quizz-2026-12-02",
+      "venueId": "cafe-la-ligne-verte-montreal",
+      "name": "Le Grand N'importe QUIZZ",
+      "kind": "trivia",
+      "date": "2026-12-02",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/montr%C3%A9al/le-grand-nimporte-quizz/100002005713064769",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-02"
+    },
+    {
+      "id": "sea-change-brewing-beaumont-2026-12-08",
+      "venueId": "sea-change-brewing-beaumont",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-night-sea-change-beaumont-tickets-1980401082950",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-08",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/trivia-night-sea-change-beaumont-tickets-1980401082950",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "cabin-brewing-calgary-name-that-tune-2026-12-21",
+      "venueId": "cabin-brewing-calgary",
+      "name": "Name That Tune",
+      "kind": "trivia",
+      "date": "2026-12-21",
+      "days": [
+        1
+      ],
+      "time": "18:00",
+      "end": "20:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/name-that-tune-at-cabin-december-21-tickets-2001395445654",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "cabin-brewing-calgary-name-that-tune-wrapped-2026-12-28",
+      "venueId": "cabin-brewing-calgary",
+      "name": "Name That Tune: Wrapped",
+      "kind": "trivia",
+      "date": "2026-12-28",
+      "days": [
+        1
+      ],
+      "time": "18:00",
+      "end": "20:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/name-that-tune-wrapped-at-cabin-december-28-tickets-2001894457211",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "fargos-119th-edmonton-trivia",
+      "venueId": "fargos-119th-edmonton",
+      "hostId": "people-over-phones-inc",
+      "name": "POP QUIZ Wednesday",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "18:00",
+      "end": "20:15",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/edmonton-pop-quiz-wednesday-fargos-119th-tickets-2003223019978",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-06",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/edmonton-pop-quiz-wednesday-fargos-119th-tickets-2003223019978",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "stardust-bar-kitchen-halifax-2026-12-16",
+      "venueId": "stardust-bar-kitchen-halifax",
+      "name": "Trivia Night hosted by Brad Hatcher",
+      "kind": "trivia",
+      "date": "2026-12-16",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-night-at-stardust-hosted-by-brad-hatcher-tickets-2005658595851",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-16"
+    },
+    {
+      "id": "bings-restaurant-spruce-grove-christmas-2026-12-19",
+      "venueId": "bings-restaurant-spruce-grove",
+      "name": "Christmas Trivia & Musical Bingo",
+      "kind": "trivia",
+      "date": "2026-12-19",
+      "days": [
+        6
+      ],
+      "time": "17:00",
+      "end": "21:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/christmas-trivia-musical-bingo-tickets-2005611847024",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-19"
+    },
+    {
+      "id": "boston-pizza-calahoo-spruce-grove-2026-12-04",
+      "venueId": "boston-pizza-calahoo-spruce-grove",
+      "hostId": "tipsy-trivia",
+      "name": "General Knowledge Digital Trivia",
+      "kind": "trivia",
+      "date": "2026-12-04",
+      "days": [
+        5
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/spruce-grove-boston-pizza-general-knowledge-digital-trivia-dec-4-7pm-tickets-2003744125619",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-04",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/spruce-grove-boston-pizza-general-knowledge-digital-trivia-dec-4-7pm-tickets-2003744125619",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "boston-pizza-calahoo-spruce-grove-2026-12-18",
+      "venueId": "boston-pizza-calahoo-spruce-grove",
+      "hostId": "tipsy-trivia",
+      "name": "General Knowledge Digital Trivia",
+      "kind": "trivia",
+      "date": "2026-12-18",
+      "days": [
+        5
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/spruce-grove-boston-pizza-general-knowledge-digital-trivia-dec-18-7pm-tickets-2003744179781",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-18",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://www.eventbrite.ca/e/spruce-grove-boston-pizza-general-knowledge-digital-trivia-dec-18-7pm-tickets-2003744179781",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
     }
   ],
   "hosts": [
@@ -44387,6 +45570,20 @@
       "id": "kellys-travelling-trivia",
       "name": "Kelly's Travelling Trivia Show",
       "website": "https://www.eventbrite.ca/e/trivia-night-port-perry-on-the-red-lion-tickets-1998749583810"
+    },
+    {
+      "id": "social-spark-entertainment",
+      "name": "Social Spark Entertainment",
+      "website": "https://allevents.in/saint-john/trivia-night-at-cask-and-kettle-westfield/200031057298425"
+    },
+    {
+      "id": "hostedbynikita",
+      "name": "HostedByNikita",
+      "website": "https://www.eventbrite.com/o/120988301897"
+    },
+    {
+      "id": "twisted-trivia-whistler",
+      "name": "Twisted Trivia Whistler"
     }
   ],
   "exceptions": [
