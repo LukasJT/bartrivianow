@@ -54,6 +54,13 @@ export const zones = {
  reddeer: ['Red Deer','Red Deer',52.2681,-113.8112],
  fortmcmurray: ['Fort McMurray','Fort McMurray',56.7267,-111.381],
  brooks: ['Brooks & Southeast Alberta','Brooks et sud-est de l’Alberta',50.5642,-111.8989],
+ vancouver: ['Metro Vancouver','Grand Vancouver',49.2827,-123.1207],
+ fraservalley: ['Fraser Valley','Vallée du Fraser',49.0504,-122.3045],
+ victoria: ['Victoria & Saanich','Victoria et Saanich',48.4284,-123.3656],
+ comoxvalley: ['Comox Valley','Vallée de Comox',49.6866,-124.9936],
+ kamloops: ['Kamloops & Thompson','Kamloops et Thompson',50.6745,-120.3273],
+ okanagan: ['Okanagan','Okanagan',49.888,-119.496],
+ princegeorge: ['Prince George','Prince George',53.9171,-122.7497],
 } as const;
 export type Region = keyof typeof zones;
 export type Locale = 'en' | 'fr';

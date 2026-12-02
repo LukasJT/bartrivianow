@@ -65,6 +65,19 @@ const supportedCities = [
   ['Sherwood Park', 'AB', 53.5413, -113.2958],
   ['St. Albert', 'AB', 53.6305, -113.6256],
   ['Leduc', 'AB', 53.2594, -113.5492],
+  ['Vancouver', 'BC', zones.vancouver[2], zones.vancouver[3]],
+  ['Surrey', 'BC', 49.1913, -122.849],
+  ['Burnaby', 'BC', 49.2488, -122.9805],
+  ['New Westminster', 'BC', 49.2057, -122.911],
+  ['North Vancouver', 'BC', 49.3200, -123.0724],
+  ['Abbotsford', 'BC', zones.fraservalley[2], zones.fraservalley[3]],
+  ['Langley', 'BC', 49.1044, -122.6604],
+  ['Victoria', 'BC', zones.victoria[2], zones.victoria[3]],
+  ['Courtenay', 'BC', zones.comoxvalley[2], zones.comoxvalley[3]],
+  ['Kamloops', 'BC', zones.kamloops[2], zones.kamloops[3]],
+  ['Kelowna', 'BC', zones.okanagan[2], zones.okanagan[3]],
+  ['Penticton', 'BC', 49.4991, -119.5937],
+  ['Prince George', 'BC', zones.princegeorge[2], zones.princegeorge[3]],
 ] as const;
 
 export const citySuggestions = supportedCities.map(([name, province]) => name+', '+province);

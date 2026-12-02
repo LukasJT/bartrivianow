@@ -11951,6 +11951,2403 @@
       "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
       "website": "https://events.bostonpizza.com/events/details/boston-pizza-sherwood-park-presents-thursday-trivia-night-extravaganza-19/",
       "timezone": "America/Edmonton"
+    },
+    {
+      "id": "tipsy-barrel-pub-abbotsford",
+      "name": "The Tipsy Barrel Pub",
+      "city": "Abbotsford",
+      "province": "BC",
+      "address": "33720 South Fraser Way",
+      "regions": [
+        "fraservalley"
+      ],
+      "point": [
+        49.047581,
+        -122.291126
+      ],
+      "locationEvidence": "https://trivianearme.net/abbotsford/venues/the-tipsy-barrel-pub",
+      "website": "https://www.thetipsybarrelpub.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "flying-canoe-west-coast-pub-courtenay",
+      "name": "Flying Canoe West Coast Pub",
+      "city": "Courtenay",
+      "province": "BC",
+      "address": "1590 Cliffe Ave",
+      "regions": [
+        "comoxvalley"
+      ],
+      "point": [
+        49.685458,
+        -124.989913
+      ],
+      "locationEvidence": "https://trivianearme.net/courtenay/venues/flying-canoe-west-coast-pub",
+      "website": "https://trivianearme.net/courtenay/venues/flying-canoe-west-coast-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "night-owl-kitchen-bar-delta-delta",
+      "name": "Night Owl Kitchen + Bar Delta",
+      "city": "Delta",
+      "province": "BC",
+      "address": "11186 84 Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.155044,
+        -122.913577
+      ],
+      "locationEvidence": "https://trivianearme.net/delta-bc-ca/venues/night-owl-kitchen-bar-delta",
+      "website": "https://nightowlbars.ca/delta-location/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "bailey-s-pub-kamloops",
+      "name": "Bailey’s Pub",
+      "city": "Kamloops",
+      "province": "BC",
+      "address": "1050 8th St",
+      "regions": [
+        "kamloops"
+      ],
+      "point": [
+        50.705428,
+        -120.363958
+      ],
+      "locationEvidence": "https://trivianearme.net/kamloops/venues/bailey-s-pub",
+      "website": "https://trivianearme.net/kamloops/venues/bailey-s-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "bright-eye-brewing-kamloops",
+      "name": "Bright Eye Brewing",
+      "city": "Kamloops",
+      "province": "BC",
+      "address": "292 Tranquille Rd",
+      "regions": [
+        "kamloops"
+      ],
+      "point": [
+        50.687281,
+        -120.356702
+      ],
+      "locationEvidence": "https://trivianearme.net/kamloops/venues/bright-eye-brewing",
+      "website": "https://trivianearme.net/kamloops/venues/bright-eye-brewing",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "carlos-o-bryan-s-neighborhood-pub-kamloops",
+      "name": "Carlos O’Bryan’s Neighborhood Pub",
+      "city": "Kamloops",
+      "province": "BC",
+      "address": "357 Victoria St",
+      "regions": [
+        "kamloops"
+      ],
+      "point": [
+        50.675728,
+        -120.332701
+      ],
+      "locationEvidence": "https://trivianearme.net/kamloops/venues/carlos-o-bryan-s-neighborhood-pub-2",
+      "website": "https://trivianearme.net/kamloops/venues/carlos-o-bryan-s-neighborhood-pub-2",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "embers-brewhouse-kamloops",
+      "name": "Embers Brewhouse",
+      "city": "Kamloops",
+      "province": "BC",
+      "address": "650 Victoria St",
+      "regions": [
+        "kamloops"
+      ],
+      "point": [
+        50.675909,
+        -120.325169
+      ],
+      "locationEvidence": "https://trivianearme.net/kamloops/venues/embers-brewhouse",
+      "website": "https://www.embersbrewhouse.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "fox-n-hounds-pub-kamloops",
+      "name": "Fox’n Hounds Pub",
+      "city": "Kamloops",
+      "province": "BC",
+      "address": "945 Columbia St W #20",
+      "regions": [
+        "kamloops"
+      ],
+      "point": [
+        50.668256,
+        -120.3505
+      ],
+      "locationEvidence": "https://trivianearme.net/kamloops/venues/fox-n-hounds-pub",
+      "website": "https://trivianearme.net/kamloops/venues/fox-n-hounds-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "mccracken-station-pub-kamloops",
+      "name": "McCracken Station Pub",
+      "city": "Kamloops",
+      "province": "BC",
+      "address": "1626 Valleyview Dr",
+      "regions": [
+        "kamloops"
+      ],
+      "point": [
+        50.672719,
+        -120.294644
+      ],
+      "locationEvidence": "https://trivianearme.net/kamloops/venues/mccracken-station-pub",
+      "website": "https://www.facebook.com/McCracken-Station-Pub-152485341429510/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "westsyder-neighbourhood-pub-kamloops",
+      "name": "Westsyder Neighbourhood Pub",
+      "city": "Kamloops",
+      "province": "BC",
+      "address": "3369 Westsyde Rd",
+      "regions": [
+        "kamloops"
+      ],
+      "point": [
+        50.770227,
+        -120.342879
+      ],
+      "locationEvidence": "https://trivianearme.net/kamloops/venues/westsyder-neighbourhood-pub",
+      "website": "https://trivianearme.net/kamloops/venues/westsyder-neighbourhood-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "yew-street-food-hall-kamloops",
+      "name": "Yew Street Food Hall",
+      "city": "Kamloops",
+      "province": "BC",
+      "address": "107 Yew St #1",
+      "regions": [
+        "kamloops"
+      ],
+      "point": [
+        50.691266,
+        -120.359884
+      ],
+      "locationEvidence": "https://trivianearme.net/kamloops/venues/yew-street-food-hall",
+      "website": "https://trivianearme.net/kamloops/venues/yew-street-food-hall",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "97-street-pub-kelowna",
+      "name": "97 Street Pub",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "2400 Hwy 97 N",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.884801,
+        -119.429032
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/97-street-pub",
+      "website": "https://trivianearme.net/kelowna/venues/97-street-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "cutwater-brewing-lounge-lake-country",
+      "name": "Cutwater Brewing and Lounge",
+      "city": "Lake Country",
+      "province": "BC",
+      "address": "2910 Robinson Rd",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        50.047042,
+        -119.41084
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/cutwater-brewing-and-lounge",
+      "website": "https://trivianearme.net/kelowna/venues/cutwater-brewing-and-lounge",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "friends-pub-liquor-store-kelowna",
+      "name": "Friends Pub and Liquor Store",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "2210 Boucherie Rd",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.8731,
+        -119.545068
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/friends-pub-and-liquor-store",
+      "website": "https://www.friendspubkelowna.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "hyatt-place-kelowna-kelowna",
+      "name": "Hyatt Place Kelowna",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "1915 Enterprise Way",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.883793,
+        -119.454044
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/hyatt-place-kelowna",
+      "website": "https://www.hyatt.com/hyatt-place/en-US/ylwzk-hyatt-place-kelowna?src=corp_lclb_google_seo_ylwzk&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "mid-town-station-kitchen-drink-kelowna",
+      "name": "Mid-Town Station Kitchen + Drink",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "1615 Dickson Ave #200",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.880235,
+        -119.462169
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/mid-town-station-kitchen-drink",
+      "website": "https://trivianearme.net/kelowna/venues/mid-town-station-kitchen-drink",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "o-flannigan-s-pub-kelowna",
+      "name": "O’Flannigan’s Pub",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "319 Queensway",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.8873,
+        -119.4951
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/o-flannigan-s-pub",
+      "website": "https://trivianearme.net/kelowna/venues/o-flannigan-s-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "railside-brewing-ltd-kelowna",
+      "name": "Railside Brewing",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "1186 High Rd",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.892937,
+        -119.475078
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/railside-brewing-ltd",
+      "website": "https://trivianearme.net/kelowna/venues/railside-brewing-ltd",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "shore-line-brewing-co-kelowna",
+      "name": "Shore Line Brewing Co.",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "3477 Lakeshore Rd #116",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.855027,
+        -119.48992
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/shore-line-brewing-co",
+      "website": "https://trivianearme.net/kelowna/venues/shore-line-brewing-co",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "train-station-pub-kelowna",
+      "name": "The Train Station Pub",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "1177 Ellis St",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.893942,
+        -119.492791
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/the-train-station-pub",
+      "website": "https://thetrainstationpub.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "three-lakes-brewing-ltd-kelowna",
+      "name": "Three Lakes Brewing",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "2030 Matrix Cres #7",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.95735,
+        -119.38865
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/three-lakes-brewing-ltd",
+      "website": "https://www.threelakesbrewing.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "unicorn-lounge-inc-kelowna",
+      "name": "Unicorn Lounge",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "315 Lawrence Ave",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.885253,
+        -119.496122
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/unicorn-lounge-inc",
+      "website": "https://trivianearme.net/kelowna/venues/unicorn-lounge-inc",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "upside-cidery-kelowna",
+      "name": "Upside Cidery",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "2555 Gale Rd",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.96863,
+        -119.386044
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/upside-cidery",
+      "website": "https://trivianearme.net/kelowna/venues/upside-cidery",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "wings-restaurants-pubs-kelowna-kelowna",
+      "name": "WINGS Restaurants & Pubs – Kelowna",
+      "city": "Kelowna",
+      "province": "BC",
+      "address": "590 Hwy 33 W #1",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.890332,
+        -119.39861
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/wings-restaurants-pubs-kelowna",
+      "website": "https://trivianearme.net/kelowna/venues/wings-restaurants-pubs-kelowna",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "wings-restaurants-pubs-west-kelowna-west-kelowna",
+      "name": "WINGS Restaurants & Pubs – West Kelowna",
+      "city": "West Kelowna",
+      "province": "BC",
+      "address": "2484 Main St #1",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.829733,
+        -119.630249
+      ],
+      "locationEvidence": "https://trivianearme.net/kelowna/venues/wings-restaurants-pubs-west-kelowna",
+      "website": "https://greatwings.ca/west-kelowna/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "fox-hounds-pub-restaurant-langley-twp",
+      "name": "Fox & Hounds Pub and Restaurant",
+      "city": "Langley Twp",
+      "province": "BC",
+      "address": "26444 32 Ave",
+      "regions": [
+        "fraservalley"
+      ],
+      "point": [
+        49.059852,
+        -122.491199
+      ],
+      "locationEvidence": "https://trivianearme.net/langley-township-bc-ca/venues/fox-hounds-pub-and-restaurant",
+      "website": "https://www.foxandhounds.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "dead-frog-brewery-langley-twp",
+      "name": "Dead Frog Brewery",
+      "city": "Langley Twp",
+      "province": "BC",
+      "address": "8860 201 St #105",
+      "regions": [
+        "fraservalley"
+      ],
+      "point": [
+        49.163012,
+        -122.666624
+      ],
+      "locationEvidence": "https://trivianearme.net/langley-twp/venues/dead-frog-brewery",
+      "website": "https://trivianearme.net/langley-twp/venues/dead-frog-brewery",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "jimy-mac-s-pub-langley-twp",
+      "name": "Jimy Mac’s Pub",
+      "city": "Langley Twp",
+      "province": "BC",
+      "address": "19935 96 Ave",
+      "regions": [
+        "fraservalley"
+      ],
+      "point": [
+        49.177056,
+        -122.67054
+      ],
+      "locationEvidence": "https://trivianearme.net/langley-twp/venues/jimy-mac-s-pub",
+      "website": "https://trivianearme.net/langley-twp/venues/jimy-mac-s-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "mr-mikes-steakhousecasual-merritt",
+      "name": "MR MIKES SteakhouseCasual",
+      "city": "Merritt",
+      "province": "BC",
+      "address": "3969 Crawford Ave",
+      "regions": [
+        "kamloops"
+      ],
+      "point": [
+        50.124148,
+        -120.751025
+      ],
+      "locationEvidence": "https://trivianearme.net/merritt-bc-ca/venues/mr-mikes-steakhousecasual",
+      "website": "https://mrmikes.ca/locations/merritt-bc/?utm_source=google&utm_medium=organic&utm_campaign=MRM_merritt_gmb_google_organic_HL",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "frankie-g-s-pub-queensborough-kitchen-patio-new-westminster",
+      "name": "Frankie G’s Pub (Queensborough) – Kitchen – Patio",
+      "city": "New Westminster",
+      "province": "BC",
+      "address": "305 Ewen Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.193432,
+        -122.930234
+      ],
+      "locationEvidence": "https://trivianearme.net/new-westminster-bc-ca/venues/frankie-g-s-pub-queensborough-kitchen-patio",
+      "website": "https://trivianearme.net/new-westminster-bc-ca/venues/frankie-g-s-pub-queensborough-kitchen-patio",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "georgie-s-local-kitchen-bar-new-westminster",
+      "name": "Georgie’s Local Kitchen + Bar",
+      "city": "New Westminster",
+      "province": "BC",
+      "address": "250 Columbia St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.20534,
+        -122.90353
+      ],
+      "locationEvidence": "https://trivianearme.net/new-westminster-bc-ca/venues/georgie-s-local-kitchen-bar",
+      "website": "https://trivianearme.net/new-westminster-bc-ca/venues/georgie-s-local-kitchen-bar",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "hops-a-northwest-pub-new-westminster",
+      "name": "Hops, A Northwest Pub",
+      "city": "New Westminster",
+      "province": "BC",
+      "address": "48 8th St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.201708,
+        -122.912578
+      ],
+      "locationEvidence": "https://trivianearme.net/new-westminster-bc-ca/venues/hops-a-northwest-pub",
+      "website": "https://trivianearme.net/new-westminster-bc-ca/venues/hops-a-northwest-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "kelly-o-bryan-s-restaurant-carlos-o-bryan-s-pub-new-westmins",
+      "name": "Kelly O’Bryan’s Restaurant & Carlos O’Bryan’s Pub",
+      "city": "New Westminster",
+      "province": "BC",
+      "address": "800 Columbia St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.200813,
+        -122.911666
+      ],
+      "locationEvidence": "https://trivianearme.net/new-westminster-bc-ca/venues/kelly-o-bryan-s-restaurant-carlos-o-bryan-s-pub",
+      "website": "https://www.kobcob.com/new-Westminster/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "pizzeria-ludica-new-westminster-new-westminster",
+      "name": "Pizzeria Ludica New Westminster",
+      "city": "New Westminster",
+      "province": "BC",
+      "address": "601 Carnarvon St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.204099,
+        -122.909228
+      ],
+      "locationEvidence": "https://trivianearme.net/new-westminster-bc-ca/venues/pizzeria-ludica-new-westminster",
+      "website": "https://trivianearme.net/new-westminster-bc-ca/venues/pizzeria-ludica-new-westminster",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "quayside-tiki-bar-new-westminster",
+      "name": "Quayside Tiki Bar",
+      "city": "New Westminster",
+      "province": "BC",
+      "address": "810 Quayside Dr #126",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.200016,
+        -122.911731
+      ],
+      "locationEvidence": "https://trivianearme.net/new-westminster-bc-ca/venues/quayside-tiki-bar",
+      "website": "https://quaysidetiki.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "sapperton-district-taphouse-new-westminster",
+      "name": "Sapperton District Taphouse",
+      "city": "New Westminster",
+      "province": "BC",
+      "address": "421 E Columbia St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.228964,
+        -122.893182
+      ],
+      "locationEvidence": "https://trivianearme.net/new-westminster-bc-ca/venues/sapperton-district-taphouse",
+      "website": "https://trivianearme.net/new-westminster-bc-ca/venues/sapperton-district-taphouse",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "lonsdale-bridgedeck-north-vancouver",
+      "name": "Lonsdale BridgeDeck",
+      "city": "North Vancouver",
+      "province": "BC",
+      "address": "1211 Lonsdale Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.319138,
+        -123.07265
+      ],
+      "locationEvidence": "https://trivianearme.net/north-vancouver-bc-ca/venues/lonsdale-bridgedeck",
+      "website": "https://www.bridgebrewing.com/lonsdale-bridgedeck",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "queens-cross-pub-north-vancouver",
+      "name": "Queens Cross Pub",
+      "city": "North Vancouver",
+      "province": "BC",
+      "address": "unit A, 2989 Lonsdale Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.336315,
+        -123.072337
+      ],
+      "locationEvidence": "https://trivianearme.net/north-vancouver-bc-ca/venues/queens-cross-pub",
+      "website": "https://trivianearme.net/north-vancouver-bc-ca/venues/queens-cross-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "tap-barrel-shipyards-north-vancouver",
+      "name": "Tap & Barrel • Shipyards",
+      "city": "North Vancouver",
+      "province": "BC",
+      "address": "8 Lonsdale Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.310202,
+        -123.080064
+      ],
+      "locationEvidence": "https://trivianearme.net/north-vancouver-bc-ca/venues/tap-barrel-shipyards",
+      "website": "https://trivianearme.net/north-vancouver-bc-ca/venues/tap-barrel-shipyards",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "wildeye-brewing-north-vancouver",
+      "name": "Wildeye Brewing",
+      "city": "North Vancouver",
+      "province": "BC",
+      "address": "1385 Main St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.305754,
+        -123.034965
+      ],
+      "locationEvidence": "https://trivianearme.net/north-vancouver-bc-ca/venues/wildeye-brewing",
+      "website": "https://www.wildeyebrewing.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "abandoned-rail-brewing-co-penticton",
+      "name": "Abandoned Rail Brewing Co.",
+      "city": "Penticton",
+      "province": "BC",
+      "address": "1220 Davenport Ave",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.527496,
+        -119.562729
+      ],
+      "locationEvidence": "https://trivianearme.net/penticton/venues/abandoned-rail-brewing-co",
+      "website": "https://trivianearme.net/penticton/venues/abandoned-rail-brewing-co",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "barley-mill-brew-pub-penticton",
+      "name": "Barley Mill Brew Pub",
+      "city": "Penticton",
+      "province": "BC",
+      "address": "2460 Skaha Lake Rd",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.469669,
+        -119.583552
+      ],
+      "locationEvidence": "https://trivianearme.net/penticton/venues/barley-mill-brew-pub",
+      "website": "https://trivianearme.net/penticton/venues/barley-mill-brew-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "copper-mug-pub-penticton",
+      "name": "Copper Mug Pub",
+      "city": "Penticton",
+      "province": "BC",
+      "address": "1301 Main St",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.485053,
+        -119.587889
+      ],
+      "locationEvidence": "https://trivianearme.net/penticton/venues/copper-mug-pub",
+      "website": "https://coppermugpub.com/?UTM_source=GBP_listing&UTM_medium=organic",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "peacock-s-perch-pub-summerland",
+      "name": "Peacock’s Perch Pub",
+      "city": "Summerland",
+      "province": "BC",
+      "address": "14218 Rosedale Ave",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.606386,
+        -119.677807
+      ],
+      "locationEvidence": "https://trivianearme.net/penticton/venues/peacock-s-perch-pub",
+      "website": "https://trivianearme.net/penticton/venues/peacock-s-perch-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "slackwater-brewing-penticton",
+      "name": "Slackwater Brewing",
+      "city": "Penticton",
+      "province": "BC",
+      "address": "1845 Camrose St #101",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.47924,
+        -119.578978
+      ],
+      "locationEvidence": "https://trivianearme.net/penticton/venues/slackwater-brewing",
+      "website": "https://www.slackwaterbrewing.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "hub-on-martin-penticton",
+      "name": "The Hub on Martin",
+      "city": "Penticton",
+      "province": "BC",
+      "address": "260 Martin St",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.499185,
+        -119.59365
+      ],
+      "locationEvidence": "https://trivianearme.net/penticton/venues/the-hub-on-martin",
+      "website": "https://www.thehubonmartin.ca/hub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "foamers-folly-brewing-co-pitt-meadows",
+      "name": "Foamers’ Folly Brewing Co.",
+      "city": "Pitt Meadows",
+      "province": "BC",
+      "address": "19221 122a Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.224831,
+        -122.689031
+      ],
+      "locationEvidence": "https://trivianearme.net/pitt-meadows-bc-ca/venues/foamers-folly-brewing-co",
+      "website": "https://trivianearme.net/pitt-meadows-bc-ca/venues/foamers-folly-brewing-co",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "westwood-public-house-prince-george",
+      "name": "Westwood Public House",
+      "city": "Prince George",
+      "province": "BC",
+      "address": "233 Cherry Ave",
+      "regions": [
+        "princegeorge"
+      ],
+      "point": [
+        53.889544,
+        -122.780728
+      ],
+      "locationEvidence": "https://trivianearme.net/prince-george/venues/westwood-public-house",
+      "website": "https://www.westwoodpub.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "felicita-s-pub-saanich-core",
+      "name": "Felicita’s Pub",
+      "city": "Saanich Core",
+      "province": "BC",
+      "address": "3800 Finnerty Rd",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.464595,
+        -123.307952
+      ],
+      "locationEvidence": "https://trivianearme.net/saanich-core-bc-ca/venues/felicita-s-pub",
+      "website": "https://trivianearme.net/saanich-core-bc-ca/venues/felicita-s-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "beacon-brewing-sidney",
+      "name": "Beacon Brewing",
+      "city": "Sidney",
+      "province": "BC",
+      "address": "9829 Third St",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.64978,
+        -123.39809
+      ],
+      "locationEvidence": "https://trivianearme.net/sidney/venues/beacon-brewing",
+      "website": "https://trivianearme.net/sidney/venues/beacon-brewing",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "boston-pizza-15125-100-ave-surrey",
+      "name": "Boston Pizza – 15125 100 Ave",
+      "city": "Surrey",
+      "province": "BC",
+      "address": "15125 100 Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.184445,
+        -122.803457
+      ],
+      "locationEvidence": "https://trivianearme.net/surrey/venues/boston-pizza-11",
+      "website": "https://bostonpizza.com/en/locations/guildford.html",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "brewster-s-sports-pub-surrey",
+      "name": "Brewster’s Sports Pub",
+      "city": "Surrey",
+      "province": "BC",
+      "address": "7380 King George Blvd #700B",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.136736,
+        -122.845211
+      ],
+      "locationEvidence": "https://trivianearme.net/surrey/venues/brewster-s-sports-pub",
+      "website": "https://www.brewsterspub.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "par4-kitchen-bar-surrey-sports-bar-restaurant-surrey",
+      "name": "Par4 Kitchen & Bar | Surrey Sports Bar & Restaurant",
+      "city": "Surrey",
+      "province": "BC",
+      "address": "5580 152 St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.103822,
+        -122.800609
+      ],
+      "locationEvidence": "https://trivianearme.net/surrey/venues/par4-kitchen-bar-surrey-sports-bar-restaurant",
+      "website": "https://par4.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "rusty-s-neighbourhood-pub-surrey",
+      "name": "Rusty’s Neighbourhood Pub",
+      "city": "Surrey",
+      "province": "BC",
+      "address": "17770 56 Ave",
+      "regions": [
+        "fraservalley"
+      ],
+      "point": [
+        49.102542,
+        -122.730225
+      ],
+      "locationEvidence": "https://trivianearme.net/surrey/venues/rusty-s-neighbourhood-pub",
+      "website": "https://trivianearme.net/surrey/venues/rusty-s-neighbourhood-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "henry-surrey",
+      "name": "The Henry",
+      "city": "Surrey",
+      "province": "BC",
+      "address": "5708 176 St",
+      "regions": [
+        "fraservalley"
+      ],
+      "point": [
+        49.005076,
+        -122.735102
+      ],
+      "locationEvidence": "https://trivianearme.net/surrey/venues/the-henry",
+      "website": "https://www.jrg.ca/the-henry/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "way-back-brew-co-surrey",
+      "name": "Way Back Brew Co.",
+      "city": "Surrey",
+      "province": "BC",
+      "address": "15063 54a Ave #116",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.101878,
+        -122.805439
+      ],
+      "locationEvidence": "https://trivianearme.net/surrey/venues/way-back-brew-co",
+      "website": "https://www.waybackbrewco.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "admiral-pub-burnaby",
+      "name": "Admiral Pub",
+      "city": "Burnaby",
+      "province": "BC",
+      "address": "4125 Hastings St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.281169,
+        -123.013581
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/admiral-pub-2",
+      "website": "https://admiralpub.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "arms-pub-port-coquitlam",
+      "name": "Arms Pub",
+      "city": "Port Coquitlam",
+      "province": "BC",
+      "address": "3261 Coast Meridian Rd",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.272047,
+        -122.75728
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/arms-pub",
+      "website": "https://trivianearme.net/vancouver/venues/arms-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "army-navy-air-force-veterans-in-canada-unit-100-vancouver",
+      "name": "Army Navy & Air Force Veterans in Canada Unit 100",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "2211 Kingsway",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.243557,
+        -123.060715
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/army-navy-air-force-veterans-in-canada-unit-100",
+      "website": "https://trivianearme.net/vancouver/venues/army-navy-air-force-veterans-in-canada-unit-100",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "brewhall-vancouver",
+      "name": "BREWHALL",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "97 E 2nd Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.269451,
+        -123.103518
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/brewhall",
+      "website": "https://trivianearme.net/vancouver/venues/brewhall",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "bad-apple-vegan-restaurant-bar-vancouver",
+      "name": "Bad Apple Vegan Restaurant & Bar",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "2481 E Hastings St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.281285,
+        -123.055064
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/bad-apple-vegan-restaurant-bar",
+      "website": "https://trivianearme.net/vancouver/venues/bad-apple-vegan-restaurant-bar",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "bayside-lounge-english-bay-vancouver",
+      "name": "Bayside Lounge — English Bay",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1755 Davie St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.287251,
+        -123.1414
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/bayside-lounge-english-bay",
+      "website": "https://www.baysidelounge.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "bimini-s-since-1975-vancouver",
+      "name": "Bimini’s Since 1975",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "2010 W 4th Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.267835,
+        -123.150933
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/bimini-s-since-1975",
+      "website": "https://biminis1975.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "blarney-stone-vancouver",
+      "name": "Blarney Stone",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "216 Carrall St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.283244,
+        -123.104099
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/blarney-stone",
+      "website": "https://trivianearme.net/vancouver/venues/blarney-stone",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "bomber-brewing-vancouver",
+      "name": "Bomber Brewing",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1488 Adanac St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.277445,
+        -123.074575
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/bomber-brewing",
+      "website": "https://trivianearme.net/vancouver/venues/bomber-brewing",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "brewing-august-vancouver",
+      "name": "Brewing August",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1614 W 3rd Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.268741,
+        -123.141301
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/brewing-august",
+      "website": "https://trivianearme.net/vancouver/venues/brewing-august",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "carlos-o-bryan-s-neighborhood-pub-vancouver",
+      "name": "Carlos O’Bryan’s Neighborhood Pub",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1774 W 7th Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.265365,
+        -123.14543
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/carlos-o-bryan-s-neighborhood-pub",
+      "website": "https://trivianearme.net/vancouver/venues/carlos-o-bryan-s-neighborhood-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "district-bar-restaurant-vancouver-vancouver",
+      "name": "District Bar Restaurant Vancouver",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "121 Robson St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.277892,
+        -123.114094
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/district-bar-restaurant-vancouver",
+      "website": "https://www.districtbar.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "donnellan-s-irish-pub-vancouver",
+      "name": "Donnellan’s Irish Pub",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1082 Granville St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.278288,
+        -123.124173
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/donnellan-s-irish-pub",
+      "website": "https://trivianearme.net/vancouver/venues/donnellan-s-irish-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "east-side-craft-house-vancouver",
+      "name": "East Side Craft House",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1445 E 41st Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.232829,
+        -123.076784
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/east-side-craft-house",
+      "website": "https://eastsidecrafthouse.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "east-van-brewing-company-vancouver",
+      "name": "East Van Brewing Company",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1675 Venables St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.276788,
+        -123.071119
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/east-van-brewing-company",
+      "website": "https://trivianearme.net/vancouver/venues/east-van-brewing-company",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "electric-bicycle-brewing-vancouver",
+      "name": "Electric Bicycle Brewing",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "20 E 4th Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.267229,
+        -123.104256
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/electric-bicycle-brewing",
+      "website": "https://trivianearme.net/vancouver/venues/electric-bicycle-brewing",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "fable-bar-grill-vancouver",
+      "name": "Fable Bar & Grill",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "755 Richards St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.280815,
+        -123.117199
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/fable-bar-grill",
+      "website": "https://www.fabledinerbar.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "fionn-maccool-s-vancouver",
+      "name": "Fionn MacCool’s",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1601 Main St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.271506,
+        -123.100752
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/johnnie-fox-s-irish-pub",
+      "website": "https://fionnmaccools.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "foy-s-irish-bar-grill-vancouver",
+      "name": "Foy’s Irish Bar & Grill",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "395 Kingsway",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.260296,
+        -123.096591
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/foy-s-irish-bar-grill",
+      "website": "https://foysirishbar.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "good-co-kits-vancouver",
+      "name": "Good Co. Kits",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "3255 W Broadway",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.264455,
+        -123.176972
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/good-co-kits",
+      "website": "https://goodcobars.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "good-co-main-street-vancouver",
+      "name": "Good Co. Main Street",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "2904 Main St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.25901,
+        -123.100814
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/good-co-main-street",
+      "website": "https://goodcobars.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "grand-union-pub-vancouver",
+      "name": "Grand Union Pub",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "74 W Hastings St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.281686,
+        -123.106808
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/grand-union-pub",
+      "website": "https://www.facebook.com/pages/Grand-Union-Hotel/126055340758733",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "habitat-pub-burnaby",
+      "name": "Habitat Pub",
+      "city": "Burnaby",
+      "province": "BC",
+      "address": "3700 Willingdon Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.251535,
+        -123.00175
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/habitat-pub",
+      "website": "https://www.bcitsa.ca/food/habitat/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "hero-s-welcome-vancouver",
+      "name": "Hero’s Welcome",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "3917 Main St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.250034,
+        -123.101424
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/hero-s-welcome",
+      "website": "https://trivianearme.net/vancouver/venues/hero-s-welcome",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "howe-sound-taphouse-kitchen-new-west-new-westminster",
+      "name": "Howe Sound Taphouse & Kitchen – New West",
+      "city": "New Westminster",
+      "province": "BC",
+      "address": "411 Columbia St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.204546,
+        -122.905927
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/howe-sound-taphouse-kitchen-new-west",
+      "website": "https://www.howesound.com/taphouse-newwest",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "john-b-pub-coquitlam",
+      "name": "John B Pub",
+      "city": "Coquitlam",
+      "province": "BC",
+      "address": "1000 Austin Ave",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.24872,
+        -122.867276
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/john-b-pub",
+      "website": "https://trivianearme.net/vancouver/venues/john-b-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "junction-vancouver",
+      "name": "Junction",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1138 Davie St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.280683,
+        -123.132271
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/junction",
+      "website": "https://trivianearme.net/vancouver/venues/junction",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "london-pub-vancouver",
+      "name": "London Pub",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "700 Main St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.278466,
+        -123.099579
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/london-pub",
+      "website": "https://trivianearme.net/vancouver/venues/london-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "lougheed-village-bar-grill-burnaby",
+      "name": "Lougheed Village Bar & Grill",
+      "city": "Burnaby",
+      "province": "BC",
+      "address": "9304 Salish Ct",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.251652,
+        -122.90181
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/lougheed-village-bar-grill",
+      "website": "https://trivianearme.net/vancouver/venues/lougheed-village-bar-grill",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "malone-s-taphouse-vancouver",
+      "name": "Malone’s Taphouse",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "608 W Pender St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.283947,
+        -123.11431
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/malone-s-taphouse",
+      "website": "https://trivianearme.net/vancouver/venues/malone-s-taphouse",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "milltown-bar-grill-richmond",
+      "name": "Milltown Bar & Grill",
+      "city": "Richmond",
+      "province": "BC",
+      "address": "9191 Bentley St #101",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.202497,
+        -123.144413
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/milltown-bar-grill",
+      "website": "https://milltownbar.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "moose-s-down-under-bar-grill-vancouver-vancouver",
+      "name": "Moose’s Down Under Bar and Grill – Vancouver",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "830 W Pender St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.285446,
+        -123.116652
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/moose-s-down-under-bar-and-grill-vancouver",
+      "website": "https://trivianearme.net/vancouver/venues/moose-s-down-under-bar-and-grill-vancouver",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "park-drive-vancouver",
+      "name": "Park Drive",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1815 Commercial Dr",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.268382,
+        -123.069937
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/park-drive",
+      "website": "https://www.parkdrive.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "relish-pub-vancouver",
+      "name": "Relish The Pub",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "888 Nelson St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.280259,
+        -123.125072
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/relish-the-pub",
+      "website": "https://trivianearme.net/vancouver/venues/relish-the-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "rogue-kitchen-wetbar-vancouver",
+      "name": "Rogue Kitchen & Wetbar",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "601 W Cordova St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.285335,
+        -123.111438
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/rogue-kitchen-wetbar",
+      "website": "https://trivianearme.net/vancouver/venues/rogue-kitchen-wetbar",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "roxy-burger-kitchen-bar-vancouver",
+      "name": "Roxy Burger Kitchen and Bar",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "910 Granville St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.280001,
+        -123.121583
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/roxy-burger-kitchen-and-bar",
+      "website": "https://trivianearme.net/vancouver/venues/roxy-burger-kitchen-and-bar",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "score-on-davie-vancouver",
+      "name": "Score on Davie",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1262 Davie St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.282288,
+        -123.13468
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/score-on-davie",
+      "website": "https://trivianearme.net/vancouver/venues/score-on-davie",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "six-acres-vancouver",
+      "name": "Six Acres",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "203 Carrall St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.283365,
+        -123.104422
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/six-acres",
+      "website": "https://trivianearme.net/vancouver/venues/six-acres",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "steamworks-brewery-taproom-burnaby",
+      "name": "Steamworks Brewery & Taproom",
+      "city": "Burnaby",
+      "province": "BC",
+      "address": "3845 William St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.274137,
+        -123.02015
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/steamworks-brewery-taproom",
+      "website": "https://steamworks.com/the-brewery/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "steamworks-mount-pleasant-vancouver",
+      "name": "Steamworks Mount Pleasant",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "2275 Main St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.262,
+        -123.0923
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/steamworks-mount-pleasant",
+      "website": "https://steamworks.com/mount-pleasant/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "strange-fellows-brewing-vancouver",
+      "name": "Strange Fellows Brewing",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1345 Clark Dr",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.27257,
+        -123.077755
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/strange-fellows-brewing",
+      "website": "https://trivianearme.net/vancouver/venues/strange-fellows-brewing",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "american-vancouver",
+      "name": "The American",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "926 Main St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.27624,
+        -123.09948
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-american",
+      "website": "https://trivianearme.net/vancouver/venues/the-american",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "brighton-pub-vancouver",
+      "name": "The Brighton Pub",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "2471 E Hastings St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.281365,
+        -123.055228
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-brighton-pub",
+      "website": "https://trivianearme.net/vancouver/venues/the-brighton-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "butcher-bullock-public-house-vancouver",
+      "name": "The Butcher & Bullock Public House",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "911 W Pender St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.2862,
+        -123.1167
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-butcher-bullock-public-house",
+      "website": "https://www.freehouse.co/locations/butcher-and-bullock?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "cider-house-vancouver",
+      "name": "The Cider House",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1602 Yew St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.271638,
+        -123.154875
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-cider-house",
+      "website": "https://trivianearme.net/vancouver/venues/the-cider-house",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "fringe-cafe-vancouver",
+      "name": "The Fringe Café",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "3124 W Broadway",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.26442,
+        -123.17458
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-fringe-cafe",
+      "website": "https://trivianearme.net/vancouver/venues/the-fringe-cafe",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "king-s-head-public-house-vancouver",
+      "name": "The King’s Head Public House",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1618 Yew St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.271314,
+        -123.154844
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-king-s-head-public-house",
+      "website": "https://thekingsheadkits.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "lamplighter-public-house-vancouver",
+      "name": "The Lamplighter Public House",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "92 Water St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.283711,
+        -123.106231
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-lamplighter-public-house",
+      "website": "https://www.freehouse.co/locations/lamplighter?utm_source=google&utm_medium=organic&utm_campaign=gmb",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "lennox-pub-vancouver",
+      "name": "The Lennox Pub",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "800 Granville St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.281111,
+        -123.119722
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-lennox-pub",
+      "website": "https://trivianearme.net/vancouver/venues/the-lennox-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "mac-billiards-vancouver",
+      "name": "The Mac Billiards",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "2287 W Broadway",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.264121,
+        -123.156974
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-mac-billiards",
+      "website": "https://themac.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "morrissey-vancouver",
+      "name": "The Morrissey",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1227 Granville St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.276912,
+        -123.126868
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-morrissey",
+      "website": "https://trivianearme.net/vancouver/venues/the-morrissey",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "painted-ship-vancouver",
+      "name": "The Painted Ship",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "2884 W Broadway",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.26387,
+        -123.169692
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-painted-ship",
+      "website": "https://trivianearme.net/vancouver/venues/the-painted-ship",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "park-pub-vancouver",
+      "name": "The Park Pub",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1755 Davie St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.287003,
+        -123.141029
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-park-pub",
+      "website": "https://www.parkpub.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "pleasant-vancouver",
+      "name": "The Pleasant",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "2434 Main St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.263357,
+        -123.100722
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-pleasant",
+      "website": "https://thepleasant.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "portside-pub-vancouver",
+      "name": "The Portside Pub",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "7 Alexander St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.283586,
+        -123.103883
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-portside-pub",
+      "website": "https://trivianearme.net/vancouver/venues/the-portside-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "rec-room-brentwood-burnaby",
+      "name": "The Rec Room Brentwood",
+      "city": "Burnaby",
+      "province": "BC",
+      "address": "1920 Willingdon Ave Unit 2106",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.267391,
+        -123.002163
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-rec-room-brentwood",
+      "website": "https://www.therecroom.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "rec-room-granville-vancouver",
+      "name": "The Rec Room Granville",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "855 Granville St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.280998,
+        -123.120967
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-rec-room-granville",
+      "website": "https://www.therecroom.com/calgary-deerfoot?utm_source=google-my-business_CalgaryDeerfoot&utm_medium=profile&utm_campaign=owned_media",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "regal-beagle-vancouver",
+      "name": "The Regal Beagle",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "2283 W Broadway",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.264189,
+        -123.156807
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-regal-beagle-2",
+      "website": "https://trivianearme.net/vancouver/venues/the-regal-beagle-2",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "taphouse-coquitlam-coquitlam",
+      "name": "The Taphouse Coquitlam",
+      "city": "Coquitlam",
+      "province": "BC",
+      "address": "405 North Rd #2",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.24673,
+        -122.891393
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-taphouse-coquitlam",
+      "website": "https://www.thetaphouse.ca/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "three-brits-public-house-vancouver",
+      "name": "The Three Brits Public House",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "1780 Davie St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.287,
+        -123.141849
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-three-brits-public-house",
+      "website": "https://www.freehouse.co/locations/three-brits",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "wicklow-pub-vancouver",
+      "name": "The Wicklow Pub",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "610 Stamps Landing",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.26873,
+        -123.118776
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-wicklow-pub",
+      "website": "https://trivianearme.net/vancouver/venues/the-wicklow-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "wolf-hound-vancouver",
+      "name": "The Wolf and Hound",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "3617 W Broadway",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.264433,
+        -123.184242
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/the-wolf-and-hound",
+      "website": "https://trivianearme.net/vancouver/venues/the-wolf-and-hound",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "wings-restaurants-pubs-port-moody-port-moody",
+      "name": "WINGS Restaurants & Pubs – Port Moody",
+      "city": "Port Moody",
+      "province": "BC",
+      "address": "2414 St Johns St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.276976,
+        -122.857522
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/wings-restaurants-pubs-port-moody",
+      "website": "https://greatwings.ca/portmoody/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "wings-tap-social-vancouver-vancouver",
+      "name": "WINGS Tap & Social – Vancouver",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "580 W Pender St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.283774,
+        -123.113725
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/wings-tap-social-vancouver",
+      "website": "https://greatwings.ca/Vancouver",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "yagger-s-downtown-restaurant-sports-bar-vancouver",
+      "name": "Yagger’s Downtown Restaurant & Sports Bar",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "433 W Pender St",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.283176,
+        -123.112251
+      ],
+      "locationEvidence": "https://trivianearme.net/vancouver/venues/yagger-s-downtown-restaurant-sports-bar",
+      "website": "https://trivianearme.net/vancouver/venues/yagger-s-downtown-restaurant-sports-bar",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "alexander-s-beach-pub-liquor-store-coldstream",
+      "name": "Alexander’s Beach Pub & Liquor Store",
+      "city": "Coldstream",
+      "province": "BC",
+      "address": "12408 Kalamalka Rd",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        50.23014,
+        -119.263684
+      ],
+      "locationEvidence": "https://trivianearme.net/vernon-bc-ca/venues/alexander-s-beach-pub-liquor-store",
+      "website": "https://trivianearme.net/vernon-bc-ca/venues/alexander-s-beach-pub-liquor-store",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "5th-st-bar-grill-victoria",
+      "name": "5th St. Bar & Grill",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "1028 Hillside Ave",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.439882,
+        -123.358307
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/5th-st-bar-grill",
+      "website": "https://trivianearme.net/victoria-bc/venues/5th-st-bar-grill",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "bard-banker-victoria",
+      "name": "Bard & Banker",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "1022 Government St",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.424789,
+        -123.368112
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/bard-banker",
+      "website": "https://trivianearme.net/victoria-bc/venues/bard-banker",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "bartholomew-s-public-house-victoria",
+      "name": "Bartholomew’s Public House",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "777 Douglas St",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.421826,
+        -123.365069
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/bartholomew-s-public-house",
+      "website": "https://trivianearme.net/victoria-bc/venues/bartholomew-s-public-house",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "board-with-friends-cafe-victoria",
+      "name": "Board with Friends Cafe",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "705 Johnson St",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.426876,
+        -123.364186
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/board-with-friends-cafe",
+      "website": "https://trivianearme.net/victoria-bc/venues/board-with-friends-cafe",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "brickyard-pizza-victoria",
+      "name": "Brickyard Pizza",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "784 Yates St",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.426211,
+        -123.362574
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/brickyard-pizza",
+      "website": "https://trivianearme.net/victoria-bc/venues/brickyard-pizza",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "bucky-s-taphouse-victoria",
+      "name": "Bucky’s Taphouse",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "2668 Sooke Rd",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.432992,
+        -123.522303
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/bucky-s-taphouse",
+      "website": "https://trivianearme.net/victoria-bc/venues/bucky-s-taphouse",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "christie-s-carriage-house-pub-victoria",
+      "name": "Christie’s Carriage House Pub",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "1739 Fort St",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.428661,
+        -123.331682
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/christie-s-carriage-house-pub",
+      "website": "https://trivianearme.net/victoria-bc/venues/christie-s-carriage-house-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "darcy-s-pub-downtown-victoria",
+      "name": "Darcy’s Pub Downtown",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "1127 Wharf St",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.425702,
+        -123.369627
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/darcy-s-pub-downtown",
+      "website": "https://trivianearme.net/victoria-bc/venues/darcy-s-pub-downtown",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "hecklers-bar-grill-victoria",
+      "name": "Hecklers Bar & Grill",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "123 Gorge Rd E",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.442735,
+        -123.385962
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/hecklers-bar-grill",
+      "website": "https://trivianearme.net/victoria-bc/venues/hecklers-bar-grill",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "maude-hunter-s-pub-victoria",
+      "name": "Maude Hunter’s Pub",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "3810 Shelbourne St",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.462439,
+        -123.333219
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/maude-hunter-s-pub",
+      "website": "https://trivianearme.net/victoria-bc/venues/maude-hunter-s-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "mcrae-s-restaurant-ltd-victoria",
+      "name": "McRae’s Restaurant",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "1652 McRae Ave",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.450723,
+        -123.332867
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/mcrae-s-restaurant-ltd",
+      "website": "https://trivianearme.net/victoria-bc/venues/mcrae-s-restaurant-ltd",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "penny-farthing-public-house-victoria",
+      "name": "Penny Farthing Public House",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "2228 Oak Bay Ave",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.42662,
+        -123.315045
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/penny-farthing-public-house",
+      "website": "https://pennyfarthingpub.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "ross-bay-pub-victoria",
+      "name": "Ross Bay Pub",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "1516 Fairfield Rd #7",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.412549,
+        -123.339147
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/ross-bay-pub",
+      "website": "https://trivianearme.net/victoria-bc/venues/ross-bay-pub",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "smiths-bar-restaurant-victoria",
+      "name": "Smiths Bar & Restaurant",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "777 Courtney St",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.422636,
+        -123.363536
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/smiths-bar-restaurant",
+      "website": "https://trivianearme.net/victoria-bc/venues/smiths-bar-restaurant",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "swans-hotel-victoria",
+      "name": "Swans Hotel",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "506 Pandora Ave",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.428991,
+        -123.369351
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/swans-hotel",
+      "website": "https://trivianearme.net/victoria-bc/venues/swans-hotel",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "fernwood-inn-victoria",
+      "name": "The Fernwood Inn",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "1302 Gladstone Ave",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.430561,
+        -123.34482
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/the-fernwood-inn",
+      "website": "https://trivianearme.net/victoria-bc/venues/the-fernwood-inn",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "outpost-board-game-cafe-victoria",
+      "name": "The Outpost Board Game Cafe",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "2830 Peatt Rd #109",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.448566,
+        -123.501617
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/the-outpost-board-game-cafe",
+      "website": "https://www.theoutpostboardgamecafe.com/",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "whistle-buoy-brewing-company-victoria",
+      "name": "Whistle Buoy Brewing Company",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "Market Square, Lower Courtyard, #63, 560 Johnson St",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.4275,
+        -123.3681
+      ],
+      "locationEvidence": "https://trivianearme.net/victoria-bc/venues/whistle-buoy-brewing-company",
+      "website": "https://trivianearme.net/victoria-bc/venues/whistle-buoy-brewing-company",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "canadian-brewhouse-prince-george",
+      "name": "The Canadian Brewhouse – Prince George",
+      "city": "Prince George",
+      "province": "BC",
+      "address": "3036 Recplace Drive",
+      "regions": [
+        "princegeorge"
+      ],
+      "point": [
+        53.890991,
+        -122.76824
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
+      "timezone": "America/Vancouver"
     }
   ],
   "series": [
@@ -30421,6 +32818,2967 @@
           }
         ]
       }
+    },
+    {
+      "id": "tipsy-barrel-pub-abbotsford-trivia",
+      "venueId": "tipsy-barrel-pub-abbotsford",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/abbotsford/venues/the-tipsy-barrel-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "flying-canoe-west-coast-pub-courtenay-trivia",
+      "venueId": "flying-canoe-west-coast-pub-courtenay",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        5
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/courtenay/venues/flying-canoe-west-coast-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "night-owl-kitchen-bar-delta-delta-trivia",
+      "venueId": "night-owl-kitchen-bar-delta-delta",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/delta-bc-ca/venues/night-owl-kitchen-bar-delta",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "bailey-s-pub-kamloops-trivia",
+      "venueId": "bailey-s-pub-kamloops",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        5
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kamloops/venues/bailey-s-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kamloops/venues/bailey-s-pub",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "bright-eye-brewing-kamloops-trivia",
+      "venueId": "bright-eye-brewing-kamloops",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kamloops/venues/bright-eye-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kamloops/venues/bright-eye-brewing",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "carlos-o-bryan-s-neighborhood-pub-kamloops-trivia",
+      "venueId": "carlos-o-bryan-s-neighborhood-pub-kamloops",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kamloops/venues/carlos-o-bryan-s-neighborhood-pub-2",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kamloops/venues/carlos-o-bryan-s-neighborhood-pub-2",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "embers-brewhouse-kamloops-trivia",
+      "venueId": "embers-brewhouse-kamloops",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        6
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kamloops/venues/embers-brewhouse",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kamloops/venues/embers-brewhouse",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "fox-n-hounds-pub-kamloops-trivia",
+      "venueId": "fox-n-hounds-pub-kamloops",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kamloops/venues/fox-n-hounds-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kamloops/venues/fox-n-hounds-pub",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "mccracken-station-pub-kamloops-trivia",
+      "venueId": "mccracken-station-pub-kamloops",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kamloops/venues/mccracken-station-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kamloops/venues/mccracken-station-pub",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "westsyder-neighbourhood-pub-kamloops-trivia",
+      "venueId": "westsyder-neighbourhood-pub-kamloops",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kamloops/venues/westsyder-neighbourhood-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kamloops/venues/westsyder-neighbourhood-pub",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "yew-street-food-hall-kamloops-trivia",
+      "venueId": "yew-street-food-hall-kamloops",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kamloops/venues/yew-street-food-hall",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kamloops/venues/yew-street-food-hall",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "97-street-pub-kelowna-trivia",
+      "venueId": "97-street-pub-kelowna",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/97-street-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "cutwater-brewing-lounge-lake-country-trivia",
+      "venueId": "cutwater-brewing-lounge-lake-country",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/cutwater-brewing-and-lounge",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kelowna/venues/cutwater-brewing-and-lounge",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "friends-pub-liquor-store-kelowna-trivia",
+      "venueId": "friends-pub-liquor-store-kelowna",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        5
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/friends-pub-and-liquor-store",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "hyatt-place-kelowna-kelowna-trivia",
+      "venueId": "hyatt-place-kelowna-kelowna",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "18:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/hyatt-place-kelowna",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "mid-town-station-kitchen-drink-kelowna-trivia",
+      "venueId": "mid-town-station-kitchen-drink-kelowna",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/mid-town-station-kitchen-drink",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "o-flannigan-s-pub-kelowna-trivia",
+      "venueId": "o-flannigan-s-pub-kelowna",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/o-flannigan-s-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "railside-brewing-ltd-kelowna-trivia",
+      "venueId": "railside-brewing-ltd-kelowna",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/railside-brewing-ltd",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "shore-line-brewing-co-kelowna-trivia",
+      "venueId": "shore-line-brewing-co-kelowna",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/shore-line-brewing-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kelowna/venues/shore-line-brewing-co",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "train-station-pub-kelowna-trivia",
+      "venueId": "train-station-pub-kelowna",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/the-train-station-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kelowna/venues/the-train-station-pub",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "three-lakes-brewing-ltd-kelowna-trivia",
+      "venueId": "three-lakes-brewing-ltd-kelowna",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/three-lakes-brewing-ltd",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "unicorn-lounge-inc-kelowna-trivia",
+      "venueId": "unicorn-lounge-inc-kelowna",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/unicorn-lounge-inc",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "upside-cidery-kelowna-trivia",
+      "venueId": "upside-cidery-kelowna",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/upside-cidery",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kelowna/venues/upside-cidery",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "wings-restaurants-pubs-kelowna-kelowna-trivia",
+      "venueId": "wings-restaurants-pubs-kelowna-kelowna",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/wings-restaurants-pubs-kelowna",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kelowna/venues/wings-restaurants-pubs-kelowna",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "wings-restaurants-pubs-west-kelowna-west-kelowna-trivia",
+      "venueId": "wings-restaurants-pubs-west-kelowna-west-kelowna",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/kelowna/venues/wings-restaurants-pubs-west-kelowna",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/kelowna/venues/wings-restaurants-pubs-west-kelowna",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "fox-hounds-pub-restaurant-langley-twp-trivia",
+      "venueId": "fox-hounds-pub-restaurant-langley-twp",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/langley-township-bc-ca/venues/fox-hounds-pub-and-restaurant",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "dead-frog-brewery-langley-twp-trivia",
+      "venueId": "dead-frog-brewery-langley-twp",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "18:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/langley-twp/venues/dead-frog-brewery",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "jimy-mac-s-pub-langley-twp-trivia",
+      "venueId": "jimy-mac-s-pub-langley-twp",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/langley-twp/venues/jimy-mac-s-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "mr-mikes-steakhousecasual-merritt-trivia",
+      "venueId": "mr-mikes-steakhousecasual-merritt",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/merritt-bc-ca/venues/mr-mikes-steakhousecasual",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/merritt-bc-ca/venues/mr-mikes-steakhousecasual",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "frankie-g-s-pub-queensborough-kitchen-patio-new-westminster-trivia",
+      "venueId": "frankie-g-s-pub-queensborough-kitchen-patio-new-westminster",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/new-westminster-bc-ca/venues/frankie-g-s-pub-queensborough-kitchen-patio",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "georgie-s-local-kitchen-bar-new-westminster-trivia",
+      "venueId": "georgie-s-local-kitchen-bar-new-westminster",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/new-westminster-bc-ca/venues/georgie-s-local-kitchen-bar",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "hops-a-northwest-pub-new-westminster-trivia",
+      "venueId": "hops-a-northwest-pub-new-westminster",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/new-westminster-bc-ca/venues/hops-a-northwest-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "kelly-o-bryan-s-restaurant-carlos-o-bryan-s-pub-new-westmins-trivia",
+      "venueId": "kelly-o-bryan-s-restaurant-carlos-o-bryan-s-pub-new-westmins",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/new-westminster-bc-ca/venues/kelly-o-bryan-s-restaurant-carlos-o-bryan-s-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "pizzeria-ludica-new-westminster-new-westminster-trivia",
+      "venueId": "pizzeria-ludica-new-westminster-new-westminster",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/new-westminster-bc-ca/venues/pizzeria-ludica-new-westminster",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "quayside-tiki-bar-new-westminster-trivia",
+      "venueId": "quayside-tiki-bar-new-westminster",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/new-westminster-bc-ca/venues/quayside-tiki-bar",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "sapperton-district-taphouse-new-westminster-trivia",
+      "venueId": "sapperton-district-taphouse-new-westminster",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/new-westminster-bc-ca/venues/sapperton-district-taphouse",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "lonsdale-bridgedeck-north-vancouver-trivia",
+      "venueId": "lonsdale-bridgedeck-north-vancouver",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/north-vancouver-bc-ca/venues/lonsdale-bridgedeck",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "queens-cross-pub-north-vancouver-trivia",
+      "venueId": "queens-cross-pub-north-vancouver",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/north-vancouver-bc-ca/venues/queens-cross-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "tap-barrel-shipyards-north-vancouver-trivia",
+      "venueId": "tap-barrel-shipyards-north-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/north-vancouver-bc-ca/venues/tap-barrel-shipyards",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "wildeye-brewing-north-vancouver-trivia",
+      "venueId": "wildeye-brewing-north-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/north-vancouver-bc-ca/venues/wildeye-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "abandoned-rail-brewing-co-penticton-trivia",
+      "venueId": "abandoned-rail-brewing-co-penticton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "17:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 8,
+      "evidence": {
+        "url": "https://trivianearme.net/penticton/venues/abandoned-rail-brewing-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/penticton/venues/abandoned-rail-brewing-co",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "barley-mill-brew-pub-penticton-trivia",
+      "venueId": "barley-mill-brew-pub-penticton",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/penticton/venues/barley-mill-brew-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/penticton/venues/barley-mill-brew-pub",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "copper-mug-pub-penticton-trivia",
+      "venueId": "copper-mug-pub-penticton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        5
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/penticton/venues/copper-mug-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "peacock-s-perch-pub-summerland-trivia",
+      "venueId": "peacock-s-perch-pub-summerland",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        6
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/penticton/venues/peacock-s-perch-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "slackwater-brewing-penticton-trivia",
+      "venueId": "slackwater-brewing-penticton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/penticton/venues/slackwater-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "hub-on-martin-penticton-trivia",
+      "venueId": "hub-on-martin-penticton",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/penticton/venues/the-hub-on-martin",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "foamers-folly-brewing-co-pitt-meadows-trivia",
+      "venueId": "foamers-folly-brewing-co-pitt-meadows",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/pitt-meadows-bc-ca/venues/foamers-folly-brewing-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "westwood-public-house-prince-george-trivia",
+      "venueId": "westwood-public-house-prince-george",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/prince-george/venues/westwood-public-house",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "felicita-s-pub-saanich-core-trivia",
+      "venueId": "felicita-s-pub-saanich-core",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/saanich-core-bc-ca/venues/felicita-s-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "beacon-brewing-sidney-trivia",
+      "venueId": "beacon-brewing-sidney",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/sidney/venues/beacon-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "boston-pizza-15125-100-ave-surrey-trivia",
+      "venueId": "boston-pizza-15125-100-ave-surrey",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/surrey/venues/boston-pizza-11",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "brewster-s-sports-pub-surrey-trivia",
+      "venueId": "brewster-s-sports-pub-surrey",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        6
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/surrey/venues/brewster-s-sports-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "par4-kitchen-bar-surrey-sports-bar-restaurant-surrey-trivia",
+      "venueId": "par4-kitchen-bar-surrey-sports-bar-restaurant-surrey",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/surrey/venues/par4-kitchen-bar-surrey-sports-bar-restaurant",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/surrey/venues/par4-kitchen-bar-surrey-sports-bar-restaurant",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "rusty-s-neighbourhood-pub-surrey-trivia",
+      "venueId": "rusty-s-neighbourhood-pub-surrey",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/surrey/venues/rusty-s-neighbourhood-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "henry-surrey-trivia",
+      "venueId": "henry-surrey",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/surrey/venues/the-henry",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "way-back-brew-co-surrey-trivia",
+      "venueId": "way-back-brew-co-surrey",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/surrey/venues/way-back-brew-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "admiral-pub-burnaby-trivia",
+      "venueId": "admiral-pub-burnaby",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/admiral-pub-2",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "arms-pub-port-coquitlam-trivia",
+      "venueId": "arms-pub-port-coquitlam",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/arms-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "army-navy-air-force-veterans-in-canada-unit-100-vancouver-trivia",
+      "venueId": "army-navy-air-force-veterans-in-canada-unit-100-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/army-navy-air-force-veterans-in-canada-unit-100",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "brewhall-vancouver-trivia",
+      "venueId": "brewhall-vancouver",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/brewhall",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "bad-apple-vegan-restaurant-bar-vancouver-trivia",
+      "venueId": "bad-apple-vegan-restaurant-bar-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/bad-apple-vegan-restaurant-bar",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "bayside-lounge-english-bay-vancouver-trivia",
+      "venueId": "bayside-lounge-english-bay-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/bayside-lounge-english-bay",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "bimini-s-since-1975-vancouver-trivia",
+      "venueId": "bimini-s-since-1975-vancouver",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/bimini-s-since-1975",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "blarney-stone-vancouver-trivia",
+      "venueId": "blarney-stone-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/blarney-stone",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "bomber-brewing-vancouver-trivia",
+      "venueId": "bomber-brewing-vancouver",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/bomber-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "brewing-august-vancouver-trivia",
+      "venueId": "brewing-august-vancouver",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/brewing-august",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "carlos-o-bryan-s-neighborhood-pub-vancouver-trivia",
+      "venueId": "carlos-o-bryan-s-neighborhood-pub-vancouver",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/carlos-o-bryan-s-neighborhood-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "district-bar-restaurant-vancouver-vancouver-trivia",
+      "venueId": "district-bar-restaurant-vancouver-vancouver",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/district-bar-restaurant-vancouver",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "donnellan-s-irish-pub-vancouver-trivia",
+      "venueId": "donnellan-s-irish-pub-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/donnellan-s-irish-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "east-side-craft-house-vancouver-trivia",
+      "venueId": "east-side-craft-house-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        6
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/east-side-craft-house",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "east-van-brewing-company-vancouver-trivia",
+      "venueId": "east-van-brewing-company-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/east-van-brewing-company",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "electric-bicycle-brewing-vancouver-trivia",
+      "venueId": "electric-bicycle-brewing-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/electric-bicycle-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "fable-bar-grill-vancouver-trivia",
+      "venueId": "fable-bar-grill-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/fable-bar-grill",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "fionn-maccool-s-vancouver-trivia",
+      "venueId": "fionn-maccool-s-vancouver",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/johnnie-fox-s-irish-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "foy-s-irish-bar-grill-vancouver-trivia",
+      "venueId": "foy-s-irish-bar-grill-vancouver",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/foy-s-irish-bar-grill",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "good-co-kits-vancouver-trivia",
+      "venueId": "good-co-kits-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/good-co-kits",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "good-co-main-street-vancouver-trivia",
+      "venueId": "good-co-main-street-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/good-co-main-street",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "grand-union-pub-vancouver-trivia",
+      "venueId": "grand-union-pub-vancouver",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "18:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/grand-union-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "habitat-pub-burnaby-trivia",
+      "venueId": "habitat-pub-burnaby",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "16:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/habitat-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "hero-s-welcome-vancouver-trivia",
+      "venueId": "hero-s-welcome-vancouver",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/hero-s-welcome",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "howe-sound-taphouse-kitchen-new-west-new-westminster-trivia",
+      "venueId": "howe-sound-taphouse-kitchen-new-west-new-westminster",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/howe-sound-taphouse-kitchen-new-west",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "john-b-pub-coquitlam-trivia",
+      "venueId": "john-b-pub-coquitlam",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/john-b-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "junction-vancouver-trivia",
+      "venueId": "junction-vancouver",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/junction",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/vancouver/venues/junction",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "london-pub-vancouver-trivia",
+      "venueId": "london-pub-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/london-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "lougheed-village-bar-grill-burnaby-trivia",
+      "venueId": "lougheed-village-bar-grill-burnaby",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/lougheed-village-bar-grill",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "malone-s-taphouse-vancouver-trivia",
+      "venueId": "malone-s-taphouse-vancouver",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/malone-s-taphouse",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/vancouver/venues/malone-s-taphouse",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "milltown-bar-grill-richmond-trivia",
+      "venueId": "milltown-bar-grill-richmond",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/milltown-bar-grill",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "moose-s-down-under-bar-grill-vancouver-vancouver-trivia",
+      "venueId": "moose-s-down-under-bar-grill-vancouver-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/moose-s-down-under-bar-and-grill-vancouver",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/vancouver/venues/moose-s-down-under-bar-and-grill-vancouver",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "park-drive-vancouver-trivia",
+      "venueId": "park-drive-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/park-drive",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "relish-pub-vancouver-trivia",
+      "venueId": "relish-pub-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/relish-the-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "rogue-kitchen-wetbar-vancouver-trivia",
+      "venueId": "rogue-kitchen-wetbar-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/rogue-kitchen-wetbar",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "roxy-burger-kitchen-bar-vancouver-trivia",
+      "venueId": "roxy-burger-kitchen-bar-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/roxy-burger-kitchen-and-bar",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "score-on-davie-vancouver-trivia",
+      "venueId": "score-on-davie-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/score-on-davie",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "six-acres-vancouver-trivia",
+      "venueId": "six-acres-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/six-acres",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "steamworks-brewery-taproom-burnaby-trivia",
+      "venueId": "steamworks-brewery-taproom-burnaby",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/steamworks-brewery-taproom",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "steamworks-mount-pleasant-vancouver-trivia",
+      "venueId": "steamworks-mount-pleasant-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/steamworks-mount-pleasant",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "strange-fellows-brewing-vancouver-trivia",
+      "venueId": "strange-fellows-brewing-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/strange-fellows-brewing",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/vancouver/venues/strange-fellows-brewing",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "american-vancouver-trivia",
+      "venueId": "american-vancouver",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-american",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "brighton-pub-vancouver-trivia",
+      "venueId": "brighton-pub-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-brighton-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "butcher-bullock-public-house-vancouver-trivia",
+      "venueId": "butcher-bullock-public-house-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-butcher-bullock-public-house",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/vancouver/venues/the-butcher-bullock-public-house",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "cider-house-vancouver-trivia",
+      "venueId": "cider-house-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-cider-house",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "fringe-cafe-vancouver-trivia",
+      "venueId": "fringe-cafe-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-fringe-cafe",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "king-s-head-public-house-vancouver-trivia",
+      "venueId": "king-s-head-public-house-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-king-s-head-public-house",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "lamplighter-public-house-vancouver-trivia",
+      "venueId": "lamplighter-public-house-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-lamplighter-public-house",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "lennox-pub-vancouver-trivia",
+      "venueId": "lennox-pub-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-lennox-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "mac-billiards-vancouver-trivia",
+      "venueId": "mac-billiards-vancouver",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-mac-billiards",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "morrissey-vancouver-trivia",
+      "venueId": "morrissey-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-morrissey",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "painted-ship-vancouver-trivia",
+      "venueId": "painted-ship-vancouver",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-painted-ship",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "park-pub-vancouver-trivia",
+      "venueId": "park-pub-vancouver",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-park-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "pleasant-vancouver-trivia",
+      "venueId": "pleasant-vancouver",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-pleasant",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "portside-pub-vancouver-trivia",
+      "venueId": "portside-pub-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-portside-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "rec-room-brentwood-burnaby-trivia",
+      "venueId": "rec-room-brentwood-burnaby",
+      "hostId": "fandom-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-rec-room-brentwood",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/vancouver/venues/the-rec-room-brentwood",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "rec-room-granville-vancouver-trivia",
+      "venueId": "rec-room-granville-vancouver",
+      "hostId": "fandom-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-rec-room-granville",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/vancouver/venues/the-rec-room-granville",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "regal-beagle-vancouver-trivia",
+      "venueId": "regal-beagle-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-regal-beagle-2",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "taphouse-coquitlam-coquitlam-trivia",
+      "venueId": "taphouse-coquitlam-coquitlam",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-taphouse-coquitlam",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "three-brits-public-house-vancouver-trivia",
+      "venueId": "three-brits-public-house-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-three-brits-public-house",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "wicklow-pub-vancouver-trivia",
+      "venueId": "wicklow-pub-vancouver",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-wicklow-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "wolf-hound-vancouver-trivia",
+      "venueId": "wolf-hound-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/the-wolf-and-hound",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "wings-restaurants-pubs-port-moody-port-moody-trivia",
+      "venueId": "wings-restaurants-pubs-port-moody-port-moody",
+      "hostId": "iq-2000-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/wings-restaurants-pubs-port-moody",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "wings-tap-social-vancouver-vancouver-trivia",
+      "venueId": "wings-tap-social-vancouver-vancouver",
+      "hostId": "vancouver-trivia-party",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/wings-tap-social-vancouver",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "yagger-s-downtown-restaurant-sports-bar-vancouver-trivia",
+      "venueId": "yagger-s-downtown-restaurant-sports-bar-vancouver",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/vancouver/venues/yagger-s-downtown-restaurant-sports-bar",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "alexander-s-beach-pub-liquor-store-coldstream-trivia",
+      "venueId": "alexander-s-beach-pub-liquor-store-coldstream",
+      "hostId": "people-over-phones-inc",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "evidence": {
+        "url": "https://trivianearme.net/vernon-bc-ca/venues/alexander-s-beach-pub-liquor-store",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/vernon-bc-ca/venues/alexander-s-beach-pub-liquor-store",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "5th-st-bar-grill-victoria-trivia",
+      "venueId": "5th-st-bar-grill-victoria",
+      "hostId": "sixty-watt-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/5th-st-bar-grill",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "bard-banker-victoria-trivia",
+      "venueId": "bard-banker-victoria",
+      "hostId": "drink-think-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/bard-banker",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "bartholomew-s-public-house-victoria-trivia",
+      "venueId": "bartholomew-s-public-house-victoria",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/bartholomew-s-public-house",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "board-with-friends-cafe-victoria-trivia",
+      "venueId": "board-with-friends-cafe-victoria",
+      "hostId": "sixty-watt-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/board-with-friends-cafe",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "brickyard-pizza-victoria-trivia",
+      "venueId": "brickyard-pizza-victoria",
+      "hostId": "sixty-watt-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/brickyard-pizza",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "bucky-s-taphouse-victoria-trivia",
+      "venueId": "bucky-s-taphouse-victoria",
+      "hostId": "sixty-watt-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/bucky-s-taphouse",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "christie-s-carriage-house-pub-victoria-trivia",
+      "venueId": "christie-s-carriage-house-pub-victoria",
+      "hostId": "sixty-watt-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/christie-s-carriage-house-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/victoria-bc/venues/christie-s-carriage-house-pub",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "darcy-s-pub-downtown-victoria-trivia",
+      "venueId": "darcy-s-pub-downtown-victoria",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/darcy-s-pub-downtown",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "hecklers-bar-grill-victoria-trivia",
+      "venueId": "hecklers-bar-grill-victoria",
+      "hostId": "sixty-watt-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/hecklers-bar-grill",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "maude-hunter-s-pub-victoria-trivia",
+      "venueId": "maude-hunter-s-pub-victoria",
+      "hostId": "sixty-watt-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/maude-hunter-s-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/victoria-bc/venues/maude-hunter-s-pub",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "mcrae-s-restaurant-ltd-victoria-trivia",
+      "venueId": "mcrae-s-restaurant-ltd-victoria",
+      "hostId": "sixty-watt-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/mcrae-s-restaurant-ltd",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "penny-farthing-public-house-victoria-trivia",
+      "venueId": "penny-farthing-public-house-victoria",
+      "hostId": "drink-think-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/penny-farthing-public-house",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "ross-bay-pub-victoria-trivia",
+      "venueId": "ross-bay-pub-victoria",
+      "hostId": "sixty-watt-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/ross-bay-pub",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "smiths-bar-restaurant-victoria-trivia",
+      "venueId": "smiths-bar-restaurant-victoria",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/smiths-bar-restaurant",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "swans-hotel-victoria-trivia",
+      "venueId": "swans-hotel-victoria",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/swans-hotel",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "fernwood-inn-victoria-trivia",
+      "venueId": "fernwood-inn-victoria",
+      "hostId": "benji-s-pub-quiz",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/the-fernwood-inn",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "outpost-board-game-cafe-victoria-trivia",
+      "venueId": "outpost-board-game-cafe-victoria",
+      "hostId": "sixty-watt-trivia",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/the-outpost-board-game-cafe",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "whistle-buoy-brewing-company-victoria-trivia",
+      "venueId": "whistle-buoy-brewing-company-victoria",
+      "hostId": "benji-s-pub-quiz",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/victoria-bc/venues/whistle-buoy-brewing-company",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "canadian-brewhouse-prince-george-trivia",
+      "venueId": "canadian-brewhouse-prince-george",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-31"
     }
   ],
   "hosts": [
@@ -30620,6 +35978,36 @@
       "id": "trivial-instinct",
       "name": "Trivial Instinct",
       "website": "https://trivianearme.net/companies/trivial-instinct"
+    },
+    {
+      "id": "vancouver-trivia-party",
+      "name": "Vancouver Trivia Party",
+      "website": "https://trivianearme.net/companies/vancouver-trivia-party"
+    },
+    {
+      "id": "iq-2000-trivia",
+      "name": "IQ 2000 Trivia",
+      "website": "https://trivianearme.net/companies/iq-2000-trivia"
+    },
+    {
+      "id": "fandom-trivia",
+      "name": "Fandom Trivia",
+      "website": "https://trivianearme.net/companies/fandom-trivia"
+    },
+    {
+      "id": "sixty-watt-trivia",
+      "name": "Sixty Watt Trivia",
+      "website": "https://trivianearme.net/companies/sixty-watt-trivia"
+    },
+    {
+      "id": "drink-think-trivia",
+      "name": "Drink & Think Trivia",
+      "website": "https://trivianearme.net/companies/drink-think-trivia"
+    },
+    {
+      "id": "benji-s-pub-quiz",
+      "name": "Benji’s Pub Quiz",
+      "website": "https://trivianearme.net/companies/benji-s-pub-quiz"
     }
   ],
   "exceptions": [

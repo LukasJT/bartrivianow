@@ -193,3 +193,17 @@ are karaoke nights on the official list and were dropped.
 Held back: Bottlescrew Bill's (every other Wednesday, no anchor), Dickens (monthly), Canadian Brewhouse
 Mahogany/Northgate (last Sunday), Owl Acoustic Lounge (alternating hosts, recheck), Canadian Brewhouse
 Lethbridge (address not published), Telus World of Science and Glitch Gaming Lounge (not bars).
+
+## December 2: Phases 7–9 (aggregator pass) — British Columbia
+
+Method: trivianearme.net pages for every BC city it lists (Vancouver 70, Victoria 18, Kelowna 14, Kamloops 8,
+New Westminster 7, Penticton 7, Surrey 6, North Vancouver 4, and single venues in Abbotsford, Courtenay,
+Delta, Langley, Merritt, Pitt Meadows, Prince George, Saanich, Sidney, Vernon), plus The Canadian
+Brewhouse's official list (Prince George). Map pins come from each venue's listing pin, cited per venue.
+
+Added 141 venues in Metro Vancouver, Fraser Valley, Victoria & Saanich, Comox Valley, Kamloops & Thompson,
+Okanagan and Prince George area pages; hosts Vancouver Trivia Party, IQ 2000 Trivia, Sixty Watt Trivia,
+Fandom Trivia, Drink & Think Trivia, Benji's Pub Quiz and People Over Phones.
+
+Held back: Dublin Calling and Parallel 49 (every other week, no anchor), The ANZA Club (last Tuesday),
+Forecast Coffee (two coffee shops), Angry Otter Liquor (duplicate of Peacock's Perch Pub).
