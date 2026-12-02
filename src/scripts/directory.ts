@@ -2,6 +2,7 @@ import { calendar, formatDate, formatTime, normalize, search, type Catalog, type
 import { findLocations, type SearchLocation } from '../lib/locations';
 import { labels, money } from '../lib/labels';
 import { regionLabel, type Locale } from '../data/regions';
+import type { Feature, Point as GeoJSONPoint } from 'geojson';
 import mapWorkerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 
 const get = <T extends HTMLElement>(id:string) => document.getElementById(id) as T;
@@ -25,7 +26,10 @@ let snapshot:Promise<Catalog>|undefined;
 let map:import('maplibre-gl').Map|undefined;
 let markerClass:typeof import('maplibre-gl').Marker|undefined;
 let boundsClass:typeof import('maplibre-gl').LngLatBounds|undefined;
-let markers:import('maplibre-gl').Marker[]=[];
+const mapSource='directory-venues', mapLayer='directory-venue-positions';
+const markers=new Map<string,import('maplibre-gl').Marker>();
+const clusterMaxZoom=13;
+let pendingMapVenue:string|undefined;
 let selected:string|undefined;
 let mapLoading=false;
 
@@ -61,14 +65,14 @@ function row(event:Match){
   actions.append(cal);
   if(v.point) {
     const pin=node('button',fr?'Voir sur la carte':'Show on map','text-button calendar');pin.type='button';
-    pin.onclick=()=>{ selected=v.id; void openMap(); markSelected(); };
+    pin.onclick=()=>{ selected=v.id; pendingMapVenue=v.id; void openMap(); markSelected(); };
     actions.append(pin);
   }
   copy.append(actions); item.append(when,copy);return item;
 }
 function markSelected(){
   results.querySelectorAll<HTMLElement>('.event').forEach(el=>el.classList.toggle('active',el.dataset.venue===selected));
-  markers.forEach(m=>m.getElement().classList.toggle('selected',m.getElement().dataset.venue===selected));
+  markers.forEach(m=>m.getElement().classList.toggle('selected',!!selected&&m.getElement().dataset.venue===selected));
 }
 function renderRows(){
   results.replaceChildren(...current.slice(0,limit).map(row));
@@ -121,32 +125,87 @@ async function run(){
     if(token===sequence)status.textContent=fr?'Recherche indisponible. Rechargez la page pour réessayer.':'Search is unavailable. Reload to try again.';
   }finally{if(token===sequence)results.removeAttribute('aria-busy');}
 }
+function syncMapPins(){
+  if(!map||!markerClass||mapPanel.hidden||!map.getLayer(mapLayer))return;
+  const activeMap=map;
+  const visible=new Set<string>();
+  for(const feature of map.queryRenderedFeatures({layers:[mapLayer]})){
+    if(feature.geometry.type!=='Point')continue;
+    const [lon,lat]=feature.geometry.coordinates;
+    const point:[number,number]=[lon,lat];
+    const {cluster_id,point_count,venue,name}=feature.properties;
+    const clustered=typeof cluster_id==='number';
+    const key=clustered?'cluster:'+cluster_id+':'+point_count:'venue:'+venue;
+    if(visible.has(key))continue;
+    visible.add(key);
+    const existing=markers.get(key);
+    if(existing){existing.setLngLat(point);continue;}
+    const pin=node('button',clustered?String(point_count):undefined,clustered?'map-pin map-cluster':'map-pin map-venue');
+    pin.type='button';
+    if(clustered){
+      pin.setAttribute('aria-label',fr?'Zoomer sur '+point_count+' lieux':'Zoom in on '+point_count+' venues');
+      pin.onclick=async event=>{
+        const source=activeMap.getSource<import('maplibre-gl').GeoJSONSource>(mapSource);
+        if(!source)return;
+        try{
+          const zoom=await source.getClusterExpansionZoom(cluster_id);
+          if(!pin.isConnected)return;
+          if(event.detail===0)activeMap.getCanvas().focus();
+          const center=markers.get(key)?.getLngLat();
+          if(center)activeMap.easeTo({center,zoom});
+        }catch{
+          // A new search can replace this cluster while the worker is resolving it.
+        }
+      };
+    }else{
+      pin.dataset.venue=venue;
+      pin.setAttribute('aria-label',name);
+      pin.title=name;
+      pin.onclick=()=>{
+        selected=venue;
+        const index=current.findIndex(e=>e.venue.id===venue);
+        if(index>=limit){limit=index+1;renderRows();}
+        markSelected();
+        Array.from(results.children).find(el=>(el as HTMLElement).dataset.venue===venue)?.querySelector('a')?.focus();
+      };
+    }
+    markers.set(key,new markerClass({element:pin}).setLngLat(point).addTo(activeMap));
+  }
+  for(const [key,marker] of markers){
+    if(visible.has(key))continue;
+    marker.remove();markers.delete(key);
+  }
+  markers.forEach(marker=>marker.getElement().classList.toggle('selected',!!selected&&marker.getElement().dataset.venue===selected));
+}
+function focusMapVenue(){
+  if(!map||!pendingMapVenue||!map.getSource(mapSource))return false;
+  const point=current.find(event=>event.venue.id===pendingMapVenue)?.venue.point;
+  pendingMapVenue=undefined;
+  if(!point)return false;
+  map.easeTo({center:[point[1],point[0]],zoom:Math.max(map.getZoom(),clusterMaxZoom+1)});
+  return true;
+}
 function renderMarkers(){
-  if(!map||!markerClass||!boundsClass||mapPanel.hidden)return;
-  markers.forEach(marker=>marker.remove());markers=[];
+  const source=map?.getSource<import('maplibre-gl').GeoJSONSource>(mapSource);
+  if(!map||!source||!boundsClass)return;
+  markers.forEach(marker=>marker.remove());markers.clear();
   const pubs=new Map(current.filter(e=>e.venue.point).map(e=>[e.venue.id,e.venue]));
   const bounds=new boundsClass();
+  const features:Feature<GeoJSONPoint>[]=[];
   for(const v of pubs.values()){
     const [lat,lon]=v.point!;
-    const pin=node('button','?', 'map-pin');pin.type='button';pin.setAttribute('aria-label',v.name);pin.dataset.venue=v.id;
-    pin.onclick=()=>{
-      selected=v.id;
-      const index=current.findIndex(e=>e.venue.id===v.id);
-      if(index>=limit){limit=index+1;renderRows();}
-      markSelected();
-      const item=Array.from(results.children).find(el=>(el as HTMLElement).dataset.venue===v.id);
-      item?.querySelector('a')?.focus();
-    };
-    markers.push(new markerClass({element:pin}).setLngLat([lon,lat]).addTo(map));
+    features.push({type:'Feature',geometry:{type:'Point',coordinates:[lon,lat]},properties:{venue:v.id,name:v.name}});
     bounds.extend([lon,lat]);
   }
-  if(!bounds.isEmpty())map.fitBounds(bounds,{padding:45,maxZoom:13,duration:0});
-  mapStatus.textContent=pubs.size?(fr?'Choisissez un repère pour consulter le lieu.':'Choose a pin to jump to its event.'):(fr?'Aucun lieu géolocalisé pour cette recherche.':'No mapped venues match this search.');
-  markSelected();
+  source.setData({type:'FeatureCollection',features});
+  if(!focusMapVenue()&&!bounds.isEmpty())map.fitBounds(bounds,{padding:45,maxZoom:13,duration:0});
+  mapStatus.textContent=pubs.size
+    ?(fr?'Sélectionnez un groupe pour zoomer ou un repère pour voir son événement.':'Choose a cluster to zoom in or a pin to jump to its event.')
+    :(fr?'Aucun lieu géolocalisé pour cette recherche.':'No mapped venues match this search.');
 }
 async function openMap(){
   mapPanel.hidden=false;showMap.setAttribute('aria-expanded','true');showMap.textContent=fr?'Masquer la carte':'Hide map';
-  if(map){map.resize();renderMarkers();return;}
+  if(map){map.resize();focusMapVenue();syncMapPins();return;}
   if(mapLoading)return;
   mapLoading=true;
   mapStatus.textContent=fr?'Chargement de la carte…':'Loading map…';
@@ -156,7 +215,18 @@ async function openMap(){
     lib.setWorkerUrl(mapWorkerUrl);
     map=new lib.Map({container:get('map'),style:'https://tiles.openfreemap.org/styles/positron',center:[-79.38,43.65],zoom:6,scrollZoom:false,dragRotate:false});
     map.addControl(new lib.NavigationControl({showCompass:false}),'top-right');
-    map.once('load',renderMarkers);
+    map.once('load',()=>{
+      if(!map)return;
+      map.addSource(mapSource,{
+        type:'geojson',data:{type:'FeatureCollection',features:[]},
+        cluster:true,clusterRadius:36,clusterMaxZoom
+      });
+      // MapLibre calculates the clusters and visible positions. Buttons provide keyboard access.
+      map.addLayer({id:mapLayer,type:'circle',source:mapSource,paint:{'circle-opacity':0}});
+      map.on('move',syncMapPins);
+      map.on('idle',syncMapPins);
+      renderMarkers();
+    });
     map.on('error',()=>{mapStatus.textContent=fr?'Certaines données cartographiques sont indisponibles. Le programme demeure accessible.':'Some map data is unavailable. The event list is still available.';});
   }catch{mapStatus.textContent=fr?'Carte indisponible. Consultez le programme.':'Map unavailable. Use the event list.';}
   finally{mapLoading=false;}
