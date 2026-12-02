@@ -7326,6 +7326,325 @@
       "website": "https://bingpottrivia.com/toronto-trivia/",
       "timezone": "America/Toronto",
       "locationEvidence": "https://geolocator.api.geo.ca/"
+    },
+    {
+      "id": "st-norbert-hotel-winnipeg",
+      "name": "St. Norbert Hotel (The Nob)",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "3540 Pembina Highway",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.765445,
+        -97.153676
+      ],
+      "website": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-the-nob-st-norbert-hotel-free-trivia-night-tickets-1985228515932",
+      "timezone": "America/Winnipeg",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "st-louis-bar-grill-sterling-lyon",
+      "name": "St. Louis Bar & Grill Sterling Lyon",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "749 Sterling Lyon Parkway, Unit 10",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.843051,
+        -97.218995
+      ],
+      "website": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-st-louis-bar-grill-free-trivia-night-tickets-1986956026964",
+      "timezone": "America/Winnipeg",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "marion-hotel-winnipeg",
+      "name": "Marion Hotel",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "393 Marion Street",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.882203,
+        -97.108986
+      ],
+      "website": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-the-marion-hotel-free-trivia-night-tickets-1987246926051",
+      "timezone": "America/Winnipeg",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "smittys-regent-winnipeg",
+      "name": "Smitty’s Restaurant & Lounge Regent",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "1512 Regent Avenue West",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.895554,
+        -97.055931
+      ],
+      "website": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-smittys-regent-free-trivia-night-tickets-1990233241200",
+      "timezone": "America/Winnipeg",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "four-crowns-winnipeg",
+      "name": "Four Crowns Restaurant & Bar",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "1030 McPhillips Street",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.932934,
+        -97.165412
+      ],
+      "website": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-four-crowns-restaurant-bar-free-trivia-night-tickets-1990571986396",
+      "timezone": "America/Winnipeg",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "torque-brewing-winnipeg",
+      "name": "Torque Brewing",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "830 King Edward Street, Unit 330",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.901506,
+        -97.207081
+      ],
+      "website": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-torque-brewing-free-trivia-night-tickets-1999781391976",
+      "timezone": "America/Winnipeg",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "smittys-selkirk",
+      "name": "Smitty’s Restaurant & Lounge Selkirk",
+      "city": "Selkirk",
+      "province": "MB",
+      "address": "168 Main Street, Unit 162",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": null,
+      "website": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-smittys-selkirk-free-trivia-night-tickets-2001414192727",
+      "timezone": "America/Winnipeg"
+    },
+    {
+      "id": "garbonzos-polo-park",
+      "name": "Garbonzo’s Sports Pub Polo Park",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "1320 Ellice Avenue",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.893332,
+        -97.194038
+      ],
+      "website": "https://www.eventbrite.ca/e/binge-thinkers-weekly-trivia-at-garbonzos-tickets-1990790884125",
+      "timezone": "America/Winnipeg",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "shannons-irish-pub-winnipeg",
+      "name": "Shannon’s Irish Pub and Eatery",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "175 Carlton Street",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.889479,
+        -97.144127
+      ],
+      "website": "https://www.eventbrite.ca/e/binge-thinkers-weekly-trivia-night-at-shannons-irish-pub-tickets-2003360157159",
+      "timezone": "America/Winnipeg",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "smittys-pembina-grant-winnipeg",
+      "name": "Smitty’s Restaurant & Lounge Pembina & Grant",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "580 Pembina Highway",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.865772,
+        -97.145685
+      ],
+      "website": "https://www.eventbrite.ca/e/binge-thinkers-trivia-smittys-grant-tickets-2003360686743",
+      "timezone": "America/Winnipeg",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "smittys-south-pembina-winnipeg",
+      "name": "Smitty’s Restaurant & Lounge South Pembina",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "2835 Pembina Highway, Unit 1",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.789689,
+        -97.158376
+      ],
+      "website": "https://www.eventbrite.ca/e/binge-thinkers-trivia-night-at-smittys-south-pembina-tickets-2003369813040",
+      "timezone": "America/Winnipeg",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "x-cues-winnipeg",
+      "name": "X-Cues Cafe & Lounge",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "551 Sargent Avenue",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.896477,
+        -97.156336
+      ],
+      "website": "https://www.eventbrite.ca/e/binge-thinkers-weekly-trivia-night-at-x-cues-tickets-883361587287",
+      "timezone": "America/Winnipeg",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "underdogs-winnipeg",
+      "name": "Underdogs",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "2609 Portage Avenue",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.876469,
+        -97.266636
+      ],
+      "website": "https://www.eventbrite.ca/e/binge-thinkers-weekly-trivia-night-at-underdogs-tickets-883372971337",
+      "timezone": "America/Winnipeg",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "kilter-brewing-winnipeg",
+      "name": "Kilter Brewing Co.",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "450 Rue Deschambault",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.890205,
+        -97.106726
+      ],
+      "website": "https://www.eventbrite.ca/e/trivia-night-at-kilter-brewing-tickets-1998898156194",
+      "timezone": "America/Winnipeg",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "jack-astors-boisbriand",
+      "name": "Jack Astor’s Bar & Grill Boisbriand",
+      "city": "Boisbriand",
+      "province": "QC",
+      "address": "3395 Avenue des Grandes Tourelles",
+      "regions": [
+        "montreal"
+      ],
+      "point": [
+        45.629102,
+        -73.847968
+      ],
+      "website": "https://www.eventbrite.com/e/quiz-du-mardi-soir-chez-jack-boisbriand-gratuit-tickets-920878792257",
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "pub-demonts-val-des-monts",
+      "name": "Pub DéMonts",
+      "city": "Val-des-Monts",
+      "province": "QC",
+      "address": "1030 Route Principale",
+      "regions": [
+        "outaouais"
+      ],
+      "point": [
+        45.683269,
+        -75.721715
+      ],
+      "website": "https://www.tourismeoutaouais.com/en/where-to-eat/pub-demonts/",
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "brasserie-dunham",
+      "name": "Brasserie Dunham",
+      "city": "Dunham",
+      "province": "QC",
+      "address": "3809 Rue Principale",
+      "regions": [
+        "bromemissisquoi"
+      ],
+      "point": [
+        45.130561,
+        -72.800676
+      ],
+      "website": "https://brasseriedunham.com/",
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "la-compagnie-sept-iles",
+      "name": "Microbrasserie La Compagnie",
+      "city": "Sept-Îles",
+      "province": "QC",
+      "address": "15 Rue du Père-Divet",
+      "regions": [
+        "cotenord"
+      ],
+      "point": [
+        50.206875,
+        -66.387972
+      ],
+      "website": "https://tourismecote-nord.com/en/members/produits-du-terroir/microbrasserie-la-compagnie",
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "microbrasserie-du-lievre-mont-laurier",
+      "name": "Microbrasserie du Lièvre",
+      "city": "Mont-Laurier",
+      "province": "QC",
+      "address": "131 Boulevard Albiny-Paquette",
+      "regions": [
+        "hauteslaurentides"
+      ],
+      "point": [
+        46.549094,
+        -75.511576
+      ],
+      "website": "https://laurentides.com/en/members/microbrasserie-du-lievre",
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
     }
   ],
   "series": [
@@ -7897,9 +8216,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -7916,9 +8235,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -7935,9 +8254,9 @@
       "language": "bilingual",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -8351,9 +8670,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -8370,9 +8689,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -8389,9 +8708,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -8408,9 +8727,9 @@
       "language": "bilingual",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -9056,9 +9375,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -9610,9 +9929,9 @@
       "language": "bilingual",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -9629,9 +9948,9 @@
       "language": "bilingual",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -9648,9 +9967,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -9667,9 +9986,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -9686,9 +10005,9 @@
       "language": "bilingual",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -9705,9 +10024,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -9724,9 +10043,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.quiztonic.ca/bars",
-        "checked": "2026-11-16"
+        "checked": "2026-12-01"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2026-12-31",
       "hostId": "quiz-tonic"
     },
     {
@@ -18327,6 +18646,553 @@
           }
         ]
       }
+    },
+    {
+      "id": "st-norbert-hotel-winnipeg-trivia",
+      "venueId": "st-norbert-hotel-winnipeg",
+      "hostId": "proper-pub-quiz",
+      "name": "The Proper Pub Quiz",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-the-nob-st-norbert-hotel-free-trivia-night-tickets-1985228515932",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-14",
+      "buyIn": {
+        "currency": "CAD",
+        "sourceUrl": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-the-nob-st-norbert-hotel-free-trivia-night-tickets-1985228515932",
+        "checked": "2026-12-01",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "st-louis-bar-grill-sterling-lyon-trivia",
+      "venueId": "st-louis-bar-grill-sterling-lyon",
+      "hostId": "proper-pub-quiz",
+      "name": "The Proper Pub Quiz",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-st-louis-bar-grill-free-trivia-night-tickets-1986956026964",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-16",
+      "buyIn": {
+        "currency": "CAD",
+        "sourceUrl": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-st-louis-bar-grill-free-trivia-night-tickets-1986956026964",
+        "checked": "2026-12-01",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "marion-hotel-winnipeg-2026-12-03",
+      "venueId": "marion-hotel-winnipeg",
+      "hostId": "proper-pub-quiz",
+      "name": "The Proper Pub Quiz",
+      "kind": "trivia",
+      "date": "2026-12-03",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-the-marion-hotel-free-trivia-night-tickets-1987246926051",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-03",
+      "buyIn": {
+        "currency": "CAD",
+        "sourceUrl": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-the-marion-hotel-free-trivia-night-tickets-1987246926051",
+        "checked": "2026-12-01",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "marion-hotel-winnipeg-2026-12-17",
+      "venueId": "marion-hotel-winnipeg",
+      "hostId": "proper-pub-quiz",
+      "name": "The Proper Pub Quiz",
+      "kind": "trivia",
+      "date": "2026-12-17",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-the-marion-hotel-free-trivia-night-tickets-1987246926051",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-17",
+      "buyIn": {
+        "currency": "CAD",
+        "sourceUrl": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-the-marion-hotel-free-trivia-night-tickets-1987246926051",
+        "checked": "2026-12-01",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "smittys-regent-winnipeg-2026-12-12",
+      "venueId": "smittys-regent-winnipeg",
+      "hostId": "proper-pub-quiz",
+      "name": "The Proper Pub Quiz",
+      "kind": "trivia",
+      "date": "2026-12-12",
+      "days": [
+        6
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-smittys-regent-free-trivia-night-tickets-1990233241200",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-12",
+      "buyIn": {
+        "currency": "CAD",
+        "sourceUrl": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-smittys-regent-free-trivia-night-tickets-1990233241200",
+        "checked": "2026-12-01",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "four-crowns-winnipeg-2026-12-02",
+      "venueId": "four-crowns-winnipeg",
+      "hostId": "proper-pub-quiz",
+      "name": "The Proper Pub Quiz",
+      "kind": "trivia",
+      "date": "2026-12-02",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-four-crowns-restaurant-bar-free-trivia-night-tickets-1990571986396",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-02",
+      "buyIn": {
+        "currency": "CAD",
+        "sourceUrl": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-four-crowns-restaurant-bar-free-trivia-night-tickets-1990571986396",
+        "checked": "2026-12-01",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "four-crowns-winnipeg-2026-12-16",
+      "venueId": "four-crowns-winnipeg",
+      "hostId": "proper-pub-quiz",
+      "name": "The Proper Pub Quiz",
+      "kind": "trivia",
+      "date": "2026-12-16",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-four-crowns-restaurant-bar-free-trivia-night-tickets-1990571986396",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-16",
+      "buyIn": {
+        "currency": "CAD",
+        "sourceUrl": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-four-crowns-restaurant-bar-free-trivia-night-tickets-1990571986396",
+        "checked": "2026-12-01",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "torque-brewing-winnipeg-2026-12-01",
+      "venueId": "torque-brewing-winnipeg",
+      "hostId": "proper-pub-quiz",
+      "name": "The Proper Pub Quiz",
+      "kind": "trivia",
+      "date": "2026-12-01",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-torque-brewing-free-trivia-night-tickets-1999781391976",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-01",
+      "buyIn": {
+        "currency": "CAD",
+        "sourceUrl": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-torque-brewing-free-trivia-night-tickets-1999781391976",
+        "checked": "2026-12-01",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "smittys-selkirk-2026-12-05",
+      "venueId": "smittys-selkirk",
+      "hostId": "proper-pub-quiz",
+      "name": "The Proper Pub Quiz",
+      "kind": "trivia",
+      "date": "2026-12-05",
+      "days": [
+        6
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-smittys-selkirk-free-trivia-night-tickets-2001414192727",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-05",
+      "buyIn": {
+        "currency": "CAD",
+        "sourceUrl": "https://www.eventbrite.ca/e/the-proper-pub-quiz-at-smittys-selkirk-free-trivia-night-tickets-2001414192727",
+        "checked": "2026-12-01",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "garbonzos-polo-park-trivia",
+      "venueId": "garbonzos-polo-park",
+      "hostId": "binge-thinkers",
+      "name": "Binge Thinkers Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/binge-thinkers-weekly-trivia-at-garbonzos-tickets-1990790884125",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "shannons-irish-pub-winnipeg-trivia",
+      "venueId": "shannons-irish-pub-winnipeg",
+      "hostId": "binge-thinkers",
+      "name": "Binge Thinkers Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/binge-thinkers-weekly-trivia-night-at-shannons-irish-pub-tickets-2003360157159",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "x-cues-winnipeg-trivia",
+      "venueId": "x-cues-winnipeg",
+      "hostId": "binge-thinkers",
+      "name": "Binge Thinkers Trivia",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/binge-thinkers-weekly-trivia-night-at-x-cues-tickets-883361587287",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "underdogs-winnipeg-trivia",
+      "venueId": "underdogs-winnipeg",
+      "hostId": "binge-thinkers",
+      "name": "Binge Thinkers Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/binge-thinkers-weekly-trivia-night-at-underdogs-tickets-883372971337",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "smittys-pembina-grant-winnipeg-2026-12-05",
+      "venueId": "smittys-pembina-grant-winnipeg",
+      "hostId": "binge-thinkers",
+      "name": "Binge Thinkers Trivia",
+      "kind": "trivia",
+      "date": "2026-12-05",
+      "days": [
+        6
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/binge-thinkers-trivia-smittys-grant-tickets-2003360686743",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-05"
+    },
+    {
+      "id": "smittys-pembina-grant-winnipeg-2026-12-19",
+      "venueId": "smittys-pembina-grant-winnipeg",
+      "hostId": "binge-thinkers",
+      "name": "Binge Thinkers Trivia",
+      "kind": "trivia",
+      "date": "2026-12-19",
+      "days": [
+        6
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/binge-thinkers-trivia-smittys-grant-tickets-2003360686743",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-19"
+    },
+    {
+      "id": "smittys-south-pembina-winnipeg-2026-12-11",
+      "venueId": "smittys-south-pembina-winnipeg",
+      "hostId": "binge-thinkers",
+      "name": "Binge Thinkers Trivia",
+      "kind": "trivia",
+      "date": "2026-12-11",
+      "days": [
+        5
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/binge-thinkers-trivia-night-at-smittys-south-pembina-tickets-2003369813040",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-11"
+    },
+    {
+      "id": "kilter-brewing-winnipeg-2026-12-08",
+      "venueId": "kilter-brewing-winnipeg",
+      "name": "Trivia night",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-night-at-kilter-brewing-tickets-1998898156194",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "jack-astors-boisbriand-trivia",
+      "venueId": "jack-astors-boisbriand",
+      "name": "Jack’s Tuesday Night Trivia",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.com/e/quiz-du-mardi-soir-chez-jack-boisbriand-gratuit-tickets-920878792257",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31",
+      "buyIn": {
+        "currency": "CAD",
+        "sourceUrl": "https://www.eventbrite.com/e/quiz-du-mardi-soir-chez-jack-boisbriand-gratuit-tickets-920878792257",
+        "checked": "2026-12-01",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "pub-demonts-val-des-monts-trivia",
+      "venueId": "pub-demonts-val-des-monts",
+      "hostId": "quiz-tonic",
+      "name": "Soirée quiz",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.quiztonic.ca/bars",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "brasserie-dunham-trivia",
+      "venueId": "brasserie-dunham",
+      "hostId": "quiz-tonic",
+      "name": "Soirée quiz",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.quiztonic.ca/bars",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "la-compagnie-sept-iles-trivia",
+      "venueId": "la-compagnie-sept-iles",
+      "hostId": "quiz-tonic",
+      "name": "Soirée quiz",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.quiztonic.ca/bars",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31"
+    },
+    {
+      "id": "microbrasserie-du-lievre-mont-laurier-trivia",
+      "venueId": "microbrasserie-du-lievre-mont-laurier",
+      "hostId": "quiz-tonic",
+      "name": "Soirée quiz",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.quiztonic.ca/bars",
+        "checked": "2026-12-01"
+      },
+      "validUntil": "2026-12-31"
     }
   ],
   "hosts": [
@@ -18446,6 +19312,16 @@
       "id": "bingpot",
       "name": "BINGPOT Trivia",
       "website": "https://bingpottrivia.com/toronto-trivia/"
+    },
+    {
+      "id": "proper-pub-quiz",
+      "name": "The Proper Pub Quiz",
+      "website": "https://www.eventbrite.ca/o/the-proper-pub-quiz-49619078113"
+    },
+    {
+      "id": "binge-thinkers",
+      "name": "Binge Thinkers Trivia",
+      "website": "https://www.eventbrite.ca/o/binge-thinkers-29271978493"
     }
   ],
   "exceptions": [

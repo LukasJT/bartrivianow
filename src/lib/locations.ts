@@ -46,6 +46,14 @@ const supportedCities = [
   ['Saratoga Springs', 'NY', 43.0831, -73.7851],
   ['Utica', 'NY', 43.1009, -75.2327],
   ['Glens Falls', 'NY', 43.3095, -73.6434],
+  ['Winnipeg', 'MB', zones.winnipeg[2], zones.winnipeg[3]],
+  ['Selkirk', 'MB', 50.1436, -96.8839],
+  ['Gatineau', 'QC', zones.outaouais[2], zones.outaouais[3]],
+  ['Val-des-Monts', 'QC', 45.6500, -75.6667],
+  ['Cowansville', 'QC', zones.bromemissisquoi[2], zones.bromemissisquoi[3]],
+  ['Dunham', 'QC', 45.1316, -72.8016],
+  ['Sept-Îles', 'QC', zones.cotenord[2], zones.cotenord[3]],
+  ['Mont-Laurier', 'QC', zones.hauteslaurentides[2], zones.hauteslaurentides[3]],
 ] as const;
 
 export const citySuggestions = supportedCities.map(([name, province]) => name+', '+province);

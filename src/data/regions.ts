@@ -21,6 +21,11 @@ export const zones = {
  centralny: ['Central New York','Centre de l’État de New York',43.0481,-76.1474],
  capitalny: ['Capital Region & Upper Hudson','Région de la capitale et Haut-Hudson',42.6526,-73.7562],
  hudsonvalley: ['Lower Hudson Valley','Basse vallée de l’Hudson',41.0340,-73.7629],
+ winnipeg: ['Winnipeg area','Région de Winnipeg',49.8954,-97.1385],
+ outaouais: ['Outaouais','Outaouais',45.4765,-75.7013],
+ bromemissisquoi: ['Brome-Missisquoi','Brome-Missisquoi',45.2007,-72.7468],
+ cotenord: ['Sept-Îles & Côte-Nord','Sept-Îles et Côte-Nord',50.2169,-66.3810],
+ hauteslaurentides: ['Mont-Laurier & Hautes-Laurentides','Mont-Laurier et Hautes-Laurentides',46.5513,-75.4987],
 } as const;
 export type Region = keyof typeof zones;
 export type Locale = 'en' | 'fr';

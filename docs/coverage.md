@@ -26,6 +26,11 @@ Sources checked November 16–17, 2026. Counts include dated events and recurrin
 | Central New York | 51 | Syracuse and surrounding towns, plus Cortland and Utica. |
 | Capital Region & Upper Hudson | 47 | Albany, Troy, Schenectady, Saratoga Springs and surrounding towns, extending to Lake George. |
 | Lower Hudson Valley | 2 | White Plains and Congers. |
+| Winnipeg area | 17 | Winnipeg plus Smitty’s in Selkirk. Mostly The Proper Pub Quiz and Binge Thinkers. |
+| Outaouais | 1 | Pub DéMonts, Val-des-Monts. |
+| Brome-Missisquoi | 1 | Brasserie Dunham. |
+| Sept-Îles & Côte-Nord | 1 | Microbrasserie La Compagnie, Sept-Îles. |
+| Mont-Laurier & Hautes-Laurentides | 1 | Microbrasserie du Lièvre, Mont-Laurier. |
 
 Venue and host sources appear on each schedule page. Street pins from Natural Resources Canada and the U.S. Census Bureau are approximate. Listings awaiting an address match remain in regional browsing. A page’s language does not establish the language the quiz is played in.
 
@@ -86,3 +91,23 @@ Checked November 17, 2026. This was a bounded manual curation batch, not a new u
 | [BINGPOT](https://bingpottrivia.com/toronto-trivia/) | Toronto weekly venue and pricing page | Three Toronto venues with explicit times, addresses and fee units. |
 
 Question Everything research reached an Eventbrite 429 response and stopped; no restricted-page workaround was used. Old 2024/2025 league lists were not treated as current schedules. Private raw research, staging, rejected candidates and detailed review output are ignored by Git. The production build has no new source API, scraper service, AI runtime or paid dependency.
+
+## December 1: Manitoba and Québec place lists
+
+Checked December 1, 2026. Every place on two owner-supplied lists was searched for bar trivia: 60 distinct Manitoba municipalities and about 330 Québec entries. About 90 Québec entries are regional county municipalities, searched through their main towns. Added **19 venues and 22 trivia schedules**, bringing the catalog to **483 trivia schedules at 459 trivia venues**. Five new regions have EN/FR browse pages and built-in city search centres. All 15 existing weekly Quiz Tonic schedules were re-read unchanged on [the host’s bar list](https://www.quiztonic.ca/bars) and extended to December 31.
+
+**Manitoba.** Winnipeg and Selkirk schedules come from public Eventbrite series pages run by [The Proper Pub Quiz](https://www.eventbrite.ca/o/the-proper-pub-quiz-49619078113) and [Binge Thinkers](https://www.eventbrite.ca/o/binge-thinkers-29271978493), plus a dated Kilter Brewing quiz. A series is imported as weekly only when its title says weekly, or when its next session and final session fall on consecutive weeks. Otherwise only the published dates are imported, and every schedule ends with its Eventbrite series. Proper Pub Quiz pages say “Free Trivia Night”; Binge Thinkers’ $0 registrations are not treated as evidence of free entry. Smitty’s Selkirk has no accepted pin, because the geocoder matched only the street. No current schedule was found in Brandon, Steinbach, Winkler, Morden, Portage la Prairie, Dauphin, Thompson, Flin Flon, The Pas or the smaller towns. The leads that turned up were archived fundraisers, library or legion events, or a past Steinbach listing. The Rec Room Tuxedo’s trivia page now returns 404. Eventbrite rate-limited this research (HTTP 429) after 35 town searches, so the remaining small Manitoba towns were checked by web search only.
+
+**Québec.** The new venues come from [Quiz Tonic’s bar list](https://www.quiztonic.ca/bars) and Jack Astor’s Boisbriand’s free Tuesday quiz. Their addresses were confirmed against tourism listings and matched with NRCan. Held back from this batch:
+- Le Bilboquet (Saint-Hyacinthe) and L’Albatros (Mascouche): alternate weeks, with no anchor date published.
+- Courant Alternatif (Amos): monthly, with no date.
+- Tête d’Allumette (Saint-André-de-Kamouraska): only sporadic quizzes.
+- Pub Principal (Cowansville): directories give conflicting addresses.
+- Bar Chez Martineau (Maniwaki): conflicting addresses, with a possible-closure flag.
+- Randolph Saint-Jérôme and Repentigny: the fall TTMC season ended November 24, and no winter dates are posted.
+- Bistro des Balcons (Baie-Saint-Paul): only 2025 dates were found.
+- A Bécancour alternate-week season: the venue could not be confirmed.
+
+The small villages, the Cree communities and the Nunavik communities produced no trivia listing.
+
+The list omits Gatineau, Québec City, Sherbrooke, Trois-Rivières, Saguenay and Lévis, which are not regional county municipalities, so they were not searched. Coverage of the listed places is evidence-limited, not complete.
