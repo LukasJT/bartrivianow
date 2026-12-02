@@ -321,3 +321,7 @@ Held back: Casino Victoria's themed nights (casino), a church fundraiser (Wellan
 (Nanaimo), a hobby café (Mahone Bay), an outfitter shop (Lunenburg), legion, canoe-club, community-centre
 and heritage-site quizzes, an event at an unnamed Calgary address, Copper Brewing's Tremendous Trivia
 listing (start time unclear) and The Commons on Sparks Street (venue type unclear).
+
+An Eventbrite "quiz" keyword sweep of 30 Québec regional cities (Sherbrooke, Trois-Rivières, Saguenay,
+Rimouski, Lévis, Gatineau, Laval, Longueuil and others) returned no quiz or trivia events beyond those
+already listed.
