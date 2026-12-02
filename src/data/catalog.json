@@ -20729,10 +20729,10 @@
       "prize": "unknown",
       "language": "unknown",
       "evidence": {
-        "url": "https://www.eataly.ca/events/eataly-yorkville/page/2/",
-        "checked": "2026-11-16"
+        "url": "https://www.eataly.ca/events/eataly-yorkville/",
+        "checked": "2026-12-02"
       },
-      "validUntil": "2026-12-01",
+      "validUntil": "2027-01-01",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://www.eataly.ca/events/eataly-yorkville/page/2/",
@@ -21461,9 +21461,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://admitone.com/events/toronto/community/trivia/trivia-sundays-at-food-liquor/729REL",
-        "checked": "2026-11-17"
+        "checked": "2026-12-02"
       },
-      "validUntil": "2026-12-06",
+      "validUntil": "2027-01-01",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://admitone.com/events/toronto/community/trivia/trivia-sundays-at-food-liquor/729REL",
@@ -22271,9 +22271,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://vicesetversa.com/evenements/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-02"
       },
-      "validUntil": "2026-12-07"
+      "validUntil": "2026-12-28"
     },
     {
       "id": "chez-ernest-trivia",
@@ -22798,9 +22798,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://worldssmallest.club/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-02"
       },
-      "validUntil": "2026-12-02",
+      "validUntil": "2026-12-30",
       "end": "22:00",
       "hostId": "worlds-smallest"
     },
@@ -25504,17 +25504,17 @@
       "name": "Pub trivia",
       "kind": "trivia",
       "days": [
-        5
+        7
       ],
-      "time": "20:30",
+      "time": "16:00",
       "fee": "unknown",
       "prize": "unknown",
       "language": "unknown",
       "evidence": {
         "url": "https://www.djtrivia.com/locations/?where=14202&distance=50&day=",
-        "checked": "2026-11-17"
+        "checked": "2026-12-02"
       },
-      "validUntil": "2026-12-02"
+      "validUntil": "2027-01-01"
     },
     {
       "id": "pierce-ave-bar-and-grill-hamburg-dj-trivia-4",
@@ -29454,2004 +29454,6 @@
       "validUntil": "2026-12-01"
     },
     {
-      "id": "co-the-benson-aurora-tt-2026-12-08",
-      "venueId": "co-the-benson-aurora",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-08",
-      "time": "18:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/the-benson-aurora-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-08"
-    },
-    {
-      "id": "co-the-benson-aurora-tt-2026-12-15",
-      "venueId": "co-the-benson-aurora",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-15",
-      "time": "18:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/the-benson-aurora-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-15"
-    },
-    {
-      "id": "co-the-benson-aurora-tt-2026-12-22",
-      "venueId": "co-the-benson-aurora",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-22",
-      "time": "18:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/the-benson-aurora-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-22"
-    },
-    {
-      "id": "co-apres-govnr-s-park-denver-tt-2026-12-01",
-      "venueId": "co-apres-govnr-s-park-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-01",
-      "time": "18:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/apres-govnr-s-park-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-01"
-    },
-    {
-      "id": "co-apres-govnr-s-park-denver-tt-2026-12-08",
-      "venueId": "co-apres-govnr-s-park-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-08",
-      "time": "18:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/apres-govnr-s-park-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-08"
-    },
-    {
-      "id": "co-apres-govnr-s-park-denver-tt-2026-12-15",
-      "venueId": "co-apres-govnr-s-park-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-15",
-      "time": "18:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/apres-govnr-s-park-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-15"
-    },
-    {
-      "id": "co-apres-govnr-s-park-denver-tt-2026-12-22",
-      "venueId": "co-apres-govnr-s-park-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-22",
-      "time": "18:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/apres-govnr-s-park-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-22"
-    },
-    {
-      "id": "co-buffalo-rose-golden-tt-2026-12-01",
-      "venueId": "co-buffalo-rose-golden",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-01",
-      "time": "18:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/buffalo-rose-golden-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-01"
-    },
-    {
-      "id": "co-buffalo-rose-golden-tt-2026-12-08",
-      "venueId": "co-buffalo-rose-golden",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-08",
-      "time": "18:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/buffalo-rose-golden-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-08"
-    },
-    {
-      "id": "co-buffalo-rose-golden-tt-2026-12-15",
-      "venueId": "co-buffalo-rose-golden",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-15",
-      "time": "18:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/buffalo-rose-golden-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-15"
-    },
-    {
-      "id": "co-buffalo-rose-golden-tt-2026-12-22",
-      "venueId": "co-buffalo-rose-golden",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-22",
-      "time": "18:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/buffalo-rose-golden-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-22"
-    },
-    {
-      "id": "co-rayback-collective-boulder-tt-2026-12-01",
-      "venueId": "co-rayback-collective-boulder",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-01",
-      "time": "18:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/rayback-collective-boulder-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-01"
-    },
-    {
-      "id": "co-rayback-collective-boulder-tt-2026-12-08",
-      "venueId": "co-rayback-collective-boulder",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-08",
-      "time": "18:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/rayback-collective-boulder-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-08"
-    },
-    {
-      "id": "co-rayback-collective-boulder-tt-2026-12-15",
-      "venueId": "co-rayback-collective-boulder",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-15",
-      "time": "18:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/rayback-collective-boulder-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-15"
-    },
-    {
-      "id": "co-rayback-collective-boulder-tt-2026-12-22",
-      "venueId": "co-rayback-collective-boulder",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-22",
-      "time": "18:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/rayback-collective-boulder-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-22"
-    },
-    {
-      "id": "co-hoffbrau-bar-grill-thornton-tt-2026-12-01",
-      "venueId": "co-hoffbrau-bar-grill-thornton",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-01",
-      "time": "19:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/hoffbrau-bar-grill-thornton-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-01"
-    },
-    {
-      "id": "co-hoffbrau-bar-grill-thornton-tt-2026-12-08",
-      "venueId": "co-hoffbrau-bar-grill-thornton",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-08",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/hoffbrau-bar-grill-thornton-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-08"
-    },
-    {
-      "id": "co-hoffbrau-bar-grill-thornton-tt-2026-12-15",
-      "venueId": "co-hoffbrau-bar-grill-thornton",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-15",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/hoffbrau-bar-grill-thornton-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-15"
-    },
-    {
-      "id": "co-hoffbrau-bar-grill-thornton-tt-2026-12-22",
-      "venueId": "co-hoffbrau-bar-grill-thornton",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-22",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/hoffbrau-bar-grill-thornton-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-22"
-    },
-    {
-      "id": "co-platt-park-brewing-company-denver-tt-2026-12-01",
-      "venueId": "co-platt-park-brewing-company-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-01",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/platt-park-brewing-company-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-01"
-    },
-    {
-      "id": "co-platt-park-brewing-company-denver-tt-2026-12-08",
-      "venueId": "co-platt-park-brewing-company-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-08",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/platt-park-brewing-company-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-08"
-    },
-    {
-      "id": "co-platt-park-brewing-company-denver-tt-2026-12-15",
-      "venueId": "co-platt-park-brewing-company-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-15",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/platt-park-brewing-company-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-15"
-    },
-    {
-      "id": "co-platt-park-brewing-company-denver-tt-2026-12-22",
-      "venueId": "co-platt-park-brewing-company-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-22",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/platt-park-brewing-company-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-22"
-    },
-    {
-      "id": "co-the-horseshoe-lounge-denver-tt-2026-12-01",
-      "venueId": "co-the-horseshoe-lounge-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-01",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/the-horseshoe-lounge-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-01"
-    },
-    {
-      "id": "co-the-horseshoe-lounge-denver-tt-2026-12-08",
-      "venueId": "co-the-horseshoe-lounge-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-08",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/the-horseshoe-lounge-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-08"
-    },
-    {
-      "id": "co-the-horseshoe-lounge-denver-tt-2026-12-15",
-      "venueId": "co-the-horseshoe-lounge-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-15",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/the-horseshoe-lounge-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-15"
-    },
-    {
-      "id": "co-the-horseshoe-lounge-denver-tt-2026-12-22",
-      "venueId": "co-the-horseshoe-lounge-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-22",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/the-horseshoe-lounge-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-22"
-    },
-    {
-      "id": "co-westrail-tap-tequila-lakewood-tt-2026-12-01",
-      "venueId": "co-westrail-tap-tequila-lakewood",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-01",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/westrail-tap-tequila-lakewood-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-01"
-    },
-    {
-      "id": "co-westrail-tap-tequila-lakewood-tt-2026-12-08",
-      "venueId": "co-westrail-tap-tequila-lakewood",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-08",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/westrail-tap-tequila-lakewood-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-08"
-    },
-    {
-      "id": "co-westrail-tap-tequila-lakewood-tt-2026-12-15",
-      "venueId": "co-westrail-tap-tequila-lakewood",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-15",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/westrail-tap-tequila-lakewood-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-15"
-    },
-    {
-      "id": "co-westrail-tap-tequila-lakewood-tt-2026-12-22",
-      "venueId": "co-westrail-tap-tequila-lakewood",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-22",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/westrail-tap-tequila-lakewood-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-22"
-    },
-    {
-      "id": "co-sobo-151-denver-tt-2026-12-01",
-      "venueId": "co-sobo-151-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-01",
-      "time": "20:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/sobo-151-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-01"
-    },
-    {
-      "id": "co-sobo-151-denver-tt-2026-12-08",
-      "venueId": "co-sobo-151-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-08",
-      "time": "20:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/sobo-151-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-08"
-    },
-    {
-      "id": "co-sobo-151-denver-tt-2026-12-15",
-      "venueId": "co-sobo-151-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-15",
-      "time": "20:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/sobo-151-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-15"
-    },
-    {
-      "id": "co-sobo-151-denver-tt-2026-12-22",
-      "venueId": "co-sobo-151-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-22",
-      "time": "20:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/sobo-151-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-22"
-    },
-    {
-      "id": "co-bruz-beers-denver-tt-2026-12-02",
-      "venueId": "co-bruz-beers-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-02",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/bruz-beers-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-02"
-    },
-    {
-      "id": "co-bruz-beers-denver-tt-2026-12-09",
-      "venueId": "co-bruz-beers-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-09",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/bruz-beers-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-09"
-    },
-    {
-      "id": "co-bruz-beers-denver-tt-2026-12-16",
-      "venueId": "co-bruz-beers-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-16",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/bruz-beers-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-16"
-    },
-    {
-      "id": "co-bruz-beers-denver-tt-2026-12-23",
-      "venueId": "co-bruz-beers-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-23",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/bruz-beers-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-23"
-    },
-    {
-      "id": "co-burndown-denver-tt-2026-12-02",
-      "venueId": "co-burndown-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-02",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/burndown-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-02"
-    },
-    {
-      "id": "co-burndown-denver-tt-2026-12-09",
-      "venueId": "co-burndown-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-09",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/burndown-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-09"
-    },
-    {
-      "id": "co-burndown-denver-tt-2026-12-16",
-      "venueId": "co-burndown-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-16",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/burndown-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-16"
-    },
-    {
-      "id": "co-burndown-denver-tt-2026-12-23",
-      "venueId": "co-burndown-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-23",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/burndown-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-23"
-    },
-    {
-      "id": "co-clock-tower-grill-lone-tree-tt-2026-12-02",
-      "venueId": "co-clock-tower-grill-lone-tree",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-02",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/clock-tower-grill-lone-tree-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-02"
-    },
-    {
-      "id": "co-clock-tower-grill-lone-tree-tt-2026-12-09",
-      "venueId": "co-clock-tower-grill-lone-tree",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-09",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/clock-tower-grill-lone-tree-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-09"
-    },
-    {
-      "id": "co-clock-tower-grill-lone-tree-tt-2026-12-16",
-      "venueId": "co-clock-tower-grill-lone-tree",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-16",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/clock-tower-grill-lone-tree-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-16"
-    },
-    {
-      "id": "co-clock-tower-grill-lone-tree-tt-2026-12-23",
-      "venueId": "co-clock-tower-grill-lone-tree",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-23",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/clock-tower-grill-lone-tree-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-23"
-    },
-    {
-      "id": "co-kentucky-inn-denver-tt-2026-12-02",
-      "venueId": "co-kentucky-inn-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-02",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/kentucky-inn-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-02"
-    },
-    {
-      "id": "co-kentucky-inn-denver-tt-2026-12-09",
-      "venueId": "co-kentucky-inn-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-09",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/kentucky-inn-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-09"
-    },
-    {
-      "id": "co-kentucky-inn-denver-tt-2026-12-16",
-      "venueId": "co-kentucky-inn-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-16",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/kentucky-inn-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-16"
-    },
-    {
-      "id": "co-kentucky-inn-denver-tt-2026-12-23",
-      "venueId": "co-kentucky-inn-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-23",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/kentucky-inn-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-23"
-    },
-    {
-      "id": "co-pub-on-penn-denver-tt-2026-12-02",
-      "venueId": "co-pub-on-penn-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-02",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/pub-on-penn-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-02"
-    },
-    {
-      "id": "co-pub-on-penn-denver-tt-2026-12-09",
-      "venueId": "co-pub-on-penn-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-09",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/pub-on-penn-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-09"
-    },
-    {
-      "id": "co-pub-on-penn-denver-tt-2026-12-16",
-      "venueId": "co-pub-on-penn-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-16",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/pub-on-penn-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-16"
-    },
-    {
-      "id": "co-pub-on-penn-denver-tt-2026-12-23",
-      "venueId": "co-pub-on-penn-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-23",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/pub-on-penn-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-23"
-    },
-    {
-      "id": "co-stoney-s-sloan-s-lake-denver-tt-2026-12-02",
-      "venueId": "co-stoney-s-sloan-s-lake-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-02",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/stoney-s-sloan-s-lake-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-02"
-    },
-    {
-      "id": "co-stoney-s-sloan-s-lake-denver-tt-2026-12-09",
-      "venueId": "co-stoney-s-sloan-s-lake-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-09",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/stoney-s-sloan-s-lake-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-09"
-    },
-    {
-      "id": "co-stoney-s-sloan-s-lake-denver-tt-2026-12-16",
-      "venueId": "co-stoney-s-sloan-s-lake-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-16",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/stoney-s-sloan-s-lake-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-16"
-    },
-    {
-      "id": "co-stoney-s-sloan-s-lake-denver-tt-2026-12-23",
-      "venueId": "co-stoney-s-sloan-s-lake-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-23",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/stoney-s-sloan-s-lake-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-23"
-    },
-    {
-      "id": "co-trashhawk-tavern-denver-tt-2026-12-02",
-      "venueId": "co-trashhawk-tavern-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-02",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/trashhawk-tavern-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-02"
-    },
-    {
-      "id": "co-trashhawk-tavern-denver-tt-2026-12-09",
-      "venueId": "co-trashhawk-tavern-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-09",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/trashhawk-tavern-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-09"
-    },
-    {
-      "id": "co-trashhawk-tavern-denver-tt-2026-12-16",
-      "venueId": "co-trashhawk-tavern-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-16",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/trashhawk-tavern-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-16"
-    },
-    {
-      "id": "co-trashhawk-tavern-denver-tt-2026-12-23",
-      "venueId": "co-trashhawk-tavern-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-23",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/trashhawk-tavern-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-23"
-    },
-    {
-      "id": "co-federal-bar-grill-denver-tt-2026-12-02",
-      "venueId": "co-federal-bar-grill-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-02",
-      "time": "19:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/federal-bar-grill-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-02"
-    },
-    {
-      "id": "co-federal-bar-grill-denver-tt-2026-12-09",
-      "venueId": "co-federal-bar-grill-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-09",
-      "time": "19:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/federal-bar-grill-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-09"
-    },
-    {
-      "id": "co-federal-bar-grill-denver-tt-2026-12-16",
-      "venueId": "co-federal-bar-grill-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-16",
-      "time": "19:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/federal-bar-grill-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-16"
-    },
-    {
-      "id": "co-federal-bar-grill-denver-tt-2026-12-23",
-      "venueId": "co-federal-bar-grill-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-23",
-      "time": "19:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/federal-bar-grill-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-23"
-    },
-    {
-      "id": "co-the-castle-bar-grill-littleton-tt-2026-12-02",
-      "venueId": "co-the-castle-bar-grill-littleton",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-02",
-      "time": "20:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/the-castle-bar-grill-littleton-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-02"
-    },
-    {
-      "id": "co-the-castle-bar-grill-littleton-tt-2026-12-09",
-      "venueId": "co-the-castle-bar-grill-littleton",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-09",
-      "time": "20:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/the-castle-bar-grill-littleton-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-09"
-    },
-    {
-      "id": "co-the-castle-bar-grill-littleton-tt-2026-12-16",
-      "venueId": "co-the-castle-bar-grill-littleton",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-16",
-      "time": "20:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/the-castle-bar-grill-littleton-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-16"
-    },
-    {
-      "id": "co-the-castle-bar-grill-littleton-tt-2026-12-23",
-      "venueId": "co-the-castle-bar-grill-littleton",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-23",
-      "time": "20:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/the-castle-bar-grill-littleton-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-23"
-    },
-    {
-      "id": "co-woody-s-wood-fired-pizza-golden-tt-2026-12-02",
-      "venueId": "co-woody-s-wood-fired-pizza-golden",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-02",
-      "time": "21:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/woody-s-wood-fired-pizza-golden-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-02"
-    },
-    {
-      "id": "co-woody-s-wood-fired-pizza-golden-tt-2026-12-06",
-      "venueId": "co-woody-s-wood-fired-pizza-golden",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-06",
-      "time": "21:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/woody-s-wood-fired-pizza-golden-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-06"
-    },
-    {
-      "id": "co-woody-s-wood-fired-pizza-golden-tt-2026-12-09",
-      "venueId": "co-woody-s-wood-fired-pizza-golden",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-09",
-      "time": "21:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/woody-s-wood-fired-pizza-golden-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-09"
-    },
-    {
-      "id": "co-woody-s-wood-fired-pizza-golden-tt-2026-12-13",
-      "venueId": "co-woody-s-wood-fired-pizza-golden",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-13",
-      "time": "21:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/woody-s-wood-fired-pizza-golden-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-13"
-    },
-    {
-      "id": "co-woody-s-wood-fired-pizza-golden-tt-2026-12-16",
-      "venueId": "co-woody-s-wood-fired-pizza-golden",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-16",
-      "time": "21:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/woody-s-wood-fired-pizza-golden-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-16"
-    },
-    {
-      "id": "co-woody-s-wood-fired-pizza-golden-tt-2026-12-20",
-      "venueId": "co-woody-s-wood-fired-pizza-golden",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-20",
-      "time": "21:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/woody-s-wood-fired-pizza-golden-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-20"
-    },
-    {
-      "id": "co-woody-s-wood-fired-pizza-golden-tt-2026-12-23",
-      "venueId": "co-woody-s-wood-fired-pizza-golden",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-23",
-      "time": "21:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/woody-s-wood-fired-pizza-golden-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-23"
-    },
-    {
-      "id": "co-woody-s-wood-fired-pizza-golden-tt-2026-12-27",
-      "venueId": "co-woody-s-wood-fired-pizza-golden",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-27",
-      "time": "21:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/woody-s-wood-fired-pizza-golden-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-27"
-    },
-    {
-      "id": "co-american-legion-denver-tt-2026-12-03",
-      "venueId": "co-american-legion-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-03",
-      "time": "18:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/american-legion-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-03"
-    },
-    {
-      "id": "co-american-legion-denver-tt-2027-01-07",
-      "venueId": "co-american-legion-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2027-01-07",
-      "time": "18:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/american-legion-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2027-01-07"
-    },
-    {
-      "id": "co-belleview-beer-garden-denver-tt-2026-12-03",
-      "venueId": "co-belleview-beer-garden-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-03",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/belleview-beer-garden-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-03"
-    },
-    {
-      "id": "co-belleview-beer-garden-denver-tt-2026-12-10",
-      "venueId": "co-belleview-beer-garden-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-10",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/belleview-beer-garden-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-10"
-    },
-    {
-      "id": "co-belleview-beer-garden-denver-tt-2026-12-17",
-      "venueId": "co-belleview-beer-garden-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-17",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/belleview-beer-garden-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-17"
-    },
-    {
-      "id": "co-belleview-beer-garden-denver-tt-2027-01-07",
-      "venueId": "co-belleview-beer-garden-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2027-01-07",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/belleview-beer-garden-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2027-01-07"
-    },
-    {
-      "id": "co-little-machine-beer-denver-tt-2026-12-03",
-      "venueId": "co-little-machine-beer-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-03",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/little-machine-beer-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-03"
-    },
-    {
-      "id": "co-little-machine-beer-denver-tt-2026-12-10",
-      "venueId": "co-little-machine-beer-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-10",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/little-machine-beer-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-10"
-    },
-    {
-      "id": "co-little-machine-beer-denver-tt-2026-12-17",
-      "venueId": "co-little-machine-beer-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-17",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/little-machine-beer-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-17"
-    },
-    {
-      "id": "co-little-machine-beer-denver-tt-2026-12-31",
-      "venueId": "co-little-machine-beer-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-31",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/little-machine-beer-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-31"
-    },
-    {
-      "id": "co-monolith-brewing-denver-tt-2026-12-03",
-      "venueId": "co-monolith-brewing-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-03",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/monolith-brewing-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-03"
-    },
-    {
-      "id": "co-monolith-brewing-denver-tt-2026-12-10",
-      "venueId": "co-monolith-brewing-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-10",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/monolith-brewing-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-10"
-    },
-    {
-      "id": "co-monolith-brewing-denver-tt-2026-12-17",
-      "venueId": "co-monolith-brewing-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-17",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/monolith-brewing-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-17"
-    },
-    {
-      "id": "co-monolith-brewing-denver-tt-2026-12-31",
-      "venueId": "co-monolith-brewing-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-31",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/monolith-brewing-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-31"
-    },
-    {
-      "id": "co-stoney-s-bar-grill-denver-tt-2026-12-03",
-      "venueId": "co-stoney-s-bar-grill-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-03",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/stoney-s-bar-grill-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-03"
-    },
-    {
-      "id": "co-stoney-s-bar-grill-denver-tt-2026-12-10",
-      "venueId": "co-stoney-s-bar-grill-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-10",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/stoney-s-bar-grill-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-10"
-    },
-    {
-      "id": "co-stoney-s-bar-grill-denver-tt-2026-12-17",
-      "venueId": "co-stoney-s-bar-grill-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-17",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/stoney-s-bar-grill-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-17"
-    },
-    {
-      "id": "co-stoney-s-bar-grill-denver-tt-2027-01-07",
-      "venueId": "co-stoney-s-bar-grill-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2027-01-07",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/stoney-s-bar-grill-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2027-01-07"
-    },
-    {
-      "id": "co-stoney-s-uptown-joint-denver-tt-2026-12-03",
-      "venueId": "co-stoney-s-uptown-joint-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-03",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/stoney-s-uptown-joint-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-03"
-    },
-    {
-      "id": "co-stoney-s-uptown-joint-denver-tt-2026-12-10",
-      "venueId": "co-stoney-s-uptown-joint-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-10",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/stoney-s-uptown-joint-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-10"
-    },
-    {
-      "id": "co-stoney-s-uptown-joint-denver-tt-2026-12-17",
-      "venueId": "co-stoney-s-uptown-joint-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-17",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/stoney-s-uptown-joint-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-17"
-    },
-    {
-      "id": "co-stoney-s-uptown-joint-denver-tt-2027-01-07",
-      "venueId": "co-stoney-s-uptown-joint-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2027-01-07",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/stoney-s-uptown-joint-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2027-01-07"
-    },
-    {
-      "id": "co-bar-404-denver-tt-2026-12-07",
-      "venueId": "co-bar-404-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-07",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/bar-404-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-07"
-    },
-    {
-      "id": "co-bar-404-denver-tt-2026-12-14",
-      "venueId": "co-bar-404-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/bar-404-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-14"
-    },
-    {
-      "id": "co-bar-404-denver-tt-2026-12-21",
-      "venueId": "co-bar-404-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-21",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/bar-404-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-21"
-    },
-    {
-      "id": "co-bar-404-denver-tt-2026-12-28",
-      "venueId": "co-bar-404-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-28",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/bar-404-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-28"
-    },
-    {
-      "id": "co-mood-swing-denver-tt-2026-12-07",
-      "venueId": "co-mood-swing-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-07",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/mood-swing-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-07"
-    },
-    {
-      "id": "co-mood-swing-denver-tt-2026-12-14",
-      "venueId": "co-mood-swing-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-14",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/mood-swing-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-14"
-    },
-    {
-      "id": "co-mood-swing-denver-tt-2026-12-21",
-      "venueId": "co-mood-swing-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-21",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/mood-swing-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-21"
-    },
-    {
-      "id": "co-mood-swing-denver-tt-2026-12-28",
-      "venueId": "co-mood-swing-denver",
-      "name": "Team Trivia",
-      "days": [],
-      "date": "2026-12-28",
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "hostId": "team-trivia",
-      "evidence": {
-        "url": "https://www.teamtrivia.com/venue/mood-swing-denver-co",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-28"
-    },
-    {
-      "id": "shannons-irish-pub-winnipeg-trivia-2026-12-02",
-      "venueId": "shannons-irish-pub-winnipeg",
-      "name": "Binge Thinkers Trivia",
-      "days": [],
-      "date": "2026-12-02",
-      "time": "19:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "teamMax": 6,
-      "evidence": {
-        "url": "https://www.eventbrite.ca/e/binge-thinkers-weekly-trivia-night-at-shannons-irish-pub-tickets-2003360157159",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-02"
-    },
-    {
-      "id": "shannons-irish-pub-winnipeg-trivia-2026-12-09",
-      "venueId": "shannons-irish-pub-winnipeg",
-      "name": "Binge Thinkers Trivia",
-      "days": [],
-      "date": "2026-12-09",
-      "time": "19:30",
-      "kind": "trivia",
-      "fee": "free",
-      "prize": "unknown",
-      "language": "unknown",
-      "teamMax": 6,
-      "evidence": {
-        "url": "https://www.eventbrite.ca/e/binge-thinkers-weekly-trivia-night-at-shannons-irish-pub-tickets-2003360157159",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-09"
-    },
-    {
       "id": "co-bedlam-pub-trivia",
       "venueId": "co-bedlam-pub",
       "name": "Trivia Night",
@@ -32358,57 +30360,6 @@
       "date": "2026-12-08"
     },
     {
-      "id": "library-arlington-hotel-paris-trivia-2026-12-03",
-      "venueId": "library-arlington-hotel-paris",
-      "name": "Trivia Night",
-      "days": [],
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "unknown",
-      "prize": "unknown",
-      "language": "unknown",
-      "evidence": {
-        "url": "https://thelibraryparis.ca/trivia-night-8/",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-03",
-      "date": "2026-12-03"
-    },
-    {
-      "id": "library-arlington-hotel-paris-trivia-2026-12-10",
-      "venueId": "library-arlington-hotel-paris",
-      "name": "Trivia Night",
-      "days": [],
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "unknown",
-      "prize": "unknown",
-      "language": "unknown",
-      "evidence": {
-        "url": "https://thelibraryparis.ca/trivia-night-7/",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-10",
-      "date": "2026-12-10"
-    },
-    {
-      "id": "library-arlington-hotel-paris-trivia-2026-12-17",
-      "venueId": "library-arlington-hotel-paris",
-      "name": "Trivia Night",
-      "days": [],
-      "time": "19:00",
-      "kind": "trivia",
-      "fee": "unknown",
-      "prize": "unknown",
-      "language": "unknown",
-      "evidence": {
-        "url": "https://thelibraryparis.ca/trivia-night-6/",
-        "checked": "2026-12-01"
-      },
-      "validUntil": "2026-12-17",
-      "date": "2026-12-17"
-    },
-    {
       "id": "cassette-gladstone-house-trivia-2026-12-15",
       "venueId": "cassette-gladstone-house",
       "name": "Christmas Movies Trivia",
@@ -33155,9 +31106,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.odellbrewing.com/events/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-02"
       },
-      "validUntil": "2026-12-08"
+      "validUntil": "2026-12-31"
     },
     {
       "id": "co-comrade-brewing-trivia",
@@ -33302,9 +31253,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://daftbrewing.com/events/list/?tribe-bar-date=2026-12-01",
-        "checked": "2026-12-01"
+        "checked": "2026-12-02"
       },
-      "validUntil": "2026-12-09"
+      "validUntil": "2027-01-01"
     },
     {
       "id": "lakehead-beer-trivia-dec-1",
@@ -44563,6 +42514,580 @@
         "checked": "2026-12-02"
       },
       "validUntil": "2026-12-12"
+    },
+    {
+      "id": "co-apres-govnr-s-park-denver-team-trivia",
+      "venueId": "co-apres-govnr-s-park-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/apres-govnr-s-park-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-buffalo-rose-golden-team-trivia",
+      "venueId": "co-buffalo-rose-golden",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/buffalo-rose-golden-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-rayback-collective-boulder-team-trivia",
+      "venueId": "co-rayback-collective-boulder",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/rayback-collective-boulder-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-hoffbrau-bar-grill-thornton-team-trivia",
+      "venueId": "co-hoffbrau-bar-grill-thornton",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/hoffbrau-bar-grill-thornton-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-platt-park-brewing-company-denver-team-trivia",
+      "venueId": "co-platt-park-brewing-company-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/platt-park-brewing-company-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-the-horseshoe-lounge-denver-team-trivia",
+      "venueId": "co-the-horseshoe-lounge-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/the-horseshoe-lounge-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-westrail-tap-tequila-lakewood-team-trivia",
+      "venueId": "co-westrail-tap-tequila-lakewood",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/westrail-tap-tequila-lakewood-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-sobo-151-denver-team-trivia",
+      "venueId": "co-sobo-151-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/sobo-151-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-bruz-beers-denver-team-trivia",
+      "venueId": "co-bruz-beers-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/bruz-beers-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-burndown-denver-team-trivia",
+      "venueId": "co-burndown-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/burndown-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-clock-tower-grill-lone-tree-team-trivia",
+      "venueId": "co-clock-tower-grill-lone-tree",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/clock-tower-grill-lone-tree-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-kentucky-inn-denver-team-trivia",
+      "venueId": "co-kentucky-inn-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/kentucky-inn-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-pub-on-penn-denver-team-trivia",
+      "venueId": "co-pub-on-penn-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/pub-on-penn-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-stoney-s-sloan-s-lake-denver-team-trivia",
+      "venueId": "co-stoney-s-sloan-s-lake-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/stoney-s-sloan-s-lake-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-trashhawk-tavern-denver-team-trivia",
+      "venueId": "co-trashhawk-tavern-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/trashhawk-tavern-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-federal-bar-grill-denver-team-trivia",
+      "venueId": "co-federal-bar-grill-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/federal-bar-grill-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-the-castle-bar-grill-littleton-team-trivia",
+      "venueId": "co-the-castle-bar-grill-littleton",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/the-castle-bar-grill-littleton-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-woody-s-wood-fired-pizza-golden-team-trivia-7",
+      "venueId": "co-woody-s-wood-fired-pizza-golden",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        7
+      ],
+      "time": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/woody-s-wood-fired-pizza-golden-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-woody-s-wood-fired-pizza-golden-team-trivia-3",
+      "venueId": "co-woody-s-wood-fired-pizza-golden",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/woody-s-wood-fired-pizza-golden-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-american-legion-denver-team-trivia",
+      "venueId": "co-american-legion-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "monthWeeks": [
+        1
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/american-legion-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "co-belleview-beer-garden-denver-team-trivia",
+      "venueId": "co-belleview-beer-garden-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/belleview-beer-garden-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-little-machine-beer-denver-team-trivia",
+      "venueId": "co-little-machine-beer-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/little-machine-beer-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-monolith-brewing-denver-team-trivia",
+      "venueId": "co-monolith-brewing-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/monolith-brewing-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-stoney-s-bar-grill-denver-team-trivia",
+      "venueId": "co-stoney-s-bar-grill-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/stoney-s-bar-grill-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-stoney-s-uptown-joint-denver-team-trivia",
+      "venueId": "co-stoney-s-uptown-joint-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/stoney-s-uptown-joint-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-bar-404-denver-team-trivia",
+      "venueId": "co-bar-404-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/bar-404-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "co-mood-swing-denver-team-trivia",
+      "venueId": "co-mood-swing-denver",
+      "name": "Team Trivia",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "hostId": "team-trivia",
+      "evidence": {
+        "url": "https://www.teamtrivia.com/venue/mood-swing-denver-co",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "venueId": "library-arlington-hotel-paris",
+      "name": "Trivia Night",
+      "time": "19:00",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "id": "library-arlington-hotel-paris-trivia-weekly",
+      "days": [
+        4
+      ],
+      "evidence": {
+        "url": "https://thelibraryparis.ca/",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "venueId": "shannons-irish-pub-winnipeg",
+      "name": "Binge Thinkers Trivia",
+      "time": "19:30",
+      "kind": "trivia",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "teamMax": 6,
+      "id": "shannons-irish-pub-winnipeg-trivia-weekly",
+      "days": [
+        3
+      ],
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/binge-thinkers-weekly-trivia-night-at-shannons-irish-pub-tickets-2003360157159",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01"
+    },
+    {
+      "id": "interlake-brewing-gimli-christmas-movie-trivia-dec-19",
+      "venueId": "interlake-brewing-gimli",
+      "name": "Christmas Movie Trivia",
+      "days": [
+        6
+      ],
+      "time": "18:00",
+      "end": "20:00",
+      "date": "2026-12-19",
+      "kind": "trivia",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.interlakebrewing.com/events",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-19",
+      "teamMax": 6
     }
   ],
   "hosts": [

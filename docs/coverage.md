@@ -264,3 +264,19 @@ Nanaimo, Duncan, Parksville, Port Alberni, Powell River, Sechelt, Mission, Maple
 Golden, Nelson, Castlegar, Trail, Cranbrook, Invermere, Williams Lake, Quesnel, Smithers, Terrace,
 Fort St. John, Dawson Creek, Kitimat, Osoyoos, Oliver or Hope (their searches returned Vancouver or
 Okanagan events only).
+
+## December 2: schedule refresh
+
+Re-checked every series that had expired or was due to expire within a week.
+
+- Team Trivia (Colorado): venue pages now publish weekly schedules, so 109 single-date entries at 26
+  venues became 27 weekly schedules (American Legion Denver is first Thursday only). The Benson
+  (Aurora) page now says "Venue not found"; no new dates were added there.
+- Extended after a fresh check: Hurley's, Odell Five Points, Daft Brewing, Vices & Versa, Birroteca
+  Yorkville, Food & Liquor, West End Inn (DJ Trivia now lists it on Sundays at 4 PM).
+- Converted to weekly: The Library at the Arlington Hotel (Paris; "every Thursday") and Shannon's
+  Irish Pub (Winnipeg; the Eventbrite series is titled weekly and has run since Oct 14).
+- New dated night: Interlake Brewing Christmas Movie Trivia (Dec 19).
+- Left to expire, no current listing found: the five Randolph TTMC nights (series ended Nov 24),
+  Exchange Brewery's weekly trivia, Brutopia (page not updated past early November), Local Hollow
+  (gone from DJ Trivia), Tuco's, Torque Brewing, and the one-off events that have already happened.
