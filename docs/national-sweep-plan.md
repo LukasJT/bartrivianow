@@ -43,3 +43,16 @@ each phase works from widest to narrowest:
 
 Phases 1–3 are small enough to finish in one pass each. Phases 4 and 7 can produce
 the most venues and may need a second pass if a host lists more than ~100 venues.
+
+## Status (December 2, 2026)
+
+| # | Result |
+|---|--------|
+| 1 | Done: 4 venues (Charlottetown, Summerside, Moncton) |
+| 2 | Done: 25 venues (Halifax, Dartmouth, Cape Breton) |
+| 3 | Done: no venue with a usable schedule; St. John's leads are Facebook-only |
+| 4–5 | Done: 115 venues (Calgary, Edmonton, Red Deer, Fort McMurray, Brooks and suburbs) |
+| 6 | Done: 17 venues (Regina, Saskatoon) plus Meadow Lake |
+| 7–9 | Done: 153 venues (aggregator pass, then Eventbrite and tourism calendars for 37 towns) |
+| 10 | Done: 181 venues (Ontario, Québec and Manitoba aggregator gap-fill) |
+| 11 | README counts updated. Still open: refreshing expired and expiring schedules (see `npm run check:catalog`), and a Facebook-based pass for Atlantic Canada, which this method can't reach |
