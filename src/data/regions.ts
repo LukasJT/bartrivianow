@@ -45,6 +45,8 @@ export const zones = {
  capitalny: ['Capital Region & Upper Hudson','Région de la capitale et Haut-Hudson',42.6526,-73.7562],
  hudsonvalley: ['Lower Hudson Valley','Basse vallée de l’Hudson',41.0340,-73.7629],
  whitehorse: ['Whitehorse & Yukon','Whitehorse et Yukon',60.7212,-135.0568],
+ pei: ['Prince Edward Island','Île-du-Prince-Édouard',46.2382,-63.1311],
+ moncton: ['Moncton & Southeast New Brunswick','Moncton et sud-est du Nouveau-Brunswick',46.0878,-64.7782],
 } as const;
 export type Region = keyof typeof zones;
 export type Locale = 'en' | 'fr';

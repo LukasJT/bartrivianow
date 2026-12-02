@@ -50,6 +50,9 @@ const supportedCities = [
   ['Val-des-Monts', 'QC', 45.6500, -75.6667],
   ['Boisbriand', 'QC', 45.6129, -73.8389],
   ['Whitehorse', 'YT', zones.whitehorse[2], zones.whitehorse[3]],
+  ['Charlottetown', 'PE', zones.pei[2], zones.pei[3]],
+  ['Summerside', 'PE', 46.3934, -63.7902],
+  ['Moncton', 'NB', zones.moncton[2], zones.moncton[3]],
 ] as const;
 
 export const citySuggestions = supportedCities.map(([name, province]) => name+', '+province);

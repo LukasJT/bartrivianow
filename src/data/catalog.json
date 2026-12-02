@@ -9707,6 +9707,74 @@
       "website": "https://www.eventbrite.ca/e/after-dark-series-christmas-trivia-tickets-2005716677575",
       "timezone": "America/Whitehorse",
       "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service"
+    },
+    {
+      "id": "bogside-brewing-summerside",
+      "name": "Bogside Brewing Summerside Taproom",
+      "city": "Summerside",
+      "province": "PE",
+      "address": "110 Water Street",
+      "regions": [
+        "pei"
+      ],
+      "point": [
+        46.390372,
+        -63.7832
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://exploresummerside.com/event/tuesday-trivia-night-at-bogside/",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "evermoore-brewing-summerside",
+      "name": "Evermoore Brewing Co.",
+      "city": "Summerside",
+      "province": "PE",
+      "address": "192 Water Street",
+      "regions": [
+        "pei"
+      ],
+      "point": [
+        46.391086,
+        -63.788229
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://exploresummerside.com/event/evermore-trivia/",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "boston-pizza-charlottetown",
+      "name": "Boston Pizza Charlottetown",
+      "city": "Charlottetown",
+      "province": "PE",
+      "address": "700 University Avenue",
+      "regions": [
+        "pei"
+      ],
+      "point": [
+        46.266215,
+        -63.148145
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://events.bostonpizza.com/charlottetown/",
+      "timezone": "America/Halifax"
+    },
+    {
+      "id": "ocreek-brewing-moncton",
+      "name": "O’Creek Brewing Company",
+      "city": "Moncton",
+      "province": "NB",
+      "address": "175 Barker Street",
+      "regions": [
+        "moncton"
+      ],
+      "point": [
+        46.093756,
+        -64.808676
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://ocreek.beer/",
+      "timezone": "America/Moncton"
     }
   ],
   "series": [
@@ -25189,6 +25257,120 @@
             "type": "entry",
             "unit": "person",
             "amountCents": 2000
+          }
+        ]
+      }
+    },
+    {
+      "id": "bogside-brewing-summerside-trivia",
+      "venueId": "bogside-brewing-summerside",
+      "name": "Tuesday Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "end": "20:00",
+      "fee": "free",
+      "prize": "other",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://exploresummerside.com/event/tuesday-trivia-night-at-bogside/",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-31",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://exploresummerside.com/event/tuesday-trivia-night-at-bogside/",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "evermoore-brewing-summerside-trivia",
+      "venueId": "evermoore-brewing-summerside",
+      "name": "Weekly Trivia with Wil",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "20:00",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://exploresummerside.com/event/evermore-trivia/",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "boston-pizza-charlottetown-trivia",
+      "venueId": "boston-pizza-charlottetown",
+      "name": "Trivia Tuesday",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "monthWeeks": [
+        3
+      ],
+      "time": "20:00",
+      "end": "21:30",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-charlottetown-presents-holiday-trivia-tuesday/",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-31",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://events.bostonpizza.com/events/details/boston-pizza-charlottetown-presents-holiday-trivia-tuesday/",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "person",
+            "amountCents": 500
+          }
+        ]
+      }
+    },
+    {
+      "id": "ocreek-brewing-moncton-trivia",
+      "venueId": "ocreek-brewing-moncton",
+      "name": "Monday Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://trivianearme.net/moncton/venues/o-creek-brewing-company",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-01",
+      "buyIn": {
+        "currency": "CAD",
+        "checked": "2026-12-02",
+        "sourceUrl": "https://trivianearme.net/moncton/venues/o-creek-brewing-company",
+        "terms": [
+          {
+            "type": "entry",
+            "unit": "unspecified",
+            "amountCents": 0
           }
         ]
       }

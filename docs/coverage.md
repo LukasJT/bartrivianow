@@ -122,3 +122,22 @@ Held back:
 - **Iqaluit:** the Storehouse Bar & Grill appears only in undated reviews mentioning a trivia night.
 
 No current schedule was found anywhere else in Yukon, the Northwest Territories, Nunavut or Labrador, including Happy Valley-Goose Bay and Labrador City. Several Nunavut communities restrict alcohol sales. Small-community trivia is often posted only on Facebook, which this research did not cover, so absence here is not proof that none exists.
+
+## December 2: Phase 1 — Prince Edward Island and New Brunswick (151 places)
+
+Method: Boston Pizza's national events feed, trivianearme.net's Canadian city index, Eventbrite trivia
+searches for 23 PEI/NB hub towns (covering every listed place within ~50 km), tourism event calendars
+(Explore Summerside, Discover Charlottetown, Discover Saint John), and town-by-town web searches.
+
+Added: Bogside Brewing Summerside (Tuesday), Evermoore Brewing Summerside (Thursday, through Dec 17),
+Boston Pizza Charlottetown (third Tuesday, $5), O'Creek Brewing Moncton (Monday).
+
+Held back (no current dated evidence or no start time): Olde Dublin Pub Charlottetown ("Trivia & Tunes"
+Monday/Thursday on an undated specials page, no time), Hunter's Ale House and PEI Brewing Company (last
+listed 2023), Holy Whale and Churchill Arms (undated), Bogside Montague and Copper Bottom (summer
+listings), Whiskey Pub Stratford (unconfirmed), The Docks Saint John and Drifter Brew Co. Rothesay
+(seasonal 2024–25 runs), Saint John Ale House, Five and Dime and Wasted Day (2024–25 runs), Pine Tree
+Bar Fredericton (old Eventbrite listing), Magnetic Hill Winery Moncton (summer). No trivia was found
+for Bathurst, Miramichi, Edmundston, Campbellton, Caraquet, Tracadie, Sackville, Shediac, Sussex,
+Woodstock, Grand Falls, Oromocto or the PEI towns outside Charlottetown and Summerside; much NB/PEI
+pub trivia is posted only on Facebook, which was not searched.
