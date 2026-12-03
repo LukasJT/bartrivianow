@@ -19144,9 +19144,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.stoutirishpub.ca/events",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "hostId": "headscratchers"
     },
     {
@@ -19163,9 +19163,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.snakesandlattes.com/events-toronto",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "end": "21:00",
       "prizeCents": 5000,
       "buyIn": {
@@ -19195,9 +19195,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.burgundylion.com/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-28",
+      "validUntil": "2027-01-15",
       "hostId": "brian",
       "teamMax": 6
     },
@@ -19215,9 +19215,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://peddlerspub.com/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "hostId": "two-thumbs"
     },
     {
@@ -19234,9 +19234,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://irenespub.ca/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "end": "21:00"
     },
     {
@@ -19377,9 +19377,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.superfuntimetrivia.com/liveshows",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "hostId": "super-fun"
     },
     {
@@ -19433,9 +19433,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://ridgerockbrewco.ca/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "monthWeeks": [
         1
       ]
@@ -19588,9 +19588,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.dominioncity.ca/blogs/news/trivia-night-in-the-taproom",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "end": "21:00"
     },
     {
@@ -19607,9 +19607,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.qbtrivia.ca/where-to-play/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "end": "21:00",
       "hostId": "qb-trivia"
     },
@@ -19627,9 +19627,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.qbtrivia.ca/where-to-play/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "end": "21:00",
       "hostId": "qb-trivia"
     },
@@ -19647,9 +19647,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.qbtrivia.ca/where-to-play/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "end": "21:00",
       "hostId": "qb-trivia"
     },
@@ -19870,9 +19870,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.thewalleye.ca/events/trivia-night-at-norteos-cantina-xjbsa-ebgw9-mr5x8-fa2xl",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "end": "20:00"
     },
     {
@@ -19889,9 +19889,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://bsocialhospitality.ca/trivia/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "checked": "2026-11-16",
@@ -19919,9 +19919,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://bsocialhospitality.ca/trivia/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "checked": "2026-11-16",
@@ -19949,9 +19949,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://bsocialhospitality.ca/trivia/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "checked": "2026-11-16",
@@ -19979,9 +19979,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://bsocialhospitality.ca/trivia/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "checked": "2026-11-16",
@@ -20009,9 +20009,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.thedickens.ca/trivia.html",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "checked": "2026-11-16",
@@ -20227,9 +20227,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.abeerb.com/upcoming-events",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "22:00",
       "buyIn": {
         "currency": "CAD",
@@ -20263,9 +20263,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.abeerb.com/upcoming-events",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "22:00",
       "buyIn": {
         "currency": "CAD",
@@ -20299,9 +20299,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://stockyardsbeverage.co/pages/events",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "anchor": "2026-11-17",
       "interval": 2,
       "end": "21:00",
@@ -20454,9 +20454,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://bsocialhospitality.ca/trivia/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "checked": "2026-11-16",
@@ -20503,9 +20503,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://experiencemilton.com/event/monday-night-trivia-at-keenans-irish-pub-in-milton/2026-12-14/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "end": "21:00"
     },
     {
@@ -20821,9 +20821,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thirstycactus.ca/events.html",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "brandis-trivia",
@@ -20839,9 +20839,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://brandis.ca/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "wunderbar-montreal-trivia",
@@ -21184,9 +21184,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.grainandgritbeer.com/events",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://www.grainandgritbeer.com/events",
@@ -21363,9 +21363,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.pubsaintpierre.ca/en/welcome",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "art-house-cafe-trivia-dec-16",
@@ -21578,9 +21578,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.rorschachbrewing.com/pages/events",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://www.rorschachbrewing.com/pages/events",
@@ -21765,9 +21765,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://powerhousebrewery.beer/blogs/news/powerhouse-trivia",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "checked": "2026-11-16",
@@ -22031,9 +22031,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.qbtrivia.ca/where-to-play/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "hostId": "qb-trivia",
       "end": "21:00"
     },
@@ -22190,9 +22190,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://broadheadbeer.com/taproom/",
-        "checked": "2026-11-16"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://covertottawaguy.com/events/week/2026-11-16/",
@@ -22285,9 +22285,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.levelonegamepub.com/team-trivia-challenge",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://www.levelonegamepub.com/team-trivia-challenge",
@@ -22317,9 +22317,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://pourboypub.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://pourboypub.com/",
@@ -22380,9 +22380,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://barleymow.com/merivale-barley-mow-pub-ottawa/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "barley-mow-orleans-trivia",
@@ -22398,9 +22398,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://barleymow.com/ottawa-live-music/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "great-lakes-brewpub-trivia",
@@ -22493,7 +22493,7 @@
       ],
       "time": "20:30",
       "end": "22:00",
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "fee": "free",
       "buyIn": {
         "currency": "CAD",
@@ -22511,7 +22511,7 @@
       "language": "unknown",
       "evidence": {
         "url": "https://pourboypub.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       }
     },
     {
@@ -22558,9 +22558,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://barleymow.com/westboro/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "monthWeeks": [
         2,
         4
@@ -22642,9 +22642,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://stayhappening.com/e/trivia-night-oshawa-on-one-eyed-jack-E118SB4P251HQ",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://stayhappening.com/e/trivia-night-oshawa-on-one-eyed-jack-E118SB4P251HQ",
@@ -22672,9 +22672,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://admitone.com/events/toronto/community/trivia/general-trivia-with-the-sociable-host/6aadbad0ca0f7bb9d20c2735",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://admitone.com/events/toronto/community/trivia/general-trivia-with-the-sociable-host/6aadbad0ca0f7bb9d20c2735",
@@ -22703,9 +22703,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://admitone.com/events/toronto/community/party/sports-trivia-gibbons-irish-pub/6a80e870d4e212aec44bdb92",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-14",
+      "validUntil": "2027-01-15",
       "anchor": "2026-11-30"
     },
     {
@@ -22841,9 +22841,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.prohibitionwarehouse.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "malt-and-barley-trivia",
@@ -22876,9 +22876,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.blkswan.ca/downtownburlingtonhub/entertainment.html",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "the-well-hamilton-trivia",
@@ -22924,9 +22924,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.marketbrewingco.com/pages/event-calendar",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "old-flame-port-perry-trivia",
@@ -22942,9 +22942,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://oldflame.eventcalendarapp.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-13",
       "end": "21:00"
     },
     {
@@ -22961,9 +22961,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://oldflame.eventcalendarapp.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-13",
       "end": "21:00"
     },
     {
@@ -22980,9 +22980,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://oldflame.eventcalendarapp.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-13",
       "end": "21:00"
     },
     {
@@ -23275,9 +23275,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://vicesetversa.com/evenements/",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-28"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "chez-ernest-trivia",
@@ -23293,9 +23293,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://chezernest.ca/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-30"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "brutopia-trivia",
@@ -23379,9 +23379,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://decewfallsbrewing.ca/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "22:00",
       "monthWeeks": [
         1
@@ -23536,9 +23536,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thedrake.ca/event/drake-trivia/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "22:00",
       "hostId": "quizmaster-jess",
       "prizeCents": 10000
@@ -23589,9 +23589,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://theirishharppub.com/events/music-trivia/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://theirishharppub.com/events/music-trivia/",
@@ -23655,9 +23655,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://royalcitybrew.ca/pages/events",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-15",
       "monthWeeks": [
         1,
         2,
@@ -23679,9 +23679,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://fixedgearbrewing.com/pages/the-canteen",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "brass-taps-guelph-trivia",
@@ -23697,9 +23697,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.brasstaps.ca/events",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://www.brasstaps.ca/events",
@@ -23727,9 +23727,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.thewoolypub.ca/events/20421/trivia-8pm-4",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "tucos-taco-lounge-trivia",
@@ -23765,9 +23765,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://uptownsocialhouse.ca/live-entertainment",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "ye-olde-squire-aldershot-trivia",
@@ -23783,9 +23783,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://yeoldesquire.ca/aldershot/promotions-events/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "21:30"
     },
     {
@@ -24042,9 +24042,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.tobogganbrewing.com/upcoming-events",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-14"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "town-charles-trivia",
@@ -24060,9 +24060,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://townbrewery.ca/blogs/events/every-tuesday-team-trivia-night",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "teamMax": 6,
       "buyIn": {
         "currency": "CAD",
@@ -24091,9 +24091,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://townbrewery.ca/blogs/events/wednesday-night-trivia-the-office",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "bond-st-snack-bar-trivia",
@@ -24109,9 +24109,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.bondst.ca/trivia",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "checked": "2026-11-17",
@@ -24191,9 +24191,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://quizzicalmind.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "22:00",
       "hostId": "quizzical-mind"
     },
@@ -24211,9 +24211,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://quizzicalmind.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "21:30",
       "hostId": "quizzical-mind"
     },
@@ -24231,9 +24231,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://quizzicalmind.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "22:00",
       "hostId": "quizzical-mind"
     },
@@ -24251,9 +24251,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://quizzicalmind.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "21:30",
       "hostId": "quizzical-mind"
     },
@@ -24271,9 +24271,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.queensbarrie.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "canadian-brewhouse-barrie-trivia",
@@ -24320,9 +24320,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thesocialpub.ca/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "checked": "2026-11-17",
@@ -24350,9 +24350,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://bobcaygeonbrewing.ca/pages/taproom",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "riverhead-kingston-trivia",
@@ -24406,9 +24406,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://daftbrewing.com/events/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "21:30",
       "buyIn": {
         "currency": "CAD",
@@ -24437,9 +24437,9 @@
       "language": "en",
       "evidence": {
         "url": "https://www.visitkingston.ca/events/trivia-games-at-one-eyed-jack-every-monday/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "checked": "2026-11-17",
@@ -24467,9 +24467,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.refinedfool.com/collections/events",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "monthWeeks": [
         2,
         4
@@ -24489,9 +24489,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.refinedfool.com/collections/events",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "monthWeeks": [
         1,
         3
@@ -24511,9 +24511,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://blackgold.beer/event/monday-night-trivia-2025/2026-11-23/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "20:30"
     },
     {
@@ -24530,9 +24530,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://calendar.google.com/calendar/ical/ticpov8fghrqfg63nj8an3ip6g%40group.calendar.google.com/public/basic.ics",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "hostId": "mack-flash",
       "end": "21:00"
     },
@@ -24550,9 +24550,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://calendar.google.com/calendar/ical/ticpov8fghrqfg63nj8an3ip6g%40group.calendar.google.com/public/basic.ics",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "teamMax": 6,
       "hostId": "mack-flash",
       "end": "20:30",
@@ -24574,9 +24574,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://calendar.google.com/calendar/ical/ticpov8fghrqfg63nj8an3ip6g%40group.calendar.google.com/public/basic.ics",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "teamMax": 6,
       "hostId": "mack-flash",
       "end": "21:00"
@@ -24595,9 +24595,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://calendar.google.com/calendar/ical/ticpov8fghrqfg63nj8an3ip6g%40group.calendar.google.com/public/basic.ics",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "teamMax": 6,
       "hostId": "mack-flash",
       "end": "20:00"
@@ -24616,9 +24616,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://calendar.google.com/calendar/ical/ticpov8fghrqfg63nj8an3ip6g%40group.calendar.google.com/public/basic.ics",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "teamMax": 6,
       "hostId": "mack-flash",
       "end": "21:00",
@@ -24649,9 +24649,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://calendar.google.com/calendar/ical/ticpov8fghrqfg63nj8an3ip6g%40group.calendar.google.com/public/basic.ics",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "hostId": "mack-flash",
       "end": "21:00"
     },
@@ -24669,9 +24669,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://calendar.google.com/calendar/ical/ticpov8fghrqfg63nj8an3ip6g%40group.calendar.google.com/public/basic.ics",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "teamMax": 6,
       "hostId": "mack-flash",
       "end": "21:00",
@@ -24727,9 +24727,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://calendar.google.com/calendar/ical/ticpov8fghrqfg63nj8an3ip6g%40group.calendar.google.com/public/basic.ics",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "hostId": "mack-flash",
       "end": "21:00"
     },
@@ -24747,9 +24747,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://parksrec.ca/events/category/event-night/page/2/?tribe-bar-date=2026-10-18",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "hostId": "mack-flash",
       "end": "21:00",
       "buyIn": {
@@ -24798,9 +24798,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://calendar.google.com/calendar/ical/ticpov8fghrqfg63nj8an3ip6g%40group.calendar.google.com/public/basic.ics",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "hostId": "mack-flash",
       "end": "21:00",
       "buyIn": {
@@ -24861,9 +24861,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://taproomtriviawny.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "hostId": "taproom-wny",
       "buyIn": {
         "currency": "USD",
@@ -24892,9 +24892,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://taproomtriviawny.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "hostId": "taproom-wny",
       "buyIn": {
         "currency": "USD",
@@ -24923,9 +24923,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://taproomtriviawny.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "hostId": "taproom-wny",
       "buyIn": {
         "currency": "USD",
@@ -24954,9 +24954,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://taproomtriviawny.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "hostId": "taproom-wny",
       "buyIn": {
         "currency": "USD",
@@ -24985,9 +24985,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://taproomtriviawny.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "hostId": "taproom-wny",
       "buyIn": {
         "currency": "USD",
@@ -25016,9 +25016,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://taproomtriviawny.com/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "hostId": "taproom-wny",
       "monthWeeks": [
         2
@@ -25050,9 +25050,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://buffalooldebrewery.com/buffalo-lovejoy-buffalo-olde-brewery-events",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "hostId": "geeks-who-drink",
       "end": "21:00"
     },
@@ -25108,9 +25108,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.thehogandpenny.com/home",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "brewery-bay-orillia-trivia-2026-11-17",
@@ -25190,9 +25190,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://visitstratford.ca/events/trivia-night-6/?occurrence=2026-11-19",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "teamMax": 4,
       "buyIn": {
         "currency": "CAD",
@@ -25221,9 +25221,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://portal.clubrunner.ca/12940/CalendarItem/Details?CalendarItemId=cbe1c642-8f78-4f79-830c-5da73a2eca4b&End=2026-12-09&Start=2026-12-09",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "21:30",
       "monthWeeks": [
         2
@@ -25244,9 +25244,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.bunkerstratford.com/event-details/trivia-night-at-the-bunker-2026-11-24-19-00",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "23:00",
       "monthWeeks": [
         2,
@@ -30051,9 +30051,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://bingpottrivia.com/toronto-trivia/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://bingpottrivia.com/toronto-trivia/",
@@ -30082,9 +30082,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://bingpottrivia.com/toronto-trivia/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://bingpottrivia.com/toronto-trivia/",
@@ -30113,9 +30113,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://bingpottrivia.com/toronto-trivia/",
-        "checked": "2026-11-17"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://bingpottrivia.com/toronto-trivia/",
@@ -30256,9 +30256,9 @@
       "teamMax": 6,
       "evidence": {
         "url": "https://www.jokerpub.ca/drummondville/quiz/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "joker-pub-valleyfield-trivia",
@@ -30275,9 +30275,9 @@
       "teamMax": 6,
       "evidence": {
         "url": "https://www.jokerpub.ca/valleyfield/quiz/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-16"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "across-the-board-winnipeg-trivia",
@@ -30327,9 +30327,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.theoldmillhousepub.com/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "landing-at-bass-lake-trivia",
@@ -30345,9 +30345,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://insightsocialevents.com/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "something-in-the-water-kingston-trivia",
@@ -30363,9 +30363,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.visitkingston.ca/events/trivia-tuesday/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "tipsy-fox-shelburne-trivia",
@@ -30399,9 +30399,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://insightsocialevents.com/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "the-nob-winnipeg-trivia",
@@ -30471,9 +30471,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thisisaclue.com/denver",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21",
+      "validUntil": "2027-01-15",
       "hostId": "this-is-a-clue"
     },
     {
@@ -30490,9 +30490,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thisisaclue.com/denver",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21",
+      "validUntil": "2027-01-15",
       "hostId": "this-is-a-clue"
     },
     {
@@ -30509,9 +30509,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thisisaclue.com/denver",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21",
+      "validUntil": "2027-01-15",
       "hostId": "this-is-a-clue"
     },
     {
@@ -30528,9 +30528,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thisisaclue.com/denver",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21",
+      "validUntil": "2027-01-15",
       "hostId": "this-is-a-clue"
     },
     {
@@ -30547,9 +30547,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thisisaclue.com/denver",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21",
+      "validUntil": "2027-01-15",
       "hostId": "this-is-a-clue"
     },
     {
@@ -30566,9 +30566,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21",
+      "validUntil": "2027-01-15",
       "hostId": "not-rocket-science-trivia"
     },
     {
@@ -30585,9 +30585,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21",
+      "validUntil": "2027-01-15",
       "hostId": "not-rocket-science-trivia"
     },
     {
@@ -30604,9 +30604,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21",
+      "validUntil": "2027-01-15",
       "hostId": "not-rocket-science-trivia"
     },
     {
@@ -30623,9 +30623,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21",
+      "validUntil": "2027-01-15",
       "hostId": "not-rocket-science-trivia"
     },
     {
@@ -30642,9 +30642,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21",
+      "validUntil": "2027-01-15",
       "hostId": "not-rocket-science-trivia"
     },
     {
@@ -30661,9 +30661,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.notrocketsciencetrivia.com/denver-trivia-night",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21",
+      "validUntil": "2027-01-15",
       "hostId": "not-rocket-science-trivia"
     },
     {
@@ -30680,9 +30680,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.noonanssportsbar.com/event/thursdays-trivia-and-sliders/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "co-hayters-trivia",
@@ -30698,9 +30698,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.haytersandco.com/trivia",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "canvas-brewing-huntsville-trivia",
@@ -30829,9 +30829,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://denverbeerco.com/events/geeks-who-drink-weekly-trivia-at-lowry-16/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31",
+      "validUntil": "2027-01-15",
       "hostId": "geeks-who-drink"
     },
     {
@@ -30899,9 +30899,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://denverbeerco.com/events/downing-trivia-night-72/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31",
+      "validUntil": "2027-01-15",
       "hostId": "denver-trivia-league"
     },
     {
@@ -30986,9 +30986,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.concessionroadbrew.com/event-details/trivia-in-the-taproom-2026-12-03-19-00",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "21:00"
     },
     {
@@ -31023,9 +31023,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.meetup.com/eventsatbrothers/events/hgvtgtyjcqbmb/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "anderson-2026-12-10",
@@ -31133,9 +31133,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://lepointdevente.com/billets/o79260806001",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31",
+      "validUntil": "2027-01-15",
       "end": "23:00"
     },
     {
@@ -31152,9 +31152,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.theirishroverpub.com/upcoming-events",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31",
+      "validUntil": "2027-01-15",
       "end": "21:00"
     },
     {
@@ -31171,9 +31171,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.theirishroverpub.com/upcoming-events",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31",
+      "validUntil": "2027-01-15",
       "end": "21:00",
       "hostId": "geeks-who-drink"
     },
@@ -31211,9 +31211,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.greenmountainbeercompany.com/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "co-cerebral-brewing-congress-park-trivia",
@@ -31229,9 +31229,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://cerebralbrewing.com/program/nerding-out",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31",
+      "validUntil": "2027-01-15",
       "teamMax": 8
     },
     {
@@ -31248,9 +31248,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://cerebralbrewing.com/program/nerding-out",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31",
+      "validUntil": "2027-01-15",
       "teamMax": 8
     },
     {
@@ -31267,9 +31267,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.station26brewing.co/events/geeks-who-drink",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31",
+      "validUntil": "2027-01-15",
       "hostId": "geeks-who-drink"
     },
     {
@@ -31323,9 +31323,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://lasouche.ca/promos-evenements/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-28"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "ninkasi-quebec-trivia",
@@ -31341,9 +31341,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://laninkasi.ca/evenement/pub-quiz-2-2/2026-12-14/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-14",
+      "validUntil": "2027-01-15",
       "end": "21:30"
     },
     {
@@ -31412,9 +31412,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://poudingchomeur.com/sherbrooke/quiz",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-28"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "moulin-7-val-des-sources-trivia-2026-12-16",
@@ -31536,9 +31536,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://boquebiere.com/evenements-spectacles-sherbrooke/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "delires-et-delices-chambly-trivia-2026-12-01",
@@ -31572,9 +31572,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.lilotcafebuvette.com/evenements",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31",
+      "validUntil": "2027-01-15",
       "hostId": "pub-quiz-quebec",
       "buyIn": {
         "currency": "CAD",
@@ -31603,9 +31603,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://blackskydenver.com/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "co-fiction-beer-company-trivia",
@@ -31621,9 +31621,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://fictionbeer.com/events",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "21:30"
     },
     {
@@ -31675,9 +31675,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://denverbeerco.com/events/geeks-who-drink-trivia-at-arvada-7/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17",
+      "validUntil": "2027-01-15",
       "end": "22:00",
       "hostId": "geeks-who-drink"
     },
@@ -31695,9 +31695,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.littletonbrewco.com/events",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-23"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "co-comet-brews-trivia",
@@ -31750,9 +31750,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://poudingchomeur.com/evenement/lundi-pub-quiz-quebec-2026-12-07",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-21",
+      "validUntil": "2027-01-15",
       "hostId": "pub-quiz-quebec"
     },
     {
@@ -31824,9 +31824,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.thehivedinerpub.com/events",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-18",
+      "validUntil": "2027-01-15",
       "end": "20:00"
     },
     {
@@ -31861,9 +31861,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://jackastors.com/?locationId=950",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-22"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "canadian-brewhouse-oshawa-trivia-2026-12-02",
@@ -31916,9 +31916,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://poudingchomeur.com/en/series/quiz-du-mardi",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-29",
+      "validUntil": "2027-01-15",
       "hostId": "brian",
       "teamMax": 6
     },
@@ -31953,9 +31953,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://macallanspub.ca/en/trivia",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-29",
+      "validUntil": "2027-01-15",
       "end": "22:00"
     },
     {
@@ -32038,9 +32038,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.minotaure.ca/",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-22"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "manigances-oka-trivia",
@@ -32091,9 +32091,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://blackshirtbrewingco.com/denver-black-shirt-brewing-co-events",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31",
+      "validUntil": "2027-01-15",
       "end": "21:00"
     },
     {
@@ -32146,9 +32146,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.banterandcompany.com/events/mfm3ajrckbff7tj-ss4ta-xrkra-k6jy6-abbla-pkya5-s3skb-drbl6-99nzg-lknlp-3le2c-lzsfd-5apy9-b2df7-t9zxl",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-22"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "boston-pizza-cobourg-trivia-2026-12-09",
@@ -32238,9 +32238,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.steadfastbrewingco.com/events-calendar",
-        "checked": "2026-12-01"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-10"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "daft-brewing-kingston-trivia",
@@ -32609,9 +32609,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://exploresummerside.com/event/evermore-trivia/",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-17"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "boston-pizza-charlottetown-trivia",
@@ -33109,9 +33109,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://www.novascotia.com/eat-drink/taste/breton-brewing/7708",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31",
+      "validUntil": "2027-01-15",
       "buyIn": {
         "currency": "CAD",
         "checked": "2026-12-02",
@@ -35076,9 +35076,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "canadian-brewhouse-spruce-grove-spruce-grove-trivia",
@@ -35095,9 +35095,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "den-pub-nisku-trivia",
@@ -35418,9 +35418,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "big-beaver-brewing-okotoks-trivia",
@@ -35455,9 +35455,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "st-louis-bar-grill-375-st-albert-trl-st-albert-trivia",
@@ -38505,9 +38505,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "bonzzini-s-brew-pub-regina-trivia",
@@ -38763,9 +38763,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "canadian-brewhouse-saskatoon-west-saskatoon-trivia",
@@ -38782,9 +38782,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "flats-eatery-drink-saskatoon-trivia",
@@ -38856,9 +38856,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "canadian-brewhouse-regina-grasslands-trivia",
@@ -38874,9 +38874,9 @@
       "language": "unknown",
       "evidence": {
         "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events",
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
-      "validUntil": "2026-12-31"
+      "validUntil": "2027-01-15"
     },
     {
       "id": "falcon-brewing-company-ajax-trivia",

@@ -360,3 +360,7 @@ The Canadian Brewhouse chain-wide weekly-events page added Lethbridge (Wednesday
 ## December 3: bar chain events pages
 
 Boston Pizza's events site (events.bostonpizza.com) exposes its live events list. Of 31 upcoming trivia events, ten at seven locations were new: Bowmanville, Cambridge South, Peterborough (Rye Street and Chemong Road), Ottawa St. Laurent, Simcoe and Woodstock. They are dated entries through late January. A Waterdown Home Alone/Elf night is filed as a kids' event and was left out. Firkin, Duke, Fionn MacCool's, Shoeless Joe's, Craft Beer Market, D'Arcy McGee's and Canadian Icehouse pages listed no trivia not already in the catalog. Durham Tourism's undated trivia guide names Waltzing Weasel, Torchbearer Taproom, Tilted Glass, 99 King, Chronicle Brewery and Bollocks; none had a current source, so they are held.
+
+## December 3: venue website re-check
+
+Re-fetched the venue and host pages behind 184 weekly schedules due to expire this month. 155 still list trivia on the same weekday and now run to mid-January. Left to expire: Royal Oak pubs (site blocks automated requests), Great Lakes Etobicoke (patio event), Brampton Trivia (expired TLS certificate), Exchange Brewery (weekly night paused), and pages that no longer load or no longer mention trivia (Evo Kitchen, Daventry, Tuco's, Canvas Brewing, Black Wheat, Lowry Beer Garden, Prost, Jack Astor's Richmond Row).
