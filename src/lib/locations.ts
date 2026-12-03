@@ -67,6 +67,7 @@ const supportedCities = [
   ['Sherwood Park', 'AB', 53.5413, -113.2958],
   ['St. Albert', 'AB', 53.6305, -113.6256],
   ['Leduc', 'AB', 53.2594, -113.5492],
+  ['Lethbridge', 'AB', zones.lethbridge[2], zones.lethbridge[3]],
   ['Vancouver', 'BC', zones.vancouver[2], zones.vancouver[3]],
   ['Surrey', 'BC', 49.1913, -122.849],
   ['Burnaby', 'BC', 49.2488, -122.9805],

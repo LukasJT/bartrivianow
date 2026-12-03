@@ -18973,6 +18973,40 @@
       "locationEvidence": "https://allevents.in/lockport/home-alone-and-elf-holiday-trivia/100002004743707395",
       "website": "https://allevents.in/lockport/home-alone-and-elf-holiday-trivia/100002004743707395",
       "timezone": "America/New_York"
+    },
+    {
+      "id": "canadian-brewhouse-lethbridge",
+      "name": "The Canadian Brewhouse Lethbridge",
+      "city": "Lethbridge",
+      "province": "AB",
+      "address": "3521 Mayor Magrath Drive South, Unit 10",
+      "regions": [
+        "lethbridge"
+      ],
+      "point": [
+        49.658711,
+        -112.792211
+      ],
+      "locationEvidence": "https://thecanadianbrewhouse.com/locations/",
+      "website": "https://thecanadianbrewhouse.com/locations/lethbridge",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "canadian-brewhouse-london",
+      "name": "The Canadian Brewhouse London",
+      "city": "London",
+      "province": "ON",
+      "address": "1701 Richmond Street",
+      "regions": [
+        "london"
+      ],
+      "point": [
+        43.02713,
+        -81.283204
+      ],
+      "locationEvidence": "https://thecanadianbrewhouse.com/locations/",
+      "website": "https://thecanadianbrewhouse.com/locations/london/",
+      "timezone": "America/Toronto"
     }
   ],
   "series": [
@@ -45755,6 +45789,63 @@
           }
         ]
       }
+    },
+    {
+      "id": "canadian-brewhouse-lethbridge-trivia",
+      "venueId": "canadian-brewhouse-lethbridge",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events/",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "canadian-brewhouse-london-trivia",
+      "venueId": "canadian-brewhouse-london",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events/",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "canadian-brewhouse-oshawa-monthly-trivia",
+      "venueId": "canadian-brewhouse-oshawa",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "monthWeeks": [
+        1
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://thecanadianbrewhouse.com/what-is-happening/weekly-events/",
+        "checked": "2026-12-02"
+      },
+      "validUntil": "2027-01-31"
     }
   ],
   "hosts": [

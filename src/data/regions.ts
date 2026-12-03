@@ -59,6 +59,7 @@ export const zones = {
  reddeer: ['Red Deer','Red Deer',52.2681,-113.8112],
  fortmcmurray: ['Fort McMurray','Fort McMurray',56.7267,-111.381],
  brooks: ['Brooks & Southeast Alberta','Brooks et sud-est de l’Alberta',50.5642,-111.8989],
+ lethbridge: ['Lethbridge','Lethbridge',49.6935,-112.8418],
  vancouver: ['Metro Vancouver','Grand Vancouver',49.2827,-123.1207],
  fraservalley: ['Fraser Valley','Vallée du Fraser',49.0504,-122.3045],
  victoria: ['Victoria & Saanich','Victoria et Saanich',48.4284,-123.3656],

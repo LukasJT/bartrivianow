@@ -350,3 +350,9 @@ U.S. towns for most small places, so only two new bar listings came out of it: t
 at Match Eatery & Public House (Campbell River) and a holiday trivia night at The Lock Tender (Lockport, NY).
 Held back: a racetrack casino (Balzac), a sportsplex, a golf club, school and team fundraisers, and a
 cultural club.
+
+## December 2: host company pages
+
+Re-read host-run schedule pages (Private Label, Quiz Tonic, Proper Pub Quiz, QB Trivia, BINGPOT!, Quizmaster Brian, Quizzical Mind, Quizmaster Jess, Big Dumb Face). Every weekly night they list was already in the catalog, apart from Pub Fiction (Ancaster) and Wild Wing (Toronto), which lack enough location detail to pin. Match Eatery North Bay now runs on the 2nd and 4th Wednesdays, as Private Label lists it.
+
+The Canadian Brewhouse chain-wide weekly-events page added Lethbridge (Wednesdays 7 pm) and London (Thursdays 7 pm), plus Oshawa's first-Wednesday monthly trivia. The page conflicts with existing listings for Fort Saskatchewan (Tuesday vs Monday) and Saskatoon West (7 pm vs 8 pm); those were left as they are. Lethbridge is a new search zone.
