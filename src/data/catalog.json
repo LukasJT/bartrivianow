@@ -19126,6 +19126,329 @@
       "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
       "website": "https://events.bostonpizza.com/woodstock/",
       "timezone": "America/Toronto"
+    },
+    {
+      "id": "fiddlers-green-pub-carmel",
+      "name": "Fiddler's Green Pub",
+      "city": "Carmel",
+      "province": "NY",
+      "address": "1870 Route 6",
+      "regions": [
+        "hudsonvalley"
+      ],
+      "point": [
+        41.415155,
+        -73.669609
+      ],
+      "locationEvidence": "https://www.speedquizzing.com/pub-quiz/fiddlers-green-pub-carmel-3159/",
+      "website": "https://www.speedquizzing.com/pub-quiz/fiddlers-green-pub-carmel-3159/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "mulconrys-irish-pub-fairport",
+      "name": "Mulconry's Irish Pub & Restaurant",
+      "city": "Fairport",
+      "province": "NY",
+      "address": "17 Liftbridge Lane East",
+      "regions": [
+        "rochester"
+      ],
+      "point": [
+        43.102094,
+        -77.440949
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=17%20Liftbridge%20Lane%20East%2C%20Fairport%2C%20NY%2014450",
+      "website": "https://www.speedquizzing.com/pub-quiz/mulconrys-irish-pub-restaurant-perinton-5016/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "the-rock-sports-bar-cortland",
+      "name": "The Rock Sports Bar & Grill",
+      "city": "Cortland",
+      "province": "NY",
+      "address": "120 Main Street",
+      "regions": [
+        "centralny"
+      ],
+      "point": [
+        42.597924,
+        -76.180376
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=120%20Main%20Street%2C%20Cortland%2C%20NY%2013045",
+      "website": "https://www.speedquizzing.com/pub-quiz/the-rock-sports-bar-grill-cortland-8348/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "tj-ryans-pub-fairport",
+      "name": "TJ Ryan's Pub",
+      "city": "Fairport",
+      "province": "NY",
+      "address": "49 North Main Street",
+      "regions": [
+        "rochester"
+      ],
+      "point": [
+        43.103197,
+        -77.441974
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=49%20North%20Main%20Street%2C%20Fairport%2C%20NY%2014450",
+      "website": "https://www.speedquizzing.com/pub-quiz/tj-ryans-pub-perinton-7028/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "asils-pub-camillus",
+      "name": "Asil's Pub",
+      "city": "Camillus",
+      "province": "NY",
+      "address": "220 Chapel Drive",
+      "regions": [
+        "centralny"
+      ],
+      "point": [
+        43.045091,
+        -76.243022
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=220%20Chapel%20Drive%2C%20Camillus%2C%20NY%2013219",
+      "website": "https://www.speedquizzing.com/pub-quiz/asils-pub-camillus-7600/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "laurentide-beer-company-penn-yan",
+      "name": "Laurentide Beer Company",
+      "city": "Penn Yan",
+      "province": "NY",
+      "address": "12 Maiden Lane",
+      "regions": [
+        "fingerlakes"
+      ],
+      "point": [
+        42.661747,
+        -77.05522
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=12%20Maiden%20Lane%2C%20Penn%20Yan%2C%20NY%2014527",
+      "website": "https://www.speedquizzing.com/pub-quiz/laurentide-beer-company-milo-8262/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "parkers-grille-tap-house-penn-yan",
+      "name": "Parker's Grille & Tap House",
+      "city": "Penn Yan",
+      "province": "NY",
+      "address": "11 Main Street",
+      "regions": [
+        "fingerlakes"
+      ],
+      "point": [
+        42.660331,
+        -77.053225
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=11%20Main%20Street%2C%20Penn%20Yan%2C%20NY%2014527",
+      "website": "https://www.speedquizzing.com/pub-quiz/parkers-grille-tap-house-milo-10206/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "chaserz-westminster",
+      "name": "ChaserZ",
+      "city": "Westminster",
+      "province": "CO",
+      "address": "7980 Sheridan Boulevard",
+      "regions": [
+        "denver"
+      ],
+      "point": [
+        39.841107,
+        -105.053169
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=7980%20Sheridan%20Boulevard%2C%20Westminster%2C%20CO%2080003",
+      "website": "https://www.speedquizzing.com/pub-quiz/chaserz-westminster-10366/",
+      "timezone": "America/Denver"
+    },
+    {
+      "id": "personal-best-ithaca",
+      "name": "Personal Best",
+      "city": "Ithaca",
+      "province": "NY",
+      "address": "321 West State Street",
+      "regions": [
+        "fingerlakes"
+      ],
+      "point": [
+        42.439386,
+        -76.502214
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=321%20West%20State%20Street%2C%20Ithaca%2C%20NY%2014850",
+      "website": "https://www.speedquizzing.com/pub-quiz/personal-best-ithaca-10579/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "ithaca-beer-company-taproom",
+      "name": "Ithaca Beer Company Taproom",
+      "city": "Ithaca",
+      "province": "NY",
+      "address": "122 Ithaca Beer Drive",
+      "regions": [
+        "fingerlakes"
+      ],
+      "point": [
+        42.416859,
+        -76.535259
+      ],
+      "locationEvidence": "https://www.speedquizzing.com/pub-quiz/ithaca-beer-company-taproom-ithaca-8705/",
+      "website": "https://www.speedquizzing.com/pub-quiz/ithaca-beer-company-taproom-ithaca-8705/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "aurora-brewing-company-pittsford",
+      "name": "Aurora Brewing Company ROC",
+      "city": "Pittsford",
+      "province": "NY",
+      "address": "604 Pittsford Victor Road",
+      "regions": [
+        "rochester"
+      ],
+      "point": [
+        43.062005,
+        -77.47816
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=604%20Pittsford%20Victor%20Road%2C%20Pittsford%2C%20NY%2014534",
+      "website": "https://www.speedquizzing.com/pub-quiz/aurora-brewing-company-roc-perinton-12517/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "the-rail-sports-pub-englewood",
+      "name": "The Rail Sports Pub",
+      "city": "Englewood",
+      "province": "CO",
+      "address": "11800 Oswego Street",
+      "regions": [
+        "denver"
+      ],
+      "point": [
+        39.538671,
+        -104.853348
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=11800%20Oswego%20Street%2C%20Englewood%2C%20CO%2080112",
+      "website": "https://www.speedquizzing.com/pub-quiz/the-rail-sports-pub-englewood-13243/",
+      "timezone": "America/Denver"
+    },
+    {
+      "id": "wegmans-market-cafe-pittsford",
+      "name": "Wegmans Market Café",
+      "city": "Pittsford",
+      "province": "NY",
+      "address": "3195 Monroe Avenue",
+      "regions": [
+        "rochester"
+      ],
+      "point": [
+        43.105867,
+        -77.541578
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=3195%20Monroe%20Avenue%2C%20Pittsford%2C%20NY%2014618",
+      "website": "https://www.speedquizzing.com/pub-quiz/wegmans-market-cafe-pittsford-14112/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "aurora-brewing-company-syracuse",
+      "name": "Aurora Brewing Company Syracuse",
+      "city": "Syracuse",
+      "province": "NY",
+      "address": "620 Ulster Street",
+      "regions": [
+        "centralny"
+      ],
+      "point": [
+        43.046626,
+        -76.189602
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=620%20Ulster%20Street%2C%20Syracuse%2C%20NY%2013204",
+      "website": "https://www.speedquizzing.com/pub-quiz/aurora-brewing-company-syracuse-syracuse-14150/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "nacion-mezcal-reserva-penn-yan",
+      "name": "Nación Mezcal Reserva",
+      "city": "Penn Yan",
+      "province": "NY",
+      "address": "104 Liberty Street",
+      "regions": [
+        "fingerlakes"
+      ],
+      "point": [
+        42.656857,
+        -77.055321
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=104%20Liberty%20Street%2C%20Penn%20Yan%2C%20NY%2014527",
+      "website": "https://www.speedquizzing.com/pub-quiz/nacion-mezcal-reserva-milo-15814/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "finger-lakes-beer-company-hammondsport",
+      "name": "Finger Lakes Beer Company",
+      "city": "Hammondsport",
+      "province": "NY",
+      "address": "8462 State Route 54",
+      "regions": [
+        "fingerlakes"
+      ],
+      "point": [
+        42.400109,
+        -77.224992
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=8462%20State%20Route%2054%2C%20Hammondsport%2C%20NY%2014840",
+      "website": "https://www.speedquizzing.com/pub-quiz/finger-lakes-beer-company-urbana-10628/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "wegmans-market-cafe-canandaigua",
+      "name": "Wegmans Market Café",
+      "city": "Canandaigua",
+      "province": "NY",
+      "address": "345 Eastern Boulevard",
+      "regions": [
+        "fingerlakes"
+      ],
+      "point": [
+        42.877722,
+        -77.260891
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=345%20Eastern%20Boulevard%2C%20Canandaigua%2C%20NY%2014424",
+      "website": "https://www.speedquizzing.com/pub-quiz/wegmans-market-cafe-canandaigua-11919/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "lake-life-brewery-penn-yan",
+      "name": "Lake Life Brewery",
+      "city": "Penn Yan",
+      "province": "NY",
+      "address": "111 Liberty Street",
+      "regions": [
+        "fingerlakes"
+      ],
+      "point": [
+        42.657796,
+        -77.055373
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=111%20Liberty%20Street%2C%20Penn%20Yan%2C%20NY%2014527",
+      "website": "https://www.speedquizzing.com/pub-quiz/lake-life-brewery-milo-15811/",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "mojoes-books-brews-cortland",
+      "name": "MoJoe's Books & Brews",
+      "city": "Cortland",
+      "province": "NY",
+      "address": "75 East Court Street",
+      "regions": [
+        "centralny"
+      ],
+      "point": [
+        42.599651,
+        -76.168868
+      ],
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=75%20East%20Court%20Street%2C%20Cortland%2C%20NY%2013045",
+      "website": "https://www.speedquizzing.com/pub-quiz/mojoes-books-brews-cortland-18440/",
+      "timezone": "America/New_York"
     }
   ],
   "series": [
@@ -46159,6 +46482,371 @@
         "checked": "2026-12-03"
       },
       "validUntil": "2026-12-16"
+    },
+    {
+      "id": "fiddlers-green-pub-carmel-trivia",
+      "venueId": "fiddlers-green-pub-carmel",
+      "hostId": "speedquizzing",
+      "name": "Quiz Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/fiddlers-green-pub-carmel-3159/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "mulconrys-irish-pub-fairport-trivia",
+      "venueId": "mulconrys-irish-pub-fairport",
+      "hostId": "speedquizzing",
+      "name": "Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/mulconrys-irish-pub-restaurant-perinton-5016/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "the-rock-sports-bar-cortland-trivia",
+      "venueId": "the-rock-sports-bar-cortland",
+      "hostId": "speedquizzing",
+      "name": "Quiz Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/the-rock-sports-bar-grill-cortland-8348/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "tj-ryans-pub-fairport-trivia",
+      "venueId": "tj-ryans-pub-fairport",
+      "hostId": "speedquizzing",
+      "name": "Quiz Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:45",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/tj-ryans-pub-perinton-7028/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "asils-pub-camillus-trivia",
+      "venueId": "asils-pub-camillus",
+      "hostId": "speedquizzing",
+      "name": "Quiz Night",
+      "kind": "trivia",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/asils-pub-camillus-7600/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "laurentide-beer-company-penn-yan-trivia",
+      "venueId": "laurentide-beer-company-penn-yan",
+      "hostId": "speedquizzing",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/laurentide-beer-company-milo-8262/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "parkers-grille-tap-house-penn-yan-trivia",
+      "venueId": "parkers-grille-tap-house-penn-yan",
+      "hostId": "speedquizzing",
+      "name": "Late Night Trivia",
+      "kind": "trivia",
+      "days": [
+        5
+      ],
+      "time": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/parkers-grille-tap-house-milo-10206/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "chaserz-westminster-trivia",
+      "venueId": "chaserz-westminster",
+      "hostId": "speedquizzing",
+      "name": "Quiz Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/chaserz-westminster-10366/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "personal-best-ithaca-trivia",
+      "venueId": "personal-best-ithaca",
+      "hostId": "speedquizzing",
+      "name": "Quiz Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/personal-best-ithaca-10579/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "ithaca-beer-company-taproom-trivia",
+      "venueId": "ithaca-beer-company-taproom",
+      "hostId": "speedquizzing",
+      "name": "Quiz Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/ithaca-beer-company-taproom-ithaca-8705/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "aurora-brewing-company-pittsford-trivia",
+      "venueId": "aurora-brewing-company-pittsford",
+      "hostId": "speedquizzing",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/aurora-brewing-company-roc-perinton-12517/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "the-rail-sports-pub-englewood-trivia",
+      "venueId": "the-rail-sports-pub-englewood",
+      "hostId": "speedquizzing",
+      "name": "Quiz Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/the-rail-sports-pub-englewood-13243/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "wegmans-market-cafe-pittsford-trivia",
+      "venueId": "wegmans-market-cafe-pittsford",
+      "hostId": "speedquizzing",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/wegmans-market-cafe-pittsford-14112/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "aurora-brewing-company-syracuse-trivia",
+      "venueId": "aurora-brewing-company-syracuse",
+      "hostId": "speedquizzing",
+      "name": "FLX Trivia Night",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/aurora-brewing-company-syracuse-syracuse-14150/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "nacion-mezcal-reserva-penn-yan-trivia",
+      "venueId": "nacion-mezcal-reserva-penn-yan",
+      "hostId": "speedquizzing",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/nacion-mezcal-reserva-milo-15814/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "finger-lakes-beer-company-hammondsport-trivia-2026-12-09",
+      "venueId": "finger-lakes-beer-company-hammondsport",
+      "hostId": "speedquizzing",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/finger-lakes-beer-company-urbana-10628/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "wegmans-market-cafe-canandaigua-trivia-2026-12-08",
+      "venueId": "wegmans-market-cafe-canandaigua",
+      "hostId": "speedquizzing",
+      "name": "Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/wegmans-market-cafe-canandaigua-11919/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "lake-life-brewery-penn-yan-trivia-2026-12-07",
+      "venueId": "lake-life-brewery-penn-yan",
+      "hostId": "speedquizzing",
+      "name": "Quiz Night",
+      "kind": "trivia",
+      "date": "2026-12-07",
+      "days": [
+        1
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/lake-life-brewery-milo-15811/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-07"
+    },
+    {
+      "id": "mojoes-books-brews-cortland-trivia-2026-12-14",
+      "venueId": "mojoes-books-brews-cortland",
+      "hostId": "speedquizzing",
+      "name": "Quiz Night",
+      "kind": "trivia",
+      "date": "2026-12-14",
+      "days": [
+        1
+      ],
+      "time": "18:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.speedquizzing.com/pub-quiz/mojoes-books-brews-cortland-18440/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-14"
     }
   ],
   "hosts": [
@@ -46461,6 +47149,11 @@
     {
       "id": "trivia-fiends",
       "name": "Trivia Fiends"
+    },
+    {
+      "id": "speedquizzing",
+      "name": "SpeedQuizzing",
+      "website": "https://www.speedquizzing.com/"
     }
   ],
   "exceptions": [

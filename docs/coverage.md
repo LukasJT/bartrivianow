@@ -364,3 +364,10 @@ Boston Pizza's events site (events.bostonpizza.com) exposes its live events list
 ## December 3: venue website re-check
 
 Re-fetched the venue and host pages behind 184 weekly schedules due to expire this month. 155 still list trivia on the same weekday and now run to mid-January. Left to expire: Royal Oak pubs (site blocks automated requests), Great Lakes Etobicoke (patio event), Brampton Trivia (expired TLS certificate), Exchange Brewery (weekly night paused), and pages that no longer load or no longer mention trivia (Evo Kitchen, Daventry, Tuco's, Canvas Brewing, Black Wheat, Lowry Beer Garden, Prost, Jack Astor's Richmond Row).
+
+## December 3: city search and SpeedQuizzing
+
+- Searched gap cities (St. John's, Fredericton, Saint John, Moncton, Nanaimo, Markham, Vaughan, Red Deer, Medicine Hat, Grande Prairie, Gatineau, Trois-Rivières, Owen Sound, Collingwood, Yellowknife, Whitehorse, Welland, Pickering). Most leads were undated, one-off, or already listed.
+- Pub Quiz Québec's venue list was re-crawled; every venue with a current schedule on its own site was already in the catalog.
+- SpeedQuizzing (new host source): its live map had no Canadian quizzes. Added 15 weekly and 4 dated quizzes in existing New York and Denver zones, each from the venue's SpeedQuizzing page, with Census geocoder points. Skipped Littleton Brew Co. and Living the Dream (no start time), venues outside existing zones, and Tipsy Fox Owen Sound (schedule marked unconfirmed).
+- DuckDuckGo returned its bot check; not retried. Discover Saint John and Quidi Vidi Brewery pages also block automated access.
