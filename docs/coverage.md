@@ -356,3 +356,7 @@ cultural club.
 Re-read host-run schedule pages (Private Label, Quiz Tonic, Proper Pub Quiz, QB Trivia, BINGPOT!, Quizmaster Brian, Quizzical Mind, Quizmaster Jess, Big Dumb Face). Every weekly night they list was already in the catalog, apart from Pub Fiction (Ancaster) and Wild Wing (Toronto), which lack enough location detail to pin. Match Eatery North Bay now runs on the 2nd and 4th Wednesdays, as Private Label lists it.
 
 The Canadian Brewhouse chain-wide weekly-events page added Lethbridge (Wednesdays 7 pm) and London (Thursdays 7 pm), plus Oshawa's first-Wednesday monthly trivia. The page conflicts with existing listings for Fort Saskatchewan (Tuesday vs Monday) and Saskatoon West (7 pm vs 8 pm); those were left as they are. Lethbridge is a new search zone.
+
+## December 3: bar chain events pages
+
+Boston Pizza's events site (events.bostonpizza.com) exposes its live events list. Of 31 upcoming trivia events, ten at seven locations were new: Bowmanville, Cambridge South, Peterborough (Rye Street and Chemong Road), Ottawa St. Laurent, Simcoe and Woodstock. They are dated entries through late January. A Waterdown Home Alone/Elf night is filed as a kids' event and was left out. Firkin, Duke, Fionn MacCool's, Shoeless Joe's, Craft Beer Market, D'Arcy McGee's and Canadian Icehouse pages listed no trivia not already in the catalog. Durham Tourism's undated trivia guide names Waltzing Weasel, Torchbearer Taproom, Tilted Glass, 99 King, Chronicle Brewery and Bollocks; none had a current source, so they are held.

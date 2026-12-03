@@ -19007,6 +19007,125 @@
       "locationEvidence": "https://thecanadianbrewhouse.com/locations/",
       "website": "https://thecanadianbrewhouse.com/locations/london/",
       "timezone": "America/Toronto"
+    },
+    {
+      "id": "boston-pizza-bowmanville",
+      "name": "Boston Pizza Bowmanville",
+      "city": "Bowmanville",
+      "province": "ON",
+      "address": "2372 Regional Highway 2",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.909511,
+        -78.71017
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://events.bostonpizza.com/bowmanville/",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "boston-pizza-cambridge-south",
+      "name": "Boston Pizza Cambridge South",
+      "city": "Cambridge",
+      "province": "ON",
+      "address": "205 Franklin Boulevard",
+      "regions": [
+        "waterloo"
+      ],
+      "point": [
+        43.354631,
+        -80.287439
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://events.bostonpizza.com/cambridge-south/",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "boston-pizza-peterborough-rye",
+      "name": "Boston Pizza Peterborough",
+      "city": "Peterborough",
+      "province": "ON",
+      "address": "821 Rye Street",
+      "regions": [
+        "kawarthas"
+      ],
+      "point": [
+        44.280112,
+        -78.344854
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://events.bostonpizza.com/peterborough/",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "boston-pizza-peterborough-north",
+      "name": "Boston Pizza Peterborough North",
+      "city": "Peterborough",
+      "province": "ON",
+      "address": "1164 Chemong Road",
+      "regions": [
+        "kawarthas"
+      ],
+      "point": [
+        44.329238,
+        -78.341389
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://events.bostonpizza.com/peterborough-north/",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "boston-pizza-st-laurent-ottawa",
+      "name": "Boston Pizza St. Laurent",
+      "city": "Ottawa",
+      "province": "ON",
+      "address": "1055 St. Laurent Boulevard",
+      "regions": [
+        "ottawa"
+      ],
+      "point": [
+        45.427051,
+        -75.638994
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://events.bostonpizza.com/st-laurent/",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "boston-pizza-simcoe",
+      "name": "Boston Pizza Simcoe",
+      "city": "Simcoe",
+      "province": "ON",
+      "address": "9 Queensway West",
+      "regions": [
+        "horseshoe"
+      ],
+      "point": [
+        42.846079,
+        -80.307824
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://events.bostonpizza.com/simcoe/",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "boston-pizza-woodstock",
+      "name": "Boston Pizza Woodstock",
+      "city": "Woodstock",
+      "province": "ON",
+      "address": "431 Norwich Avenue",
+      "regions": [
+        "london"
+      ],
+      "point": [
+        43.117629,
+        -80.738475
+      ],
+      "locationEvidence": "https://natural-resources.canada.ca/maps-tools-publications/satellite-elevation-air-photos/geolocation-service",
+      "website": "https://events.bostonpizza.com/woodstock/",
+      "timezone": "America/Toronto"
     }
   ],
   "series": [
@@ -45846,6 +45965,200 @@
         "checked": "2026-12-02"
       },
       "validUntil": "2027-01-31"
+    },
+    {
+      "id": "boston-pizza-bowmanville-trivia-2026-12-09",
+      "venueId": "boston-pizza-bowmanville",
+      "name": "Home Alone Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-bowmanville-presents-home-alone-trivia-night/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "boston-pizza-bowmanville-trivia-2027-01-28",
+      "venueId": "boston-pizza-bowmanville",
+      "name": "90s Music Trivia Night",
+      "kind": "trivia",
+      "date": "2027-01-28",
+      "days": [
+        4
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-bowmanville-presents-90s-music-trivia-night-1/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-28"
+    },
+    {
+      "id": "boston-pizza-cambridge-south-trivia-2026-12-09",
+      "venueId": "boston-pizza-cambridge-south",
+      "name": "What's Under the Tree: Holiday Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-cambridge-south-presents-whats-under-the-tree-holiday-trivia-night/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "boston-pizza-peterborough-rye-trivia-2026-12-09",
+      "venueId": "boston-pizza-peterborough-rye",
+      "name": "Grinch Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-peterborough-presents-grinch-trivia-night/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "boston-pizza-peterborough-rye-trivia-2027-01-27",
+      "venueId": "boston-pizza-peterborough-rye",
+      "name": "Will Ferrell Movies Trivia Night",
+      "kind": "trivia",
+      "date": "2027-01-27",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-peterborough-presents-will-ferrell-movies-trivia-night/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-27"
+    },
+    {
+      "id": "boston-pizza-peterborough-north-trivia-2026-12-14",
+      "venueId": "boston-pizza-peterborough-north",
+      "name": "Elf Trivia Night!",
+      "kind": "trivia",
+      "date": "2026-12-14",
+      "days": [
+        1
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-peterborough-north-presents-elf-trivia-night/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-14"
+    },
+    {
+      "id": "boston-pizza-peterborough-north-trivia-2027-01-20",
+      "venueId": "boston-pizza-peterborough-north",
+      "name": "The Simpsons Trivia Night!",
+      "kind": "trivia",
+      "date": "2027-01-20",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-peterborough-north-presents-the-simpsons-trivia-night-1/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-20"
+    },
+    {
+      "id": "boston-pizza-st-laurent-ottawa-trivia-2026-12-17",
+      "venueId": "boston-pizza-st-laurent-ottawa",
+      "name": "Christmas Trivia",
+      "kind": "trivia",
+      "date": "2026-12-17",
+      "days": [
+        4
+      ],
+      "time": "18:30",
+      "end": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-st-laurent-presents-christmas-trivia/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "boston-pizza-simcoe-trivia-2026-12-17",
+      "venueId": "boston-pizza-simcoe",
+      "name": "Christmas Trivia Extravaganza",
+      "kind": "trivia",
+      "date": "2026-12-17",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-simcoe-presents-christmas-trivia-extravaganza/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "boston-pizza-woodstock-trivia-2026-12-16",
+      "venueId": "boston-pizza-woodstock",
+      "name": "Christmas Trivia!",
+      "kind": "trivia",
+      "date": "2026-12-16",
+      "days": [
+        3
+      ],
+      "time": "18:30",
+      "end": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-woodstock-presents-christmas-trivia/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-16"
     }
   ],
   "hosts": [
