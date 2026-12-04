@@ -1209,9 +1209,13 @@
         "gta",
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.6837502,
+        -79.2999358
+      ],
       "website": "https://redtapebrewery.com/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://www.eventbrite.ca/e/trivia-tuesday-at-red-tape-brewery-tickets-2005041358678"
     },
     {
       "id": "hemingways",
@@ -19570,6 +19574,297 @@
       "locationEvidence": "https://www.eventbrite.ca/e/1989662953454",
       "website": "https://www.eventbrite.ca/e/1989662953454",
       "timezone": "America/Winnipeg"
+    },
+    {
+      "id": "kelseys-bolton",
+      "name": "Kelsey's Bolton",
+      "city": "Bolton",
+      "province": "ON",
+      "address": "20 McEwan Drive East",
+      "regions": [
+        "gta",
+        "horseshoe"
+      ],
+      "point": [
+        43.86260650000001,
+        -79.71386420000002
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-kelseys-in-bolton-tickets-1977192106816",
+      "website": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-kelseys-in-bolton-tickets-1977192106816",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "hydraulic-hearth-buffalo",
+      "name": "Hydraulic Hearth",
+      "city": "Buffalo",
+      "province": "NY",
+      "address": "716 Swan Street",
+      "regions": [
+        "buffalo"
+      ],
+      "point": [
+        42.8766719,
+        -78.84953889999997
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/13th-annual-festivus-trivia-challenge-at-hydraulic-hearth-seating-1-tickets-2005199255953",
+      "website": "https://www.eventbrite.ca/e/13th-annual-festivus-trivia-challenge-at-hydraulic-hearth-seating-1-tickets-2005199255953",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "real-hammer-hogs-caledonia",
+      "name": "The Real Hammer Hogs BBQ",
+      "city": "Caledonia",
+      "province": "ON",
+      "address": "43 Argyle Street North",
+      "regions": [
+        "horseshoe"
+      ],
+      "point": [
+        43.0741917,
+        -79.95192399999999
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/monday-trivia-the-real-hammer-hogs-bbq-caledonia-tickets-1979481159434",
+      "website": "https://www.eventbrite.ca/e/monday-trivia-the-real-hammer-hogs-bbq-caledonia-tickets-1979481159434",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "joyce-on-4th-calgary",
+      "name": "Joyce on 4th",
+      "city": "Calgary",
+      "province": "AB",
+      "address": "506 24 Avenue Southwest",
+      "regions": [
+        "calgary"
+      ],
+      "point": [
+        51.0316959,
+        -114.0717222
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/team-trivia-night-at-joyce-on-4th-tickets-1996762619747",
+      "website": "https://www.eventbrite.ca/e/team-trivia-night-at-joyce-on-4th-tickets-1996762619747",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "chimmys-edmonton",
+      "name": "Chimmy's Neighbourhood Pub & Grill",
+      "city": "Edmonton",
+      "province": "AB",
+      "address": "8318 144 Avenue Northwest",
+      "regions": [
+        "edmonton"
+      ],
+      "point": [
+        53.6073294,
+        -113.469108
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/north-edmonton-trivia-night-tickets-2004848717483",
+      "website": "https://www.eventbrite.ca/e/north-edmonton-trivia-night-tickets-2004848717483",
+      "timezone": "America/Edmonton"
+    },
+    {
+      "id": "kona-lakeshore-emeryville",
+      "name": "Kōna Lakeshore",
+      "city": "Emeryville",
+      "province": "ON",
+      "address": "1224 Essex County Road 22",
+      "regions": [
+        "windsor"
+      ],
+      "point": [
+        42.2988013,
+        -82.7588474
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/gilmore-girls-trivia-night-kona-lakeshore-tickets-1999731595032",
+      "website": "https://www.eventbrite.ca/e/gilmore-girls-trivia-night-kona-lakeshore-tickets-1999731595032",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "deja-vu-bar-hamilton",
+      "name": "Déjà Vu Bar and Karaoke",
+      "city": "Hamilton",
+      "province": "ON",
+      "address": "445 Concession Street",
+      "regions": [
+        "horseshoe"
+      ],
+      "point": [
+        43.2422289,
+        -79.8561941
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/tuesday-trivia-nights-at-deja-vu-tickets-1998910609442",
+      "website": "https://www.eventbrite.ca/e/tuesday-trivia-nights-at-deja-vu-tickets-1998910609442",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "east-end-social-hamilton",
+      "name": "East End Social Bar & Grill",
+      "city": "Hamilton",
+      "province": "ON",
+      "address": "1342 Highway 8",
+      "regions": [
+        "horseshoe"
+      ],
+      "point": [
+        43.2408161,
+        -79.81234440000001
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-east-end-social-in-hamilton-tickets-1980323902100",
+      "website": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-east-end-social-in-hamilton-tickets-1980323902100",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "legion-branch-163-hamilton",
+      "name": "Royal Canadian Legion Branch 163",
+      "city": "Hamilton",
+      "province": "ON",
+      "address": "435 Limeridge Road East",
+      "regions": [
+        "horseshoe"
+      ],
+      "point": [
+        43.21570980000001,
+        -79.8658061
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/legion-night-trivia-royal-canadian-legion-163-hamilton-tickets-1997570081888",
+      "website": "https://www.eventbrite.ca/e/legion-night-trivia-royal-canadian-legion-163-hamilton-tickets-1997570081888",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "the-commons-ottawa",
+      "name": "The Commons",
+      "city": "Ottawa",
+      "province": "ON",
+      "address": "187 Sparks Street",
+      "regions": [
+        "ottawa"
+      ],
+      "point": [
+        45.42176,
+        -75.7004181
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/the-commons-trivia-tickets-2005300884928",
+      "website": "https://www.eventbrite.ca/e/the-commons-trivia-tickets-2005300884928",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "domaine-perrault-ottawa",
+      "name": "Domaine Perrault",
+      "city": "Ottawa",
+      "province": "ON",
+      "address": "1000 Perrault Road",
+      "regions": [
+        "ottawa"
+      ],
+      "point": [
+        45.38678720000001,
+        -75.4198522
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/holiday-trivia-at-the-winery-tickets-2005210261872",
+      "website": "https://www.eventbrite.ca/e/holiday-trivia-at-the-winery-tickets-2005210261872",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "pineapple-jacks-rochester",
+      "name": "Pineapple Jack's",
+      "city": "Rochester",
+      "province": "NY",
+      "address": "507 Spencerport Road",
+      "regions": [
+        "rochester"
+      ],
+      "point": [
+        43.1688346,
+        -77.7045669
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/trivia-with-gorilla-from-941-the-zone-tickets-2002195939954",
+      "website": "https://www.eventbrite.ca/e/trivia-with-gorilla-from-941-the-zone-tickets-2002195939954",
+      "timezone": "America/New_York"
+    },
+    {
+      "id": "bar-wellington-toronto",
+      "name": "Bar Wellington",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "520 Wellington Street West",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.643308,
+        -79.399379
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/pub-trivia-at-bar-wellington-hosted-by-almost-jeopardy-tickets-2005706235342",
+      "website": "https://www.eventbrite.ca/e/pub-trivia-at-bar-wellington-hosted-by-almost-jeopardy-tickets-2005706235342",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "moms-basement-toronto",
+      "name": "Mom's Basement",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "1430 Danforth Avenue",
+      "regions": [
+        "gta",
+        "horseshoe"
+      ],
+      "point": [
+        43.6828257,
+        -79.3269282
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/feature-presentation-movie-trivia-moms-basement-tickets-1980501038921",
+      "website": "https://www.eventbrite.ca/e/feature-presentation-movie-trivia-moms-basement-tickets-1980501038921",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "simply-delicious-vancouver",
+      "name": "Simply Delicious Restaurant & Bar",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "4316 Main Street",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.2465064,
+        -123.1010252
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/bingpot-trivia-game-show-main-street-vancouver-tickets-2005174984356",
+      "website": "https://www.eventbrite.ca/e/bingpot-trivia-game-show-main-street-vancouver-tickets-2005174984356",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "time-out-market-vancouver",
+      "name": "Time Out Market Vancouver",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "4112-650 West 41st Avenue",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.2317401,
+        -123.119617
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/time-out-tuesdays-drag-trivia-registration-2004604857090",
+      "website": "https://www.eventbrite.ca/e/time-out-tuesdays-drag-trivia-registration-2004604857090",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "electric-diner-hamilton",
+      "name": "Electric Diner",
+      "city": "Hamilton",
+      "province": "ON",
+      "address": "28 James St N.",
+      "regions": [
+        "horseshoe"
+      ],
+      "point": [
+        43.25832080000001,
+        -79.87803819999999
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/tuesday-trivia-at-electric-diner-hamilton-tickets-1979482697033",
+      "website": "https://www.eventbrite.ca/e/tuesday-trivia-at-electric-diner-hamilton-tickets-1979482697033",
+      "timezone": "America/Toronto"
     }
   ],
   "series": [
@@ -39117,10 +39412,10 @@
       "prize": "unknown",
       "language": "unknown",
       "evidence": {
-        "url": "https://trivianearme.net/saskatoon-sk-ca/venues/3-hall-public-house",
-        "checked": "2026-12-02"
+        "url": "https://www.eventbrite.ca/e/3-hall-public-house-thursday-night-weekly-trivia-at-7pm-tickets-1549378325279",
+        "checked": "2026-12-04"
       },
-      "validUntil": "2027-01-01"
+      "validUntil": "2027-01-31"
     },
     {
       "id": "cathedral-social-hall-saskatoon-trivia",
@@ -47334,6 +47629,921 @@
         "checked": "2026-12-03"
       },
       "validUntil": "2026-12-11"
+    },
+    {
+      "id": "kelseys-bolton-trivia-2026-12-09",
+      "venueId": "kelseys-bolton",
+      "name": "Wednesday Night Trivia at Kelsey's in Bolton",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-kelseys-in-bolton-tickets-1977192106816",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "hydraulic-hearth-buffalo-trivia-2026-12-23-1715",
+      "venueId": "hydraulic-hearth-buffalo",
+      "name": "13th Annual Festivus Trivia Challenge at Hydraulic Hearth - Seating 1",
+      "kind": "trivia",
+      "date": "2026-12-23",
+      "days": [
+        3
+      ],
+      "time": "17:15",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/13th-annual-festivus-trivia-challenge-at-hydraulic-hearth-seating-1-tickets-2005199255953",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-23"
+    },
+    {
+      "id": "hydraulic-hearth-buffalo-trivia-2026-12-23",
+      "venueId": "hydraulic-hearth-buffalo",
+      "name": "13th Annual Festivus Trivia Challenge at Hydraulic Hearth - Seating 2",
+      "kind": "trivia",
+      "date": "2026-12-23",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/13th-annual-festivus-trivia-challenge-at-hydraulic-hearth-seating-2-tickets-2005200043308",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-23"
+    },
+    {
+      "id": "real-hammer-hogs-caledonia-trivia-2026-12-07",
+      "venueId": "real-hammer-hogs-caledonia",
+      "hostId": "hub-of-trivia",
+      "name": "Monday Trivia @ THE REAL HAMMER HOGS BBQ (Caledonia)",
+      "kind": "trivia",
+      "date": "2026-12-07",
+      "days": [
+        1
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/monday-trivia-the-real-hammer-hogs-bbq-caledonia-tickets-1979481159434",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-07"
+    },
+    {
+      "id": "joyce-on-4th-calgary-trivia-2026-12-08",
+      "venueId": "joyce-on-4th-calgary",
+      "name": "Team Trivia Night at Joyce on 4th",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/team-trivia-night-at-joyce-on-4th-tickets-1996762619747",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "chimmys-edmonton-trivia-2026-12-20",
+      "venueId": "chimmys-edmonton",
+      "name": "North Edmonton Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-20",
+      "days": [
+        7
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/north-edmonton-trivia-night-tickets-2004848717483",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "kona-lakeshore-emeryville-trivia-2026-12-10",
+      "venueId": "kona-lakeshore-emeryville",
+      "name": "Gilmore Girls Trivia Night | Kōna Lakeshore",
+      "kind": "trivia",
+      "date": "2026-12-10",
+      "days": [
+        4
+      ],
+      "time": "18:30",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/gilmore-girls-trivia-night-kona-lakeshore-tickets-1999731595032",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-10"
+    },
+    {
+      "id": "kona-lakeshore-emeryville-trivia-2026-12-16",
+      "venueId": "kona-lakeshore-emeryville",
+      "name": "Christmas Movies Trivia Night | Kōna Lakeshore",
+      "kind": "trivia",
+      "date": "2026-12-16",
+      "days": [
+        3
+      ],
+      "time": "18:30",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/christmas-movies-trivia-night-kona-lakeshore-tickets-2004822718720",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-16"
+    },
+    {
+      "id": "kona-lakeshore-emeryville-trivia-2027-01-14",
+      "venueId": "kona-lakeshore-emeryville",
+      "name": "A Court of Thorns and Roses Trivia Night | Kōna Lakeshore",
+      "kind": "trivia",
+      "date": "2027-01-14",
+      "days": [
+        4
+      ],
+      "time": "18:30",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/a-court-of-thorns-and-roses-trivia-night-kona-lakeshore-tickets-1999760047133",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2027-01-14"
+    },
+    {
+      "id": "deja-vu-bar-hamilton-trivia-2026-12-08",
+      "venueId": "deja-vu-bar-hamilton",
+      "name": "Tuesday Trivia Nights at Déjà Vu",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/tuesday-trivia-nights-at-deja-vu-tickets-1998910609442",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "east-end-social-hamilton-trivia-2026-12-08",
+      "venueId": "east-end-social-hamilton",
+      "name": "Tuesday Night Trivia at East End Social in Hamilton",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/tuesday-night-trivia-at-east-end-social-in-hamilton-tickets-1980323902100",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "legion-branch-163-hamilton-trivia-2026-12-04",
+      "venueId": "legion-branch-163-hamilton",
+      "hostId": "hub-of-trivia",
+      "name": "LEGION NIGHT TRIVIA - Royal Canadian Legion 163 (Hamilton)",
+      "kind": "trivia",
+      "date": "2026-12-04",
+      "days": [
+        5
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/legion-night-trivia-royal-canadian-legion-163-hamilton-tickets-1997570081888",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-04"
+    },
+    {
+      "id": "the-commons-ottawa-trivia-2026-12-08",
+      "venueId": "the-commons-ottawa",
+      "name": "The Commons Trivia",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-commons-trivia-tickets-2005300884928",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "domaine-perrault-ottawa-trivia-2026-12-17",
+      "venueId": "domaine-perrault-ottawa",
+      "name": "Holiday Trivia at the Winery",
+      "kind": "trivia",
+      "date": "2026-12-17",
+      "days": [
+        4
+      ],
+      "time": "18:30",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/holiday-trivia-at-the-winery-tickets-2005210261872",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "pineapple-jacks-rochester-trivia-2026-12-09",
+      "venueId": "pineapple-jacks-rochester",
+      "name": "Trivia with Gorilla from 94.1 the Zone",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-with-gorilla-from-941-the-zone-tickets-2002195939954",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "bar-wellington-toronto-trivia-2026-12-09",
+      "venueId": "bar-wellington-toronto",
+      "name": "Pub Trivia at Bar Wellington Hosted By Almost Jeopardy",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "18:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/pub-trivia-at-bar-wellington-hosted-by-almost-jeopardy-tickets-2005706235342",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "bar-wellington-toronto-trivia-2026-12-23",
+      "venueId": "bar-wellington-toronto",
+      "name": "Christmas Movie Trivia at Bar Wellington Hosted By Almost Jeopardy",
+      "kind": "trivia",
+      "date": "2026-12-23",
+      "days": [
+        3
+      ],
+      "time": "18:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/christmas-movie-trivia-at-bar-wellington-hosted-by-almost-jeopardy-tickets-2004592348677",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-23"
+    },
+    {
+      "id": "moms-basement-toronto-trivia-2026-12-29",
+      "venueId": "moms-basement-toronto",
+      "name": "FEATURE PRESENTATION Movie Trivia @ Mom's Basement",
+      "kind": "trivia",
+      "date": "2026-12-29",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/feature-presentation-movie-trivia-moms-basement-tickets-1980501038921",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "simply-delicious-vancouver-trivia-2026-12-08",
+      "venueId": "simply-delicious-vancouver",
+      "name": "BINGPOT! Trivia Game Show - Main Street Vancouver",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/bingpot-trivia-game-show-main-street-vancouver-tickets-2005174984356",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "time-out-market-vancouver-trivia-2026-12-08",
+      "venueId": "time-out-market-vancouver",
+      "name": "Time Out Tuesdays: Drag Trivia",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/time-out-tuesdays-drag-trivia-registration-2004604857090",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "time-out-market-vancouver-trivia-2026-12-15",
+      "venueId": "time-out-market-vancouver",
+      "name": "Time Out Tuesdays: Trivia",
+      "kind": "trivia",
+      "date": "2026-12-15",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/time-out-tuesdays-trivia-registration-2004612805865",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-15"
+    },
+    {
+      "id": "time-out-market-vancouver-trivia-2026-12-22",
+      "venueId": "time-out-market-vancouver",
+      "name": "Time Out Tuesdays: Trivia",
+      "kind": "trivia",
+      "date": "2026-12-22",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/time-out-tuesdays-trivia-registration-2004612919204",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "time-out-market-vancouver-trivia-2026-12-29",
+      "venueId": "time-out-market-vancouver",
+      "name": "Time Out Tuesdays: Trivia",
+      "kind": "trivia",
+      "date": "2026-12-29",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/time-out-tuesdays-trivia-registration-2004612995432",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "time-out-market-vancouver-trivia-2027-01-12",
+      "venueId": "time-out-market-vancouver",
+      "name": "Time Out Tuesdays: Drag Trivia",
+      "kind": "trivia",
+      "date": "2027-01-12",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/time-out-tuesdays-drag-trivia-registration-2004610203080",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2027-01-12"
+    },
+    {
+      "id": "electric-diner-hamilton-trivia-2026-12-08",
+      "venueId": "electric-diner-hamilton",
+      "hostId": "hub-of-trivia",
+      "name": "Tuesday Trivia at Electric Diner (Hamilton)",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "20:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/tuesday-trivia-at-electric-diner-hamilton-tickets-1979482697033",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "board-room-game-cafe-halifax-trivia-2026-12-16",
+      "venueId": "board-room-game-cafe-halifax",
+      "name": "Board Room Trivia: MUPPET'S CHRISTMAS CAROL EDITION!",
+      "kind": "trivia",
+      "date": "2026-12-16",
+      "days": [
+        3
+      ],
+      "time": "18:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/board-room-trivia-muppets-christmas-carol-edition-registration-2004332857532",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-16"
+    },
+    {
+      "id": "board-room-game-cafe-halifax-trivia-2026-12-16-2100",
+      "venueId": "board-room-game-cafe-halifax",
+      "name": "Board Room Trivia: MUPPET'S CHRISTMAS CAROL EDITION! 9PM!",
+      "kind": "trivia",
+      "date": "2026-12-16",
+      "days": [
+        3
+      ],
+      "time": "21:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/board-room-trivia-muppets-christmas-carol-edition-9pm-registration-2005430845644",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-16"
+    },
+    {
+      "id": "boston-pizza-barton-trivia-2026-12-09",
+      "venueId": "boston-pizza-barton",
+      "hostId": "hub-of-trivia",
+      "name": "THE OFFICE Trivia Night - Holiday Edition! - BostonPizza (Centre on Barton)",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-office-trivia-night-holiday-edition-bostonpizza-centre-on-barton-tickets-2003687466149",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "snooty-fox-trivia-2026-12-07",
+      "venueId": "snooty-fox",
+      "name": "Monday & Wednesday Night Trivia at The Snooty Fox in Hamilton",
+      "kind": "trivia",
+      "date": "2026-12-07",
+      "days": [
+        1
+      ],
+      "time": "18:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/monday-wednesday-night-trivia-at-the-snooty-fox-in-hamilton-tickets-1332315173549",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-07"
+    },
+    {
+      "id": "hyatt-place-kelowna-kelowna-trivia-2026-12-08",
+      "venueId": "hyatt-place-kelowna-kelowna",
+      "name": "Trivia, Tacos and Tequila",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-tacos-and-tequila-tickets-2005116080172",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "hyatt-place-kelowna-kelowna-trivia-2026-12-15",
+      "venueId": "hyatt-place-kelowna-kelowna",
+      "name": "Trivia, Tacos and Tequila",
+      "kind": "trivia",
+      "date": "2026-12-15",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-tacos-and-tequila-tickets-2005116088196",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-15"
+    },
+    {
+      "id": "hyatt-place-kelowna-kelowna-trivia-2026-12-22",
+      "venueId": "hyatt-place-kelowna-kelowna",
+      "name": "Trivia, Tacos and Tequila",
+      "kind": "trivia",
+      "date": "2026-12-22",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-tacos-and-tequila-tickets-2005116107253",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-22"
+    },
+    {
+      "id": "hyatt-place-kelowna-kelowna-trivia-2026-12-29",
+      "venueId": "hyatt-place-kelowna-kelowna",
+      "name": "Trivia, Tacos & Tequila: Christmas Edition",
+      "kind": "trivia",
+      "date": "2026-12-29",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-tacos-tequila-christmas-edition-tickets-2005116116280",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-29"
+    },
+    {
+      "id": "hyatt-place-kelowna-kelowna-trivia-2027-01-05",
+      "venueId": "hyatt-place-kelowna-kelowna",
+      "name": "Trivia, Tacos and Tequila",
+      "kind": "trivia",
+      "date": "2027-01-05",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-tacos-and-tequila-tickets-2005483011674",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2027-01-05"
+    },
+    {
+      "id": "hyatt-place-kelowna-kelowna-trivia-2027-01-12",
+      "venueId": "hyatt-place-kelowna-kelowna",
+      "name": "Trivia, Tacos and Tequila",
+      "kind": "trivia",
+      "date": "2027-01-12",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-tacos-and-tequila-tickets-2005913974696",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2027-01-12"
+    },
+    {
+      "id": "hyatt-place-kelowna-kelowna-trivia-2027-01-19",
+      "venueId": "hyatt-place-kelowna-kelowna",
+      "name": "Trivia, Tacos and Tequila: National Popcorn Day",
+      "kind": "trivia",
+      "date": "2027-01-19",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-tacos-and-tequila-national-popcorn-day-tickets-2005914577499",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2027-01-19"
+    },
+    {
+      "id": "hyatt-place-kelowna-kelowna-trivia-2027-01-26",
+      "venueId": "hyatt-place-kelowna-kelowna",
+      "name": "Trivia, Tacos and Tequila",
+      "kind": "trivia",
+      "date": "2027-01-26",
+      "days": [
+        2
+      ],
+      "time": "18:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-tacos-and-tequila-tickets-2005919127107",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2027-01-26"
+    },
+    {
+      "id": "lock-34-lockport-trivia-2026-12-13-1000",
+      "venueId": "lock-34-lockport",
+      "name": "Harry Potter DJ Trivia- Magic & Mimosas",
+      "kind": "trivia",
+      "date": "2026-12-13",
+      "days": [
+        7
+      ],
+      "time": "10:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/harry-potter-dj-trivia-magic-mimosas-tickets-2005222984927",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-13"
+    },
+    {
+      "id": "cafe-la-ligne-verte-montreal-trivia-2026-12-09",
+      "venueId": "cafe-la-ligne-verte-montreal",
+      "name": "Le Grand N'importe QUIZZ",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/le-grand-nimporte-quizz-tickets-2005713064769",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "prescott-ottawa-trivia-2027-01-05",
+      "venueId": "prescott-ottawa",
+      "name": "BROOKLYN NINE NINE Trivia Night - The Prescott (Ottawa)",
+      "kind": "trivia",
+      "date": "2027-01-05",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/brooklyn-nine-nine-trivia-night-the-prescott-ottawa-tickets-2005633675313",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2027-01-05"
+    },
+    {
+      "id": "prescott-ottawa-trivia-2027-01-19",
+      "venueId": "prescott-ottawa",
+      "name": "SEINFELD Trivia Night - The Prescott (Ottawa)",
+      "kind": "trivia",
+      "date": "2027-01-19",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/seinfeld-trivia-night-the-prescott-ottawa-tickets-2005633678322",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2027-01-19"
+    },
+    {
+      "id": "hemingways-trivia-2026-12-07",
+      "venueId": "hemingways",
+      "name": "Christmas Movie Trivia (1st Night)",
+      "kind": "trivia",
+      "date": "2026-12-07",
+      "days": [
+        1
+      ],
+      "time": "18:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/christmas-movie-trivia-1st-night-tickets-2004495751753",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-07"
+    },
+    {
+      "id": "hemingways-trivia-2026-12-14",
+      "venueId": "hemingways",
+      "name": "Christmas Movie Trivia (2nd Night)",
+      "kind": "trivia",
+      "date": "2026-12-14",
+      "days": [
+        1
+      ],
+      "time": "18:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/christmas-movie-trivia-2nd-night-tickets-2004495916245",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-14"
+    },
+    {
+      "id": "hemingways-trivia-2026-12-21",
+      "venueId": "hemingways",
+      "name": "Christmas Movie Trivia (3rd Night)",
+      "kind": "trivia",
+      "date": "2026-12-21",
+      "days": [
+        1
+      ],
+      "time": "18:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/christmas-movie-trivia-3rd-night-tickets-2004495994479",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-21"
+    },
+    {
+      "id": "left-field-leslieville-trivia-2026-12-11",
+      "venueId": "left-field-leslieville",
+      "name": "TryHard Trivia: Muppets",
+      "kind": "trivia",
+      "date": "2026-12-11",
+      "days": [
+        5
+      ],
+      "time": "20:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/tryhard-trivia-muppets-tickets-2004125855383",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-11"
+    },
+    {
+      "id": "left-field-leslieville-trivia-2027-01-21",
+      "venueId": "left-field-leslieville",
+      "name": "West Wing Trivia At Leslieville",
+      "kind": "trivia",
+      "date": "2027-01-21",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/west-wing-trivia-at-leslieville-tickets-2005481108983",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2027-01-21"
+    },
+    {
+      "id": "bimini-s-since-1975-vancouver-trivia-2026-12-19",
+      "venueId": "bimini-s-since-1975-vancouver",
+      "name": "Pop Culture & Love Island themed Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-19",
+      "days": [
+        6
+      ],
+      "time": "18:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/pop-culture-love-island-themed-trivia-night-tickets-2005162093800",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2026-12-19"
+    },
+    {
+      "id": "red-tape-brewery-trivia-tuesday",
+      "venueId": "red-tape-brewery",
+      "name": "Trivia Tuesday",
+      "kind": "trivia",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-tuesday-at-red-tape-brewery-tickets-2005041358678",
+        "checked": "2026-12-04"
+      },
+      "validUntil": "2027-01-31"
     }
   ],
   "hosts": [

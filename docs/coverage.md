@@ -387,3 +387,11 @@ The 50 dated nights expiring by December 10 were checked against their sources f
 - **Venue pages**: Broadway Prince of Wales (December 17), Bar Rendez-vous Val-d'Or (December 16; the page says twice monthly).
 - No newer dates yet: SpeedQuizzing (Finger Lakes Beer Co, Wegmans Canandaigua, Lake Life), Quayle's (Big Dumb Face), La Korrigane, La Forge, Devil May Care, Kincardine Legion, and the allevents.in listings.
 - Not reachable: blct.ca, sudbury.news, brandondowntown.biz (connection failed); High Park Brewery's calendar page shows a Cloudflare challenge.
+
+## December 4: Eventbrite organizer sweep
+
+Every Eventbrite organizer seen in earlier trivia searches (343) had its organizer page read once. Upcoming in-person trivia events through January were matched to catalog venues by distance and name.
+
+- 97 events were already covered.
+- Added: 17 new venues, including Joyce on 4th (Calgary), Chimmy's (Edmonton), Kōna Lakeshore (Emeryville), Déjà Vu, East End Social, Electric Diner and Legion Branch 163 (Hamilton), The Commons and Domaine Perrault (Ottawa), Bar Wellington and Mom's Basement (Toronto), Simply Delicious and Time Out Market (Vancouver), Hydraulic Hearth (Buffalo) and Pineapple Jack's (Rochester). Also new dates at 10 existing venues and a weekly Tuesday at Red Tape Brewery, whose page says "every Tuesday"; Red Tape now has a pin from Eventbrite's address coordinates.
+- Left out: library, church, college, curling club and community centre events, singles mixers, corporate socials, paint nights, a Chick-fil-A, a casino, a retail store, and a monthly game café.
