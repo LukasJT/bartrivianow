@@ -19517,6 +19517,59 @@
       "locationEvidence": "https://www.eventbrite.ca/e/question-everything-trivia-national-at-the-well-well-strike-me-down-tickets-2004491831026",
       "website": "https://www.eventbrite.ca/e/question-everything-trivia-national-at-the-well-well-strike-me-down-tickets-2004491831026",
       "timezone": "America/Toronto"
+    },
+    {
+      "id": "saint-johns-tavern-toronto",
+      "name": "Saint John’s Tavern",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "117 John Street",
+      "regions": [
+        "gta",
+        "horseshoe"
+      ],
+      "point": [
+        43.6481345,
+        -79.3901668
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/1320469242049",
+      "website": "https://www.eventbrite.ca/e/1320469242049",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "melanie-pringles-whitby",
+      "name": "Melanie Pringles",
+      "city": "Whitby",
+      "province": "ON",
+      "address": "80 Thickson Road South",
+      "regions": [
+        "gta",
+        "horseshoe"
+      ],
+      "point": [
+        43.8828303,
+        -78.9126498
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/2003896448220",
+      "website": "https://www.eventbrite.ca/e/2003896448220",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "smittys-steinbach",
+      "name": "Smitty’s Steinbach",
+      "city": "Steinbach",
+      "province": "MB",
+      "address": "145 Park Road West",
+      "regions": [
+        "steinbach"
+      ],
+      "point": [
+        49.545669,
+        -96.691288
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/1989662953454",
+      "website": "https://www.eventbrite.ca/e/1989662953454",
+      "timezone": "America/Winnipeg"
     }
   ],
   "series": [
@@ -46996,6 +47049,291 @@
         "checked": "2026-12-03"
       },
       "validUntil": "2026-12-30"
+    },
+    {
+      "id": "broadway-prince-of-wales-holiday-trivia-2026-12-17",
+      "venueId": "broadway-prince-of-wales",
+      "name": "Holiday Trivia",
+      "kind": "trivia",
+      "date": "2026-12-17",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.broadwayprince.com/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "boston-pizza-waterdown-trivia-2026-12-08",
+      "venueId": "boston-pizza-waterdown",
+      "name": "Home Alone/Elf Trivia",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://events.bostonpizza.com/events/details/boston-pizza-waterdown-presents-home-aloneelf-trivia/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "bar-rendez-vous-val-dor-trivia-2026-12-16",
+      "venueId": "bar-rendez-vous-val-dor",
+      "name": "Soirée Quiz de Val-d’Or",
+      "kind": "trivia",
+      "date": "2026-12-16",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.tourismevaldor.com/evenement/soiree-quiz-de-val-dor-bar-rendez-vous-6/",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-16"
+    },
+    {
+      "id": "st-louis-bar-grill-dartmouth-jeopardy-2026-12-10",
+      "venueId": "st-louis-bar-grill-dartmouth",
+      "name": "Jeopardy Trivia",
+      "kind": "trivia",
+      "date": "2026-12-10",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/2003553162443",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-10"
+    },
+    {
+      "id": "perth-brewery-2027-01-14",
+      "venueId": "perth-brewery",
+      "name": "January Trivia Night",
+      "kind": "trivia",
+      "date": "2027-01-14",
+      "days": [
+        4
+      ],
+      "time": "18:00",
+      "end": "19:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/2004740473723",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-14"
+    },
+    {
+      "id": "boston-pizza-ajax-trivia-2027-01-12",
+      "venueId": "boston-pizza-ajax",
+      "hostId": "hub-of-trivia",
+      "name": "Disney Trivia Night",
+      "kind": "trivia",
+      "date": "2027-01-12",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/2005802611606",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2027-01-12"
+    },
+    {
+      "id": "anderson-mcu-2026-12-17",
+      "venueId": "anderson",
+      "name": "Andy’s Trivia Night: MCU",
+      "kind": "trivia",
+      "date": "2026-12-17",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "end": "22:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/2005048457912",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "eastbound-brewing-music-trivia-2026-12-04",
+      "venueId": "eastbound-brewing",
+      "hostId": "quizmaster-jess",
+      "name": "Music Trivia",
+      "kind": "trivia",
+      "date": "2026-12-04",
+      "days": [
+        5
+      ],
+      "time": "18:30",
+      "end": "21:30",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/1982395655771",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-04"
+    },
+    {
+      "id": "eastbound-brewing-gilmore-girls-2026-12-16",
+      "venueId": "eastbound-brewing",
+      "hostId": "quizmaster-jess",
+      "name": "Gilmore Girls Trivia",
+      "kind": "trivia",
+      "date": "2026-12-16",
+      "days": [
+        3
+      ],
+      "time": "18:30",
+      "end": "20:30",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/2004731435690",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-16"
+    },
+    {
+      "id": "cassette-gladstone-house-trivia-2026-12-08",
+      "venueId": "cassette-gladstone-house",
+      "hostId": "quizmaster-jess",
+      "name": "Christmas Movies Trivia",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "18:30",
+      "end": "21:30",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/2004608339506",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "black-sheep-toronto-trivia-2026-12-14",
+      "venueId": "black-sheep-toronto",
+      "hostId": "quizmaster-jess",
+      "name": "Adults Trivia",
+      "kind": "trivia",
+      "date": "2026-12-14",
+      "days": [
+        1
+      ],
+      "time": "18:30",
+      "end": "21:30",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/2004903414082",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-14"
+    },
+    {
+      "id": "saint-johns-tavern-toronto-trivia-2026-12-14",
+      "venueId": "saint-johns-tavern-toronto",
+      "hostId": "quizmaster-jess",
+      "name": "Tavern Trivia",
+      "kind": "trivia",
+      "date": "2026-12-14",
+      "days": [
+        1
+      ],
+      "time": "18:30",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/1320469242049",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-14"
+    },
+    {
+      "id": "melanie-pringles-whitby-trivia-2026-12-15",
+      "venueId": "melanie-pringles-whitby",
+      "hostId": "hub-of-trivia",
+      "name": "Disney Christmas Trivia Night",
+      "kind": "trivia",
+      "date": "2026-12-15",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/2003896448220",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-15"
+    },
+    {
+      "id": "smittys-steinbach-2026-12-11",
+      "venueId": "smittys-steinbach",
+      "hostId": "proper-pub-quiz",
+      "name": "The Proper Pub Quiz",
+      "kind": "trivia",
+      "date": "2026-12-11",
+      "days": [
+        5
+      ],
+      "time": "19:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/1989662953454",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-11"
     }
   ],
   "hosts": [

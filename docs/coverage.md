@@ -377,3 +377,13 @@ Re-fetched the venue and host pages behind 184 weekly schedules due to expire th
 - TriviaTO (triviatoronto.ca directory): 50+ Toronto listings compared against the catalog; nearly all were already listed. New: Granite Brewery (Twin Town Trivia's Brainbusters, Dec 8, from Tock) and High Park Brewery (Twin Town Trivia, Dec 9, from the brewery's public Google Calendar).
 - Question Everything Eventbrite organizer page: added weekly Wednesday series at STACKT Market (through Dec 23) and National at The Well (through Dec 30).
 - Not used: Trivia Hall of Fame's Ottawa list (states it is as of April 2024), Binge Thinkers (calendar already fully covered), letsgotoday.app (generic citywide entries), Tallboys/Black Lab/Guild House/Offworld (no current source), Lost Craft events calendar (404).
+
+## December 3: refreshing expiring dated nights
+
+The 50 dated nights expiring by December 10 were checked against their sources for newer dates.
+
+- **Eventbrite organizer pages** (Quizmaster Jess, Hub of Trivia, Proper Pub Quiz, Perth Brewery, Anderson Craft Ales, the Halifax Jeopardy host): new dates at Eastbound Brewing, Cassette, Black Sheep, St. Louis Dartmouth, Perth Brewery (January), Anderson Craft Ales and Boston Pizza Ajax (January). Three new venues: Saint John's Tavern (Toronto), Melanie Pringles (Whitby) and Smitty's Steinbach.
+- **Boston Pizza events feed**: Waterdown, December 8.
+- **Venue pages**: Broadway Prince of Wales (December 17), Bar Rendez-vous Val-d'Or (December 16; the page says twice monthly).
+- No newer dates yet: SpeedQuizzing (Finger Lakes Beer Co, Wegmans Canandaigua, Lake Life), Quayle's (Big Dumb Face), La Korrigane, La Forge, Devil May Care, Kincardine Legion, and the allevents.in listings.
+- Not reachable: blct.ca, sudbury.news, brandondowntown.biz (connection failed); High Park Brewery's calendar page shows a Cloudflare challenge.
