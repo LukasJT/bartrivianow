@@ -371,3 +371,9 @@ Re-fetched the venue and host pages behind 184 weekly schedules due to expire th
 - Pub Quiz Québec's venue list was re-crawled; every venue with a current schedule on its own site was already in the catalog.
 - SpeedQuizzing (new host source): its live map had no Canadian quizzes. Added 15 weekly and 4 dated quizzes in existing New York and Denver zones, each from the venue's SpeedQuizzing page, with Census geocoder points. Skipped Littleton Brew Co. and Living the Dream (no start time), venues outside existing zones, and Tipsy Fox Owen Sound (schedule marked unconfirmed).
 - DuckDuckGo returned its bot check; not retried. Discover Saint John and Quidi Vidi Brewery pages also block automated access.
+
+## December 3: more host sources
+
+- TriviaTO (triviatoronto.ca directory): 50+ Toronto listings compared against the catalog; nearly all were already listed. New: Granite Brewery (Twin Town Trivia's Brainbusters, Dec 8, from Tock) and High Park Brewery (Twin Town Trivia, Dec 9, from the brewery's public Google Calendar).
+- Question Everything Eventbrite organizer page: added weekly Wednesday series at STACKT Market (through Dec 23) and National at The Well (through Dec 30).
+- Not used: Trivia Hall of Fame's Ottawa list (states it is as of April 2024), Binge Thinkers (calendar already fully covered), letsgotoday.app (generic citywide entries), Tallboys/Black Lab/Guild House/Offworld (no current source), Lost Craft events calendar (404).

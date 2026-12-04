@@ -19449,6 +19449,74 @@
       "locationEvidence": "https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?benchmark=Public_AR_Current&format=json&address=75%20East%20Court%20Street%2C%20Cortland%2C%20NY%2013045",
       "website": "https://www.speedquizzing.com/pub-quiz/mojoes-books-brews-cortland-18440/",
       "timezone": "America/New_York"
+    },
+    {
+      "id": "granite-brewery-toronto",
+      "name": "Granite Brewery",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "245 Eglinton Avenue East",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.708278,
+        -79.39088
+      ],
+      "locationEvidence": "https://geolocator.api.geo.ca/?q=245%20Eglinton%20Avenue%20East%2C%20Toronto&lang=en&keys=locate,nominatim",
+      "website": "https://granitebrewery.ca/",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "high-park-brewery-toronto",
+      "name": "High Park Brewery",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "839 Runnymede Road",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.6699,
+        -79.483928
+      ],
+      "locationEvidence": "https://geolocator.api.geo.ca/?q=839%20Runnymede%20Road%2C%20Toronto&lang=en&keys=locate,nominatim",
+      "website": "https://highparkbrewery.com/",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "stackt-market-toronto",
+      "name": "STACKT Market",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "28 Bathurst Street",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.64083,
+        -79.402492
+      ],
+      "locationEvidence": "https://geolocator.api.geo.ca/?q=28%20Bathurst%20Street%2C%20Toronto&lang=en&keys=locate,nominatim",
+      "website": "https://stackt.ca/",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "national-at-the-well-toronto",
+      "name": "National at The Well",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "486 Front Street West",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.642503,
+        -79.39658
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/question-everything-trivia-national-at-the-well-well-strike-me-down-tickets-2004491831026",
+      "website": "https://www.eventbrite.ca/e/question-everything-trivia-national-at-the-well-well-strike-me-down-tickets-2004491831026",
+      "timezone": "America/Toronto"
     }
   ],
   "series": [
@@ -46847,6 +46915,87 @@
         "checked": "2026-12-03"
       },
       "validUntil": "2026-12-14"
+    },
+    {
+      "id": "granite-brewery-toronto-brainbusters-2026-12-08",
+      "venueId": "granite-brewery-toronto",
+      "hostId": "twin-town-trivia",
+      "name": "Brainbusters General Trivia",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "free",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.exploretock.com/granite-brewery-toronto/event/620645",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "high-park-brewery-toronto-twin-town-2026-12-09",
+      "venueId": "high-park-brewery-toronto",
+      "hostId": "twin-town-trivia",
+      "name": "Twin Town Trivia",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://highparkbrewery.com/pages/events-calendar",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "stackt-market-toronto-trivia",
+      "venueId": "stackt-market-toronto",
+      "hostId": "question-everything",
+      "name": "Question Everything Holiday Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "end": "22:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/question-everything-trivia-stackt-market-ho-ho-ho-liday-trivia-tickets-1235328995279",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-23"
+    },
+    {
+      "id": "national-at-the-well-toronto-trivia",
+      "venueId": "national-at-the-well-toronto",
+      "hostId": "question-everything",
+      "name": "Question Everything Trivia",
+      "kind": "trivia",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "end": "22:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/question-everything-trivia-national-at-the-well-well-strike-me-down-tickets-2004491831026",
+        "checked": "2026-12-03"
+      },
+      "validUntil": "2026-12-30"
     }
   ],
   "hosts": [
@@ -47154,6 +47303,11 @@
       "id": "speedquizzing",
       "name": "SpeedQuizzing",
       "website": "https://www.speedquizzing.com/"
+    },
+    {
+      "id": "twin-town-trivia",
+      "name": "Twin Town Trivia",
+      "website": "https://www.exploretock.com/granite-brewery-toronto/event/620645"
     }
   ],
   "exceptions": [
