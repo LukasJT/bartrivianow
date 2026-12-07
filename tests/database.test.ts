@@ -11,7 +11,7 @@ test('PostGIS search and private correction queue work on the production migrati
   await db.exec('create role anon; create role authenticated; create role service_role bypassrls;');
   const migration=await readFile(new URL('../supabase/migrations/202611160001_catalog.sql',import.meta.url),'utf8');
   await db.exec(migration);
-  const sql=execFileSync(process.execPath,['tools/export-sql.ts'],{encoding:'utf8'});
+  const sql=execFileSync(process.execPath,['tools/export-sql.ts'],{encoding:'utf8',maxBuffer:64*1024*1024});
   await db.exec(sql);
   // Fixed dates exercise the actual spatial join regardless of when the pilot catalog expires.
   await db.exec(`insert into public.occurrences (id,series_id,recurrence_key,local_date,starts_at,status) values
