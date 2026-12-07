@@ -395,3 +395,11 @@ Every Eventbrite organizer seen in earlier trivia searches (343) had its organiz
 - 97 events were already covered.
 - Added: 17 new venues, including Joyce on 4th (Calgary), Chimmy's (Edmonton), Kōna Lakeshore (Emeryville), Déjà Vu, East End Social, Electric Diner and Legion Branch 163 (Hamilton), The Commons and Domaine Perrault (Ottawa), Bar Wellington and Mom's Basement (Toronto), Simply Delicious and Time Out Market (Vancouver), Hydraulic Hearth (Buffalo) and Pineapple Jack's (Rochester). Also new dates at 10 existing venues and a weekly Tuesday at Red Tape Brewery, whose page says "every Tuesday"; Red Tape now has a pin from Eventbrite's address coordinates.
 - Left out: library, church, college, curling club and community centre events, singles mixers, corporate socials, paint nights, a Chick-fil-A, a casino, a retail store, and a monthly game café.
+
+## December 7: Eventbrite and allevents.in place sweep
+
+Every place in the PE, NB, NS, NL, AB, SK, BC and ON places list (4,456 unique towns) was searched once on Eventbrite and allevents.in for trivia. Upcoming in-person events were matched to catalog venues by distance and name; 254 were already covered.
+
+- Added 19 new venues: The Roxy Cabaret, The Anza Club and the Commercial Drive Legion (Vancouver), The Mint (Victoria), Tapworks Brewing (Gibsons), Backeddy Pub (Egmont), Witchcraft Beer Market (Maple Ridge), The Sage Pub (Osoyoos), The Dudley (Prince George), Whalley Legion (Surrey), White Rock Legion, Sage & Fern Lounge (Winnipeg), St. Louis Barrie, The Wye (Iroquois Falls), The Firehall (Oakville), and O'Grady's On Church, The Lodge, Long Branch Legion and The Jay Bar (Toronto). Also 15 new dates at 13 existing venues, and Gaggling Goose's weekly Wednesday extended because its listing says "every Wednesday".
+- allevents.in times come from each event page. All entries are dated, not weekly, unless noted.
+- Left out: events whose venue name could not be confirmed from the listing, dates more than 60 days out, a mismatched-weekday listing (Hardy John's), and library, church, community centre, golf club, zoo, casino, paint-night, singles, corporate and watch-party events.

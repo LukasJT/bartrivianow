@@ -19865,6 +19865,331 @@
       "locationEvidence": "https://www.eventbrite.ca/e/tuesday-trivia-at-electric-diner-hamilton-tickets-1979482697033",
       "website": "https://www.eventbrite.ca/e/tuesday-trivia-at-electric-diner-hamilton-tickets-1979482697033",
       "timezone": "America/Toronto"
+    },
+    {
+      "id": "roxy-cabaret-vancouver",
+      "name": "The Roxy Cabaret",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "932 Granville Street",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.279671,
+        -123.121819
+      ],
+      "locationEvidence": "https://allevents.in/vancouver/throne-of-glass-trivia-series-night-5-tower-of-dawn/200031000616325",
+      "website": "https://allevents.in/vancouver/throne-of-glass-trivia-series-night-5-tower-of-dawn/200031000616325",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "the-mint-victoria",
+      "name": "The Mint",
+      "city": "Victoria",
+      "province": "BC",
+      "address": "1414 Douglas Street",
+      "regions": [
+        "victoria"
+      ],
+      "point": [
+        48.42757,
+        -123.365067
+      ],
+      "locationEvidence": "https://allevents.in/victoria/themed-trivia-night-harry-potter-books-edition-at-the-mint-victoria-bc/200031017899210",
+      "website": "https://allevents.in/victoria/themed-trivia-night-harry-potter-books-edition-at-the-mint-victoria-bc/200031017899210",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "ogradys-on-church-toronto",
+      "name": "O'Grady's On Church",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "518 Church Street",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.6644927,
+        -79.3806306
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/the-avengers-and-marvel-trivia-tickets-2003428716221",
+      "website": "https://www.eventbrite.ca/e/the-avengers-and-marvel-trivia-tickets-2003428716221",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "the-lodge-church-toronto",
+      "name": "The Lodge",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "518a Church Street",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.6644757,
+        -79.3807218
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/day-thinking-brunch-trivia-hockey-trivia-tickets-2003532392319",
+      "website": "https://www.eventbrite.ca/e/day-thinking-brunch-trivia-hockey-trivia-tickets-2003532392319",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "tapworks-brewing-gibsons",
+      "name": "Tapworks Brewing Company",
+      "city": "Gibsons",
+      "province": "BC",
+      "address": "537 Cruice Lane",
+      "regions": [
+        "seatosky"
+      ],
+      "point": [
+        49.402699,
+        -123.504738
+      ],
+      "locationEvidence": "https://allevents.in/gibsons/tapworks-trivia/200031151972645",
+      "website": "https://allevents.in/gibsons/tapworks-trivia/200031151972645",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "witchcraft-beer-market-maple-ridge",
+      "name": "Witchcraft Beer Market and Bistro",
+      "city": "Maple Ridge",
+      "province": "BC",
+      "address": "22648 Dewdney Trunk Road",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.220161,
+        -122.594879
+      ],
+      "locationEvidence": "https://allevents.in/maple-ridge/sex-drugs-and-rock-and-roll-trivia/200031122753924",
+      "website": "https://allevents.in/maple-ridge/sex-drugs-and-rock-and-roll-trivia/200031122753924",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "sage-pub-osoyoos",
+      "name": "The Sage Pub",
+      "city": "Osoyoos",
+      "province": "BC",
+      "address": "6403 Cottonwood Drive",
+      "regions": [
+        "okanagan"
+      ],
+      "point": [
+        49.030659,
+        -119.448921
+      ],
+      "locationEvidence": "https://allevents.in/osoyoos/osoyoos-bc-the-sage-pub-tuesday-night-trivia/200031193189619",
+      "website": "https://allevents.in/osoyoos/osoyoos-bc-the-sage-pub-tuesday-night-trivia/200031193189619",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "backeddy-pub-egmont",
+      "name": "Backeddy Pub",
+      "city": "Egmont",
+      "province": "BC",
+      "address": "16660 Backeddy Road",
+      "regions": [
+        "seatosky"
+      ],
+      "point": [
+        49.75676,
+        -123.939911
+      ],
+      "locationEvidence": "https://allevents.in/powell-river/trivia-night-at-the-backeddy-pub/200031002778028",
+      "website": "https://allevents.in/powell-river/trivia-night-at-the-backeddy-pub/200031002778028",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "the-dudley-prince-george",
+      "name": "The Dudley",
+      "city": "Prince George",
+      "province": "BC",
+      "address": "5787 Albert Place",
+      "regions": [
+        "princegeorge"
+      ],
+      "point": [
+        53.865978,
+        -122.769791
+      ],
+      "locationEvidence": "https://allevents.in/prince-george/trivia-night-at-the-dudley/200030960133916",
+      "website": "https://allevents.in/prince-george/trivia-night-at-the-dudley/200030960133916",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "whalley-legion-229-surrey",
+      "name": "Royal Canadian Legion Whalley Branch 229",
+      "city": "Surrey",
+      "province": "BC",
+      "address": "10757 135A Street",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.19828,
+        -122.846931
+      ],
+      "locationEvidence": "https://allevents.in/surrey/trivia-thursdays-at-the-whalley-legion/200031149512706",
+      "website": "https://allevents.in/surrey/trivia-thursdays-at-the-whalley-legion/200031149512706",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "legion-2205-commercial-vancouver",
+      "name": "Royal Canadian Legion (2205 Commercial Drive)",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "2205 Commercial Drive",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.2649018,
+        -123.0701046
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/the-ultimate-trivia-challenge-4500-in-prizes-tickets-2004504010455",
+      "website": "https://www.eventbrite.ca/e/the-ultimate-trivia-challenge-4500-in-prizes-tickets-2004504010455",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "anza-club-vancouver",
+      "name": "The Anza Club",
+      "city": "Vancouver",
+      "province": "BC",
+      "address": "3 West 8th Avenue",
+      "regions": [
+        "vancouver"
+      ],
+      "point": [
+        49.2639404,
+        -123.1050462
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/video-game-trivia-tickets-2005712603389",
+      "website": "https://www.eventbrite.ca/e/video-game-trivia-tickets-2005712603389",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "white-rock-legion-8",
+      "name": "Royal Canadian Legion White Rock Branch 8",
+      "city": "White Rock",
+      "province": "BC",
+      "address": "2290 152nd Street",
+      "regions": [
+        "fraservalley"
+      ],
+      "point": [
+        49.026154,
+        -122.796074
+      ],
+      "locationEvidence": "https://allevents.in/white-rock/trivia-tuesdays-at-the-white-rock-legion/200031081379229",
+      "website": "https://allevents.in/white-rock/trivia-tuesdays-at-the-white-rock-legion/200031081379229",
+      "timezone": "America/Vancouver"
+    },
+    {
+      "id": "sage-and-fern-lounge-winnipeg",
+      "name": "Sage & Fern Lounge",
+      "city": "Winnipeg",
+      "province": "MB",
+      "address": "777 Pritchard Avenue",
+      "regions": [
+        "winnipeg"
+      ],
+      "point": [
+        49.9204257,
+        -97.15614889999999
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/trivia-night-at-sagefern-lounge-tickets-2005668406194",
+      "website": "https://www.eventbrite.ca/e/trivia-night-at-sagefern-lounge-tickets-2005668406194",
+      "timezone": "America/Winnipeg"
+    },
+    {
+      "id": "st-louis-barrie-veterans",
+      "name": "St. Louis Bar & Grill Barrie",
+      "city": "Barrie",
+      "province": "ON",
+      "address": "494 Veterans Drive, Unit 1",
+      "regions": [
+        "simcoe"
+      ],
+      "point": [
+        44.33783,
+        -79.70079
+      ],
+      "locationEvidence": "https://allevents.in/barrie/wednesday-night-trivia/200031149242142",
+      "website": "https://allevents.in/barrie/wednesday-night-trivia/200031149242142",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "the-wye-iroquois-falls",
+      "name": "The Wye Bar & Grill",
+      "city": "Iroquois Falls",
+      "province": "ON",
+      "address": "249 Cambridge Avenue",
+      "regions": [
+        "timmins"
+      ],
+      "point": [
+        48.764122,
+        -80.681
+      ],
+      "locationEvidence": "https://allevents.in/iroquois-falls/christmas-trivia-the-wye/100002005944101807",
+      "website": "https://allevents.in/iroquois-falls/christmas-trivia-the-wye/100002005944101807",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "the-firehall-oakville",
+      "name": "The Firehall",
+      "city": "Oakville",
+      "province": "ON",
+      "address": "2390 Lakeshore Road West",
+      "regions": [
+        "gta",
+        "horseshoe"
+      ],
+      "point": [
+        43.3957914,
+        -79.7096858
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-the-firehall-in-oakville-tickets-2005597248359",
+      "website": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-the-firehall-in-oakville-tickets-2005597248359",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "long-branch-legion-101-toronto",
+      "name": "Royal Canadian Legion Branch 101 (Long Branch)",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "3850 Lake Shore Boulevard West",
+      "regions": [
+        "gta"
+      ],
+      "point": [
+        43.5909985,
+        -79.5451283
+      ],
+      "locationEvidence": "https://www.eventbrite.ca/e/trivia-at-long-branch-legion-tickets-2005999826481",
+      "website": "https://www.eventbrite.ca/e/trivia-at-long-branch-legion-tickets-2005999826481",
+      "timezone": "America/Toronto"
+    },
+    {
+      "id": "the-jay-bar-toronto",
+      "name": "The Jay Bar",
+      "city": "Toronto",
+      "province": "ON",
+      "address": "1044 Gerrard Street East",
+      "regions": [
+        "gta",
+        "horseshoe"
+      ],
+      "point": [
+        43.669182,
+        -79.336449
+      ],
+      "locationEvidence": "https://allevents.in/toronto/woohoo-classic-simpsons-trivia-toronto-december-edition/200031197685530",
+      "website": "https://allevents.in/toronto/woohoo-classic-simpsons-trivia-toronto-december-edition/200031197685530",
+      "timezone": "America/Toronto"
     }
   ],
   "series": [
@@ -21614,10 +21939,10 @@
       "prize": "unknown",
       "language": "unknown",
       "evidence": {
-        "url": "https://www.eventbrite.ca/e/wednesday-trivia-at-gaggling-goose-bar-grill-binbrook-tickets-1992795433787",
-        "checked": "2026-11-16"
+        "url": "https://allevents.in/stoney-creek/trivia-night-every-wednesday/200031130125759",
+        "checked": "2026-12-07"
       },
-      "validUntil": "2026-12-16",
+      "validUntil": "2027-01-31",
       "buyIn": {
         "currency": "CAD",
         "sourceUrl": "https://www.eventbrite.com/o/hub-of-the-hammer-event-planning-18008483100",
@@ -48544,6 +48869,680 @@
         "checked": "2026-12-04"
       },
       "validUntil": "2027-01-31"
+    },
+    {
+      "id": "prairie-dog-brewing-calgary-trivia-2026-12-10",
+      "venueId": "prairie-dog-brewing-calgary",
+      "name": "Calgary- AVENGERS Trivia @ Prairie Dog- Dec 10th",
+      "kind": "trivia",
+      "date": "2026-12-10",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/calgary-avengers-trivia-prairie-dog-dec-10th-tickets-2004492310460",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-10"
+    },
+    {
+      "id": "canadian-brewhouse-red-deer-red-deer-trivia-2026-12-19-1400",
+      "venueId": "canadian-brewhouse-red-deer-red-deer",
+      "name": "Red Deer- Disney Villain Trivia @ The Canadian Brewhouse Dec 19th 2:00pm",
+      "kind": "trivia",
+      "date": "2026-12-19",
+      "days": [
+        6
+      ],
+      "time": "14:00",
+      "end": "16:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/red-deer-disney-villain-trivia-the-canadian-brewhouse-dec-19th-200pm-tickets-2005085193790",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-19"
+    },
+    {
+      "id": "rec-room-brentwood-burnaby-trivia-2026-12-26",
+      "venueId": "rec-room-brentwood-burnaby",
+      "name": "Cozy Trivia Pajama Party at The Rec Room Brentwood",
+      "kind": "trivia",
+      "date": "2026-12-26",
+      "days": [
+        6
+      ],
+      "time": "19:00",
+      "end": "21:15",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/burnaby/cozy-trivia-pajama-party-at-the-rec-room-brentwood/200030898636351",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-26"
+    },
+    {
+      "id": "rec-room-brentwood-burnaby-trivia-2026-12-30",
+      "venueId": "rec-room-brentwood-burnaby",
+      "name": "90s Movie Trivia at The Rec Room Brentwood",
+      "kind": "trivia",
+      "date": "2026-12-30",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "end": "21:15",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/burnaby/90s-movie-trivia-at-the-rec-room-brentwood/200030981828114",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-30"
+    },
+    {
+      "id": "rec-room-brentwood-burnaby-trivia-2027-01-16",
+      "venueId": "rec-room-brentwood-burnaby",
+      "name": "Star Trek Trivia at The Rec Room Brentwood",
+      "kind": "trivia",
+      "date": "2027-01-16",
+      "days": [
+        6
+      ],
+      "time": "19:00",
+      "end": "21:15",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/burnaby/star-trek-trivia-at-the-rec-room-brentwood/200031023884452",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2027-01-16"
+    },
+    {
+      "id": "embers-brewhouse-kamloops-trivia-2026-12-11",
+      "venueId": "embers-brewhouse-kamloops",
+      "name": "Kamloops- AVENGERS Trivia @ Embers Brewhouse - Dec 11th",
+      "kind": "trivia",
+      "date": "2026-12-11",
+      "days": [
+        5
+      ],
+      "time": "19:00",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/kamloops-avengers-trivia-embers-brewhouse-dec-11th-tickets-2004380524104",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-11"
+    },
+    {
+      "id": "old-triangle-halifax-trivia-2026-12-13-1200",
+      "venueId": "old-triangle-halifax",
+      "name": "Jeopardy Trivia at The Old Triangle",
+      "kind": "trivia",
+      "date": "2026-12-13",
+      "days": [
+        7
+      ],
+      "time": "12:00",
+      "end": "14:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/jeopardy-trivia-at-the-old-triangle-tickets-2005226533541",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-13"
+    },
+    {
+      "id": "boston-pizza-barton-trivia-2027-01-13",
+      "venueId": "boston-pizza-barton",
+      "name": "BUFFY THE VAMPIRE SLAYER Trivia Night - Boston Pizza (Centre on Barton)",
+      "kind": "trivia",
+      "date": "2027-01-13",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/buffy-the-vampire-slayer-trivia-night-boston-pizza-centre-on-barton-tickets-2005802816218",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2027-01-13"
+    },
+    {
+      "id": "boston-pizza-courtney-park-mississauga-trivia-2027-01-31",
+      "venueId": "boston-pizza-courtney-park-mississauga",
+      "name": "Marvel Trivia Night @ Boston Pizza Mississauga (Courtney Park)",
+      "kind": "trivia",
+      "date": "2027-01-31",
+      "days": [
+        7
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/marvel-trivia-night-boston-pizza-mississauga-courtney-park-tickets-2005920883360",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2027-01-31"
+    },
+    {
+      "id": "prescott-ottawa-trivia-2027-02-02",
+      "venueId": "prescott-ottawa",
+      "name": "LORD OF THE RINGS Trivia Night - The Prescott (Ottawa)",
+      "kind": "trivia",
+      "date": "2027-02-02",
+      "days": [
+        2
+      ],
+      "time": "19:30",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/ottawa/lord-of-the-rings-trivia-night-the-prescott-ottawa/100002005633682334",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2027-02-02"
+    },
+    {
+      "id": "greta-bar-yyz-toronto-trivia-2027-01-08",
+      "venueId": "greta-bar-yyz-toronto",
+      "name": "Question Everything Trivia @ GRETA | a better weekend pre does not exist",
+      "kind": "trivia",
+      "date": "2027-01-08",
+      "days": [
+        5
+      ],
+      "time": "19:30",
+      "end": "22:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/question-everything-trivia-greta-a-better-weekend-pre-does-not-exist-tickets-1996341678701",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2027-01-08"
+    },
+    {
+      "id": "snakes-annex-trivia-2026-12-16",
+      "venueId": "snakes-annex",
+      "name": "The Avengers Movies Trivia Night - Snakes & Lattes Annex",
+      "kind": "trivia",
+      "date": "2026-12-16",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-avengers-movies-trivia-night-snakes-lattes-annex-tickets-2005301724439",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-16"
+    },
+    {
+      "id": "the-pint-toronto-trivia-2026-12-09",
+      "venueId": "the-pint-toronto",
+      "name": "Christmas Movie Trivia @ The Pint Public House",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "end": "22:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/christmas-movie-trivia-the-pint-public-house-tickets-2004974074429",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "dominion-house-windsor-trivia-2026-12-28",
+      "venueId": "dominion-house-windsor",
+      "name": "Pop-Culture Trivia - Dominion House",
+      "kind": "trivia",
+      "date": "2026-12-28",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/windsor/pop-culture-trivia-dominion-house/200030770537210",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-28"
+    },
+    {
+      "id": "amigos-cantina-saskatoon-trivia-2026-12-09",
+      "venueId": "amigos-cantina-saskatoon",
+      "name": "Amigos Trivia Night – Wednesdays",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "20:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/saskatoon/amigos-trivia-night-wednesdays/200031088161014",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "roxy-cabaret-vancouver-trivia-2026-12-17-2030",
+      "venueId": "roxy-cabaret-vancouver",
+      "name": "Throne of Glass Trivia Series: Night 5- Tower of Dawn",
+      "kind": "trivia",
+      "date": "2026-12-17",
+      "days": [
+        4
+      ],
+      "time": "20:30",
+      "end": "23:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/vancouver/throne-of-glass-trivia-series-night-5-tower-of-dawn/200031000616325",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "the-mint-victoria-trivia-2026-12-10",
+      "venueId": "the-mint-victoria",
+      "name": "Themed Trivia Night: HARRY POTTER BOOKS Edition at The Mint (Victoria BC)",
+      "kind": "trivia",
+      "date": "2026-12-10",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/victoria/themed-trivia-night-harry-potter-books-edition-at-the-mint-victoria-bc/200031017899210",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-10"
+    },
+    {
+      "id": "ogradys-on-church-toronto-trivia-2026-12-15",
+      "venueId": "ogradys-on-church-toronto",
+      "name": "The Avengers and Marvel Trivia",
+      "kind": "trivia",
+      "date": "2026-12-15",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "22:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-avengers-and-marvel-trivia-tickets-2003428716221",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-15"
+    },
+    {
+      "id": "the-lodge-church-toronto-trivia-2027-01-23-1100",
+      "venueId": "the-lodge-church-toronto",
+      "name": "Day Thinking Brunch Trivia- Hockey Trivia",
+      "kind": "trivia",
+      "date": "2027-01-23",
+      "days": [
+        6
+      ],
+      "time": "11:00",
+      "end": "14:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/day-thinking-brunch-trivia-hockey-trivia-tickets-2003532392319",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2027-01-23"
+    },
+    {
+      "id": "tapworks-brewing-gibsons-trivia-2026-12-07",
+      "venueId": "tapworks-brewing-gibsons",
+      "name": "Tapworks Trivia",
+      "kind": "trivia",
+      "date": "2026-12-07",
+      "days": [
+        1
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/gibsons/tapworks-trivia/200031151972645",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-07"
+    },
+    {
+      "id": "witchcraft-beer-market-maple-ridge-trivia-2026-12-12",
+      "venueId": "witchcraft-beer-market-maple-ridge",
+      "name": "Sex, Drugs, and Rock & Roll Trivia",
+      "kind": "trivia",
+      "date": "2026-12-12",
+      "days": [
+        6
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/maple-ridge/sex-drugs-and-rock-and-roll-trivia/200031122753924",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-12"
+    },
+    {
+      "id": "sage-pub-osoyoos-trivia-2026-12-08",
+      "venueId": "sage-pub-osoyoos",
+      "name": "Osoyoos BC (The Sage Pub) Tuesday Night Trivia",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/osoyoos/osoyoos-bc-the-sage-pub-tuesday-night-trivia/200031193189619",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "backeddy-pub-egmont-trivia-2026-12-17-1700",
+      "venueId": "backeddy-pub-egmont",
+      "name": "Trivia Night at the Backeddy Pub!",
+      "kind": "trivia",
+      "date": "2026-12-17",
+      "days": [
+        4
+      ],
+      "time": "17:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/powell-river/trivia-night-at-the-backeddy-pub/200031002778028",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "the-dudley-prince-george-trivia-2026-12-08",
+      "venueId": "the-dudley-prince-george",
+      "name": "TRIVIA NIGHT AT THE DUDLEY!",
+      "kind": "trivia",
+      "date": "2026-12-08",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/prince-george/trivia-night-at-the-dudley/200030960133916",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-08"
+    },
+    {
+      "id": "whalley-legion-229-surrey-trivia-2026-12-10",
+      "venueId": "whalley-legion-229-surrey",
+      "name": "Trivia Thursdays at The Whalley Legion",
+      "kind": "trivia",
+      "date": "2026-12-10",
+      "days": [
+        4
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/surrey/trivia-thursdays-at-the-whalley-legion/200031149512706",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-10"
+    },
+    {
+      "id": "legion-2205-commercial-vancouver-trivia-2027-01-24-1400",
+      "venueId": "legion-2205-commercial-vancouver",
+      "name": "The Ultimate Trivia Challenge: $4,500 in Prizes",
+      "kind": "trivia",
+      "date": "2027-01-24",
+      "days": [
+        7
+      ],
+      "time": "14:00",
+      "end": "17:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/the-ultimate-trivia-challenge-4500-in-prizes-tickets-2004504010455",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2027-01-24"
+    },
+    {
+      "id": "anza-club-vancouver-trivia-2026-12-15",
+      "venueId": "anza-club-vancouver",
+      "name": "Video Game Trivia",
+      "kind": "trivia",
+      "date": "2026-12-15",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "22:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/video-game-trivia-tickets-2005712603389",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-15"
+    },
+    {
+      "id": "white-rock-legion-8-trivia-2026-12-15",
+      "venueId": "white-rock-legion-8",
+      "name": "Trivia Tuesdays at The White Rock Legion",
+      "kind": "trivia",
+      "date": "2026-12-15",
+      "days": [
+        2
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/white-rock/trivia-tuesdays-at-the-white-rock-legion/200031081379229",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-15"
+    },
+    {
+      "id": "sage-and-fern-lounge-winnipeg-trivia-2026-12-17",
+      "venueId": "sage-and-fern-lounge-winnipeg",
+      "name": "Trivia night at Sage&Fern Lounge",
+      "kind": "trivia",
+      "date": "2026-12-17",
+      "days": [
+        4
+      ],
+      "time": "18:00",
+      "end": "21:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-night-at-sagefern-lounge-tickets-2005668406194",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-17"
+    },
+    {
+      "id": "st-louis-barrie-veterans-trivia-2026-12-09",
+      "venueId": "st-louis-barrie-veterans",
+      "name": "Wednesday Night Trivia",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "19:00",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/barrie/wednesday-night-trivia/200031149242142",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "the-wye-iroquois-falls-trivia-2026-12-19",
+      "venueId": "the-wye-iroquois-falls",
+      "name": "Christmas Trivia @ The Wye",
+      "kind": "trivia",
+      "date": "2026-12-19",
+      "days": [
+        6
+      ],
+      "time": "20:00",
+      "end": "22:00",
+      "fee": "paid",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/iroquois-falls/christmas-trivia-the-wye/100002005944101807",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-19"
+    },
+    {
+      "id": "the-firehall-oakville-trivia-2026-12-09",
+      "venueId": "the-firehall-oakville",
+      "name": "Wednesday Night Trivia at The Firehall in Oakville",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "end": "21:00",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/wednesday-night-trivia-at-the-firehall-in-oakville-tickets-2005597248359",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-09"
+    },
+    {
+      "id": "long-branch-legion-101-toronto-trivia-2026-12-20-1400",
+      "venueId": "long-branch-legion-101-toronto",
+      "name": "Trivia at Long Branch Legion",
+      "kind": "trivia",
+      "date": "2026-12-20",
+      "days": [
+        7
+      ],
+      "time": "14:00",
+      "end": "15:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://www.eventbrite.ca/e/trivia-at-long-branch-legion-tickets-2005999826481",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-20"
+    },
+    {
+      "id": "the-jay-bar-toronto-trivia-2026-12-09",
+      "venueId": "the-jay-bar-toronto",
+      "name": "WooHoo! Classic Simpsons Trivia Toronto-December Edition",
+      "kind": "trivia",
+      "date": "2026-12-09",
+      "days": [
+        3
+      ],
+      "time": "19:30",
+      "fee": "unknown",
+      "prize": "unknown",
+      "language": "unknown",
+      "evidence": {
+        "url": "https://allevents.in/toronto/woohoo-classic-simpsons-trivia-toronto-december-edition/200031197685530",
+        "checked": "2026-12-07"
+      },
+      "validUntil": "2026-12-09"
     }
   ],
   "hosts": [
