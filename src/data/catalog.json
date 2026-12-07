@@ -314,7 +314,7 @@
     {
       "id": "royal-oak-stittsville",
       "name": "The Royal Oak Stittsville",
-      "city": "Ottawa",
+      "city": "Stittsville",
       "province": "ON",
       "address": "6160 Hazeldean Road",
       "regions": [
@@ -422,9 +422,13 @@
       "regions": [
         "northbay"
       ],
-      "point": null,
+      "point": [
+        46.25575,
+        -79.3847
+      ],
       "website": "https://matchpub.com/north-bay/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=3&SingleLine=Match%20Eatery%20%26%20Public%20House%2C%20300%20Pinewood%20Park%20Dr%2C%20North%20Bay"
     },
     {
       "id": "st-louis-sudbury",
@@ -452,9 +456,13 @@
       "regions": [
         "sudbury"
       ],
-      "point": null,
+      "point": [
+        46.652465,
+        -80.992475
+      ],
       "website": "https://locations.stlouiswings.com/on-greater-sudbury-5139",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=5003%20Old%20Highway%2069%2C%20Hanmer%2C%20ON"
     },
     {
       "id": "the-wayland",
@@ -482,9 +490,13 @@
       "regions": [
         "thunderbay"
       ],
-      "point": null,
+      "point": [
+        48.435408,
+        -89.221218
+      ],
       "website": "https://www.waterfrontdistrict.ca/events/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=235+Red+River+Road+Thunder+Bay+Ontario"
     },
     {
       "id": "king-george-hamilton",
@@ -873,9 +885,13 @@
       "regions": [
         "london"
       ],
-      "point": null,
+      "point": [
+        42.933918,
+        -81.221167
+      ],
       "website": "https://jackastors.com/?locationId=916",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=1070%20Wellington%20Road%20South%2C%20London%2C%20ON"
     },
     {
       "id": "jack-astors-richmond-row",
@@ -886,9 +902,13 @@
       "regions": [
         "london"
       ],
-      "point": null,
+      "point": [
+        42.992233,
+        -81.251511
+      ],
       "website": "https://jackastors.com/?locationId=939",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=660+Richmond+Street+London+Ontario"
     },
     {
       "id": "jack-astors-london-north",
@@ -1004,9 +1024,13 @@
         "gta",
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.502747,
+        -79.865092
+      ],
       "website": "https://locations.stlouiswings.com/on-milton-5255",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=604%20Santa%20Maria%20Boulevard%2C%20Milton%2C%20ON"
     },
     {
       "id": "captain-hooks-stouffville",
@@ -1035,9 +1059,13 @@
       "regions": [
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.265918,
+        -79.953525
+      ],
       "website": "https://thirstycactus.ca/contacts.html",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=2%20King%20Street%20East%2C%20Dundas%2C%20ON"
     },
     {
       "id": "brandis",
@@ -1117,9 +1145,13 @@
       "regions": [
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.073957,
+        -79.951731
+      ],
       "website": "https://www.eventbrite.com/o/hub-of-the-hammer-event-planning-18008483100",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=43+Argyle+Street+North+Caledonia+Ontario"
     },
     {
       "id": "electric-diner-lister",
@@ -1130,9 +1162,13 @@
       "regions": [
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.257803,
+        -79.868293
+      ],
       "website": "https://electricdiner.ca/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=28%20James%20Street%20North%2C%20Hamilton%2C%20ON"
     },
     {
       "id": "shawn-ed-brewing",
@@ -1195,9 +1231,13 @@
       "regions": [
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.206075,
+        -79.891512
+      ],
       "website": "https://www.opentable.com/r/montanas-bbq-and-bar-hamilton-upper-james-hamilton",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=1508+Upper+James+Street+Hamilton+Ontario"
     },
     {
       "id": "red-tape-brewery",
@@ -1312,9 +1352,13 @@
       "regions": [
         "sudbury"
       ],
-      "point": null,
+      "point": [
+        46.491934,
+        -80.996312
+      ],
       "website": "https://www.thefromo.ca/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=80%20Elgin%20Street%2C%20Sudbury%2C%20ON"
     },
     {
       "id": "cousin-vinnys-hanmer",
@@ -1325,9 +1369,13 @@
       "regions": [
         "sudbury"
       ],
-      "point": null,
+      "point": [
+        46.65267,
+        -80.98992
+      ],
       "website": "https://www.cousinvinnys.ca/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=3&SingleLine=5085%20Highway%2069%20N%2C%20Hanmer%2C%20ON"
     },
     {
       "id": "senate-tavern-bank",
@@ -1372,9 +1420,13 @@
       "regions": [
         "montreal"
       ],
-      "point": null,
+      "point": [
+        45.501301,
+        -73.556663
+      ],
       "website": "https://www.pubsaintpierre.ca/",
-      "timezone": "America/Montreal"
+      "timezone": "America/Montreal",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=410%20Rue%20Saint-Pierre%2C%20Montr%C3%A9al%2C%20QC"
     },
     {
       "id": "quatre-origines-montreal",
@@ -1385,9 +1437,13 @@
       "regions": [
         "montreal"
       ],
-      "point": null,
+      "point": [
+        45.48842,
+        -73.557612
+      ],
       "website": "https://www.4origines.com/en-ca/taproom",
-      "timezone": "America/Montreal"
+      "timezone": "America/Montreal",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=1304%20Rue%20Saint-Patrick%2C%20Montr%C3%A9al%2C%20QC"
     },
     {
       "id": "origine-brass-dorval",
@@ -1415,9 +1471,13 @@
       "regions": [
         "montreal"
       ],
-      "point": null,
+      "point": [
+        45.550099,
+        -73.57343
+      ],
       "website": "https://bblsg.com/en/old-rosemont/",
-      "timezone": "America/Montreal"
+      "timezone": "America/Montreal",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=3188%20Rue%20Masson%2C%20Montr%C3%A9al%2C%20QC"
     },
     {
       "id": "friends-sainte-therese",
@@ -1445,9 +1505,13 @@
       "regions": [
         "montreal"
       ],
-      "point": null,
+      "point": [
+        45.434706,
+        -73.675892
+      ],
       "website": "https://loukspub.com/en/",
-      "timezone": "America/Montreal"
+      "timezone": "America/Montreal",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=1345%20Rue%20Notre-Dame%2C%20Lachine%2C%20QC"
     },
     {
       "id": "boswell-saint-bruno",
@@ -1492,9 +1556,13 @@
       "regions": [
         "montreal"
       ],
-      "point": null,
+      "point": [
+        45.550927,
+        -73.534291
+      ],
       "website": "https://hochelaga.ca/commerces/commerce/ladversaire-pub-ludique/",
-      "timezone": "America/Montreal"
+      "timezone": "America/Montreal",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=4303%20Rue%20Sainte-Catherine%20Est%2C%20Montr%C3%A9al%2C%20QC"
     },
     {
       "id": "rorschach-brewing",
@@ -1506,9 +1574,13 @@
         "gta",
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.663731,
+        -79.319949
+      ],
       "website": "https://www.rorschachbrewing.com/pages/events",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=1001+Eastern+Avenue+Toronto+Ontario"
     },
     {
       "id": "victory-cafe",
@@ -1520,9 +1592,13 @@
         "gta",
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.665667,
+        -79.408644
+      ],
       "website": "https://www.eventbrite.ca/e/trivia-tuesdays-at-victory-cafe-you-know-quiz-show-tickets-1997603940159",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=440+Bloor+Street+West+Toronto+Ontario"
     },
     {
       "id": "black-sheep-toronto",
@@ -1534,9 +1610,13 @@
         "gta",
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.638642,
+        -79.417098
+      ],
       "website": "https://libertyvillagetoronto.com/business/black-sheep",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=165+East+Liberty+Street+Toronto+Ontario"
     },
     {
       "id": "the-pint-toronto",
@@ -1566,9 +1646,13 @@
         "gta",
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.647504,
+        -79.402435
+      ],
       "website": "https://stayhappening.com/e/dirtbag-trivia-E118SB7JYNHS3",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=538+Queen+Street+West+Toronto+Ontario"
     },
     {
       "id": "birroteca-yorkville",
@@ -1597,9 +1681,13 @@
       "regions": [
         "london"
       ],
-      "point": null,
+      "point": [
+        42.993468,
+        -81.215198
+      ],
       "website": "https://powerhousebrewery.beer/pages/contact",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=100+Kellogg+Lane+London+Ontario"
     },
     {
       "id": "broken-rail-brewing",
@@ -1663,9 +1751,13 @@
       "regions": [
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.180249,
+        -80.384522
+      ],
       "website": "https://legendstaphouse.com/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=1084+Rest+Acres+Road+Paris+Ontario"
     },
     {
       "id": "wayside-talbotville",
@@ -1676,9 +1768,13 @@
       "regions": [
         "london"
       ],
-      "point": null,
+      "point": [
+        42.80348,
+        -81.25248
+      ],
       "website": "https://www.restaurantji.com/on/talbotville/wayside-dining-and-bar-/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=3&SingleLine=10680%20Sunset%20Dr%2C%20Talbotville%2C%20ON"
     },
     {
       "id": "kelseys-red-hill",
@@ -1706,9 +1802,13 @@
       "regions": [
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.181642,
+        -80.248197
+      ],
       "website": "https://dukeonpark.com/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=505%20Park%20Road%20North%2C%20Brantford%2C%20ON"
     },
     {
       "id": "hungry-italian",
@@ -1720,9 +1820,13 @@
         "gta",
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.493344,
+        -79.68027
+      ],
       "website": "https://feedyourdragon.com/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=1911%20Ironoak%20Way%2C%20Oakville%2C%20ON"
     },
     {
       "id": "broadway-riverside-south",
@@ -1767,9 +1871,13 @@
       "regions": [
         "waterloo"
       ],
-      "point": null,
+      "point": [
+        43.435556,
+        -80.485347
+      ],
       "website": "https://www.twbbrewing.com/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=300+Mill+Street+Kitchener+Ontario"
     },
     {
       "id": "duke-of-wellington-waterloo",
@@ -1797,9 +1905,13 @@
       "regions": [
         "waterloo"
       ],
-      "point": null,
+      "point": [
+        43.446913,
+        -80.494256
+      ],
       "website": "https://www.boathousedtk.com/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=57+Jubilee+Drive+Kitchener+Ontario"
     },
     {
       "id": "lakehead-beer",
@@ -1810,9 +1922,13 @@
       "regions": [
         "thunderbay"
       ],
-      "point": null,
+      "point": [
+        48.434042,
+        -89.220672
+      ],
       "website": "https://www.lakeheadbeer.ca/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=206%20Park%20Avenue%2C%20Thunder%20Bay%2C%20ON"
     },
     {
       "id": "foundry-thunder-bay",
@@ -1823,9 +1939,13 @@
       "regions": [
         "thunderbay"
       ],
-      "point": null,
+      "point": [
+        48.435551,
+        -89.221603
+      ],
       "website": "https://www.thefoundrypub.com/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=242+Red+River+Road+Thunder+Bay+Ontario"
     },
     {
       "id": "broadhead-brewing",
@@ -1836,9 +1956,13 @@
       "regions": [
         "ottawa"
       ],
-      "point": null,
+      "point": [
+        45.490847,
+        -75.48437
+      ],
       "website": "https://broadheadbeer.com/taproom/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=1680+Vimont+Court+Orl%C3%A9ans+Ontario"
     },
     {
       "id": "broadway-prince-of-wales",
@@ -1849,9 +1973,13 @@
       "regions": [
         "ottawa"
       ],
-      "point": null,
+      "point": [
+        45.353037,
+        -75.704091
+      ],
       "website": "https://www.broadwayprince.com/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=1896+Prince+of+Wales+Drive+Ottawa+Ontario"
     },
     {
       "id": "foundry-coffee-bar",
@@ -1862,9 +1990,13 @@
       "regions": [
         "ottawa"
       ],
-      "point": null,
+      "point": [
+        45.139289,
+        -76.145332
+      ],
       "website": "https://happeningnext.com/event/november-24-trivia-night-at-foundry-coffee-bar-eid1ef0kpw0b4wr",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=122+Bridge+Street+Carleton+Place+Ontario"
     },
     {
       "id": "level-one-game-pub",
@@ -1943,9 +2075,13 @@
       "regions": [
         "ottawa"
       ],
-      "point": null,
+      "point": [
+        45.458453,
+        -75.486668
+      ],
       "website": "https://barleymow.com/barley-mow-pub-orleans/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=2034%20Tenth%20Line%20Road%2C%20Orl%C3%A9ans%2C%20ON"
     },
     {
       "id": "great-lakes-brewpub",
@@ -1957,9 +2093,13 @@
         "gta",
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.644966,
+        -79.369112
+      ],
       "website": "https://www.greatlakesbrewpub.com/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=11%20Lower%20Jarvis%20Street%2C%20Toronto%2C%20ON"
     },
     {
       "id": "great-lakes-etobicoke",
@@ -1971,9 +2111,13 @@
         "gta",
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.622519,
+        -79.504887
+      ],
       "website": "https://www.greatlakesbeer.com/brewery-events/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=30+Queen+Elizabeth+Boulevard+Etobicoke+Ontario"
     },
     {
       "id": "food-and-liquor",
@@ -2019,9 +2163,13 @@
       "regions": [
         "ottawa"
       ],
-      "point": null,
+      "point": [
+        45.390973,
+        -75.756522
+      ],
       "website": "https://barleymow.com/westboro/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=399%20Richmond%20Road%2C%20Ottawa%2C%20ON"
     },
     {
       "id": "jack-astors-brampton",
@@ -2033,9 +2181,13 @@
         "gta",
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.708373,
+        -79.73425
+      ],
       "website": "https://jackastors.com/?locationId=919",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=154%20West%20Drive%2C%20Brampton%2C%20ON"
     },
     {
       "id": "hardy-johns-oshawa",
@@ -2135,9 +2287,13 @@
       "regions": [
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.241025,
+        -79.812821
+      ],
       "website": "https://eastendsocialhamilton.ca/",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=1342+Main+Street+East+Hamilton+Ontario"
     },
     {
       "id": "st-louis-burlington-walkers",
@@ -2149,9 +2305,13 @@
         "gta",
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.378621,
+        -79.805147
+      ],
       "website": "https://www.eventbrite.ca/e/thursday-night-trivia-at-st-louis-bar-grill-walkers-line-in-burlington-tickets-1984227726544",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geogratis.gc.ca/services/geolocation/en/locate?q=1831+Walkers+Line+Burlington+Ontario"
     },
     {
       "id": "prohibition-warehouse",
@@ -3746,9 +3906,13 @@
       "regions": [
         "capitalny"
       ],
-      "point": null,
+      "point": [
+        42.825542,
+        -73.932238
+      ],
       "website": "https://www.djtrivia.com/locations/?where=12801&distance=50&day=",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=221%20Harborside%20Dr.%2C%20Schenectady%2C%20NY"
     },
     {
       "id": "valatie-bar-and-grill-valatie",
@@ -4456,9 +4620,13 @@
       "regions": [
         "buffalo"
       ],
-      "point": null,
+      "point": [
+        42.770282,
+        -78.810254
+      ],
       "website": "https://www.djtrivia.com/locations/?where=14202&distance=50&day=",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=4170%20Southwestern%20Blvd%2C%20Hamburg%2C%20NY"
     },
     {
       "id": "o-neill-s-stadium-inn-and-grill-orchard-park",
@@ -4469,9 +4637,13 @@
       "regions": [
         "buffalo"
       ],
-      "point": null,
+      "point": [
+        42.777663,
+        -78.789752
+      ],
       "website": "https://www.djtrivia.com/locations/?where=14202&distance=50&day=",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=3864%20Abbott%20Road%2C%20Orchard%20Park%2C%20NY"
     },
     {
       "id": "margie-s-bar-and-grill-depew",
@@ -4669,9 +4841,13 @@
       "regions": [
         "buffalo"
       ],
-      "point": null,
+      "point": [
+        43.061061,
+        -78.842722
+      ],
       "website": "https://www.djtrivia.com/locations/?where=14202&distance=50&day=",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=908%20Niagara%20Falls%20Blvd%2C%20North%20Tonawanda%2C%20NY"
     },
     {
       "id": "first-line-brewery-orchard-park",
@@ -5073,9 +5249,13 @@
       "regions": [
         "buffalo"
       ],
-      "point": null,
+      "point": [
+        43.314929,
+        -78.739872
+      ],
       "website": "https://www.djtrivia.com/locations/?where=14202&distance=50&day=",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/"
     },
     {
       "id": "chop-s-shop-bar-and-grill-north-lyndonville",
@@ -5239,9 +5419,13 @@
       "regions": [
         "rochester"
       ],
-      "point": null,
+      "point": [
+        43.15265,
+        -77.598769
+      ],
       "website": "https://www.djtrivia.com/locations/?where=14604&distance=50&day=",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=60%20Adventure%20Place%2C%20Rochester%2C%20NY"
     },
     {
       "id": "the-hideout-tavern-rochester",
@@ -5609,9 +5793,13 @@
       "regions": [
         "centralny"
       ],
-      "point": null,
+      "point": [
+        43.005059,
+        -75.98497
+      ],
       "website": "https://www.tacobell.com/food?store=041138",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=4%20Stickley%20Drive%2C%20Manlius%2C%20NY"
     },
     {
       "id": "pressroom-pub-syracuse",
@@ -5792,9 +5980,13 @@
       "regions": [
         "centralny"
       ],
-      "point": null,
+      "point": [
+        43.121798,
+        -76.213399
+      ],
       "website": "https://syracusetrivianight.com/venue/sharkeys",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=7240%20Oswego%20Rd.%2C%20Liverpool%2C%20NY"
     },
     {
       "id": "tanner-valley-golf-course-syracuse",
@@ -5822,9 +6014,13 @@
       "regions": [
         "centralny"
       ],
-      "point": null,
+      "point": [
+        43.052899,
+        -76.260572
+      ],
       "website": "https://syracusetrivianight.com/venue/wildcat",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=3680%20Milton%20Ave%2C%20Camillus%2C%20NY"
     },
     {
       "id": "vicinos-brick-and-brew-north-syracuse",
@@ -5954,9 +6150,13 @@
       "regions": [
         "centralny"
       ],
-      "point": null,
+      "point": [
+        43.15849,
+        -76.227162
+      ],
       "website": "https://hometeampub.com/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=7990%20Oswego%20Rd.%2C%20Liverpool%2C%20NY"
     },
     {
       "id": "margarita-s-syracuse",
@@ -6035,9 +6235,13 @@
       "regions": [
         "centralny"
       ],
-      "point": null,
+      "point": [
+        43.163331,
+        -76.347749
+      ],
       "website": "https://tassoneswinegarden.com/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=8113%20Dexter%20Parkway%2C%20Baldwinsville%2C%20NY"
     },
     {
       "id": "village-tavern-marcellus",
@@ -6371,9 +6575,13 @@
       "regions": [
         "buffalo"
       ],
-      "point": null,
+      "point": [
+        43.007746,
+        -78.206037
+      ],
       "website": "https://www.pizza151.com/locations/batavia",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=8351%20Lewiston%20Road%2C%20Batavia%2C%20NY"
     },
     {
       "id": "pizanos-warsaw",
@@ -6520,9 +6728,13 @@
       "regions": [
         "capitalny"
       ],
-      "point": null,
+      "point": [
+        42.654044,
+        -73.750531
+      ],
       "website": "https://www.facebook.com/mcgearyspub/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=4%20Clinton%20Square%2C%20Albany%2C%20NY"
     },
     {
       "id": "ballston-lakeview-tavern-ballston-lake",
@@ -6584,9 +6796,13 @@
       "regions": [
         "hudsonvalley"
       ],
-      "point": null,
+      "point": [
+        41.146897,
+        -73.934187
+      ],
       "website": "https://www.trivianightslive.com/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocoding.geo.census.gov/geocoder/"
     },
     {
       "id": "bailey-s-saratoga-springs",
@@ -6835,9 +7051,13 @@
       "regions": [
         "capitalny"
       ],
-      "point": null,
+      "point": [
+        42.651686,
+        -73.767777
+      ],
       "website": "https://local217.hrpos.heartland.us/menu",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=12%201%2F2%20Delaware%20Ave%2C%20Albany%2C%20NY"
     },
     {
       "id": "ship-s-pub-albany",
@@ -6899,9 +7119,13 @@
       "regions": [
         "capitalny"
       ],
-      "point": null,
+      "point": [
+        42.864515,
+        -73.742721
+      ],
       "website": "https://www.facebook.com/thecourtsidegrille/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=390%20NY-146%2C%20Clifton%20Park%2C%20NY"
     },
     {
       "id": "fort-orange-brewing-albany",
@@ -7065,9 +7289,13 @@
       "regions": [
         "capitalny"
       ],
-      "point": null,
+      "point": [
+        43.000687,
+        -73.871585
+      ],
       "website": "https://www.ironsedgeny.com/",
-      "timezone": "America/New_York"
+      "timezone": "America/New_York",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=1366%20NY-67%2C%20Ballston%20Spa%2C%20NY"
     },
     {
       "id": "grand-margaritas-east-greenbush",
@@ -7219,9 +7447,13 @@
         "gta",
         "horseshoe"
       ],
-      "point": null,
+      "point": [
+        43.862603,
+        -79.713881
+      ],
       "website": "https://www.kelseys.ca/en/locations/on/bolton/20-mcewan-dr-e",
-      "timezone": "America/Toronto"
+      "timezone": "America/Toronto",
+      "locationEvidence": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?f=json&outFields=Addr_type,Match_addr&maxLocations=2&SingleLine=20%20McEwan%20Drive%20East%2C%20Bolton%2C%20ON"
     },
     {
       "id": "bulldog-pub-oshawa",

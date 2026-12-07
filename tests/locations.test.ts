@@ -15,3 +15,21 @@ test('new Ontario and New York cities resolve without a geocoder request',async(
  const [buffalo]=await findLocations('buffalo','fr',signal);
  assert.equal(buffalo.label,'Buffalo, NY');
 });
+
+test('every pinned venue is found by searching its own town offline',async()=>{
+ const {readFile}=await import('node:fs/promises');
+ const {venueTowns}=await import('../src/lib/towns.ts');
+ const catalog=JSON.parse(await readFile('src/data/catalog.json','utf8'));
+ const towns=JSON.parse(await readFile('src/data/venue-towns.json','utf8'));
+ assert.deepEqual(towns,venueTowns(catalog),'run: node tools/catalog.ts towns');
+ const signal=AbortSignal.abort();
+ const km=(a:number[],b:number[])=>{const r=(x:number)=>x*Math.PI/180;const dl=r(b[0]-a[0]),dn=r(b[1]-a[1]);
+  return 12742*Math.asin(Math.sqrt(Math.sin(dl/2)**2+Math.cos(r(a[0]))*Math.cos(r(b[0]))*Math.sin(dn/2)**2));};
+ const far:string[]=[];
+ for(const venue of catalog.venues){
+  assert.ok(venue.point,'missing pin: '+venue.id);
+  const hits=await findLocations(venue.city+', '+venue.province,'en',signal);
+  if(!hits.some(hit=>km(hit.point,venue.point)<=25))far.push(venue.id);
+ }
+ assert.deepEqual(far,[]);
+});

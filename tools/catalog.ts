@@ -2,9 +2,11 @@ import { mkdir, readFile, writeFile, rename } from 'node:fs/promises';
 import { Temporal } from '@js-temporal/polyfill';
 import { isRegion, regionIds } from '../src/data/regions.ts';
 import { localDate, normalize, plusDays, search, type Catalog } from '../src/lib/events.ts';
+import { venueTowns } from '../src/lib/towns.ts';
 
 const canonical='src/data/catalog.json';
 const stage='private/staged-catalog.json';
+const towns='src/data/venue-towns.json';
 const https=(s:string)=>{try{const u=new URL(s);return u.protocol==='https:'&&!u.username&&!u.password;}catch{return false;}};
 const date=(s:string)=>{try{return /^\d{4}-\d\d-\d\d$/.test(s)&&Temporal.PlainDate.from(s).toString()===s;}catch{return false;}};
 const clock=(s:string)=>/^([01]\d|2[0-3]):[0-5]\d$/.test(s);
@@ -68,13 +70,18 @@ if(command==='stage'){
   const candidate=await read(stage);check(candidate);
   await writeFile(canonical+'.tmp',JSON.stringify(candidate,null,2)+'\n');
   await rename(canonical+'.tmp',canonical);
+  await writeFile(towns,JSON.stringify(venueTowns(candidate))+'\n');
   console.log('Approved local catalog. Review the Git diff and deploy a new build.');
 }else if(command==='occurrences'){
   check(current);
   const from=localDate();
   const p=normalize(new URLSearchParams({type:'all',from,to:plusDays(from,55)}));
   console.log(JSON.stringify(search(current,p),null,2));
+}else if(command==='towns'){
+  check(current);
+  await writeFile(towns,JSON.stringify(venueTowns(current))+'\n');
+  console.log('Wrote '+towns);
 }else if(command==='check'){
   check(current);
   console.log(JSON.stringify(summary(current),null,2));
-}else fail('Expected check, stage, review, approve, or occurrences');
+}else fail('Expected check, stage, review, approve, towns, or occurrences');
