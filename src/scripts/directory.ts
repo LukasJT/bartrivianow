@@ -213,7 +213,7 @@ async function openMap(){
     const [lib]=await Promise.all([import('maplibre-gl'),import('maplibre-gl/dist/maplibre-gl.css')]);
     markerClass=lib.Marker;boundsClass=lib.LngLatBounds;
     lib.setWorkerUrl(mapWorkerUrl);
-    map=new lib.Map({container:get('map'),style:'https://tiles.openfreemap.org/styles/positron',center:[-79.38,43.65],zoom:6,scrollZoom:false,dragRotate:false});
+    map=new lib.Map({container:get('map'),style:'https://tiles.openfreemap.org/styles/positron',center:[-79.38,43.65],zoom:6,dragRotate:false});
     map.addControl(new lib.NavigationControl({showCompass:false}),'top-right');
     map.once('load',()=>{
       if(!map)return;
