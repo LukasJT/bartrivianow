@@ -1,0 +1,19 @@
+---
+import EventRow from './EventRow.astro';
+import DisplayAd from './DisplayAd.astro';
+import type { Match } from '../lib/events';
+import type { Locale } from '../data/regions';
+
+interface Props { events: Match[]; lang: Locale; id?: string }
+const { events, lang, id } = Astro.props;
+const breaks = [5, 14];
+---
+<ol {id} class="event-list">
+  {breaks.concat(Infinity).map((end, i) => <>
+    {events.slice(breaks[i - 1] ?? 0, end).map(event => <EventRow {event} {lang}/>)}
+    {Number.isFinite(end) &&
+      <li role="presentation" data-after={end} hidden={events.length < end + 3}>
+        <DisplayAd {lang} format="banner"/>
+      </li>}
+  </>)}
+</ol>

@@ -27,7 +27,7 @@ const canonical=new URL(Astro.url.pathname,Astro.site);
 <a class="lang" href={alternate ?? (fr?'/en/':'/fr/')} lang={fr?'en':'fr'}>{fr?'EN':'FR'}</a>
 </nav>
 </div></header>
-<main id="main" tabindex="-1"><slot/>{adFormat && <DisplayAd {lang} format={adFormat}/>}</main>
+<main id="main" tabindex="-1">{adFormat && <DisplayAd {lang} format="banner"/>}<slot/>{adFormat && <DisplayAd {lang} format={adFormat}/>}</main>
 <footer class="frame footer"><span>Bar Trivia Now</span><a href={'/'+lang+'/coverage/'}>{fr?'Sources et couverture':'Sources & coverage'}</a>
 <a href={'/'+lang+'/submit/'}>{fr?'Proposer un événement':'Suggest an event'}</a>
 <a href={'/'+lang+'/privacy/'}>{fr?'Confidentialité':'Privacy'}</a></footer>

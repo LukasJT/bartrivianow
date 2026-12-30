@@ -5,7 +5,7 @@ import type { Locale } from '../../data/regions.ts';
 import { citySuggestions } from '../../lib/locations';
 import { formatDate, search, normalize, type Catalog } from '../../lib/events.ts';
 import { labels } from '../../lib/labels.ts';
-import EventRow from '../../components/EventRow.astro';
+import EventList from '../../components/EventList.astro';
 import DisplayAd from '../../components/DisplayAd.astro';
 import SearchLocationInput from '../../components/SearchLocationInput.astro';
 export const getStaticPaths=()=>['en','fr'].map(lang=>({params:{lang}}));
@@ -64,7 +64,7 @@ const matches=search(catalog,normalize(new URLSearchParams()));
 <section id="agenda" class="frame agenda">
 <div class="agenda-heading"><div><h2>{fr?'Le programme':'The lineup'}</h2><p id="count" aria-live="polite">{fr?matches.length+' événements annoncés':matches.length+' advertised events'}</p></div><button id="show-map" type="button" aria-controls="map-panel" aria-expanded="false">{fr?'Afficher la carte':'Show map'}</button></div>
 <div class="results-layout" id="results-layout">
-<div><ol id="results" class="event-list">{matches.slice(0,25).map(event=><EventRow {event} {lang}/>)}</ol>
+<div><EventList id="results" events={matches.slice(0,25)} {lang}/>
 <p id="empty" class="empty" hidden={matches.length>0}>{fr?'Aucun événement annoncé. Essayez d’autres jours ou élargissez le rayon.':'No advertised events match. Try other days or widen the radius.'}</p>
 <button id="more" type="button" hidden>{fr?'Afficher plus':'Show more'}</button>
 <p id="search-status" class="muted" role="status"></p>
@@ -74,6 +74,7 @@ const matches=search(catalog,normalize(new URLSearchParams()));
 </div>
 </section>
 </div>
+<DisplayAd {lang} format="rectangle"/>
 <script>import '../../scripts/directory';</script>
 </Base>
 

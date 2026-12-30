@@ -23,6 +23,8 @@ const label = lang === 'fr' ? 'Publicité' : 'Advertisement';
     color: var(--muted);
   }
 
+  .display-ad:has(small[hidden]) { margin: 0; }
+
   .display-ad small {
     font-size: .82rem;
   }

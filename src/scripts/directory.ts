@@ -75,7 +75,17 @@ function markSelected(){
   markers.forEach(m=>m.getElement().classList.toggle('selected',!!selected&&m.getElement().dataset.venue===selected));
 }
 function renderRows(){
-  results.replaceChildren(...current.slice(0,limit).map(row));
+  // Keep ad frames attached across searches so they never reload on pagination.
+  const rows=current.slice(0,limit).map(row);
+  results.querySelectorAll('.event').forEach(item=>item.remove());
+  let start=0;
+  for(const gap of results.querySelectorAll<HTMLElement>('[data-after]')){
+    const end=Number(gap.dataset.after);
+    gap.hidden=rows.length<end+3;
+    gap.before(...rows.slice(start,end));
+    start=end;
+  }
+  results.append(...rows.slice(start));
   more.hidden=current.length<=limit; empty.hidden=current.length>0; markSelected();
 }
 function updateUrl(){
@@ -235,7 +245,7 @@ showMap.onclick=()=>{
  if(mapPanel.hidden){void openMap();return;}
  mapPanel.hidden=true;showMap.setAttribute('aria-expanded','false');showMap.textContent=fr?'Afficher la carte':'Show map';
 };
-more.onclick=()=>{limit+=25;renderRows();results.children[limit-25]?.querySelector('a')?.focus();};
+more.onclick=()=>{limit+=25;renderRows();results.querySelectorAll('.event')[limit-25]?.querySelector('a')?.focus();};
 function locationEntries(){
   return Array.from(locations.querySelectorAll<HTMLElement>('[data-location-entry]'));
 }

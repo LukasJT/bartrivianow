@@ -6,17 +6,11 @@ const units = {
   rectangle: { width: 300, height: 250, key: '995b28997863a425adeb910eb0e98b6b' },
 };
 
-function mountAd(slot: HTMLElement) {
-  const availableWidth = slot.clientWidth;
-  const formats = slot.dataset.displayAd === 'rectangle'
-    ? [units.rectangle]
-    : [units.wide, units.medium, units.narrow];
-  const unit = formats.find(({ width }) => width <= availableWidth);
-  if (!unit) {
-    slot.hidden = true;
-    return;
-  }
+type Unit = typeof units[keyof typeof units];
+const used = new Set<Unit>();
 
+function mountAd(slot: HTMLElement, unit: Unit) {
+  used.add(unit);
   const { key, width, height } = unit;
   const frame = document.createElement('iframe');
   frame.title = slot.getAttribute('aria-label') || 'Advertisement';
@@ -32,16 +26,33 @@ function mountAd(slot: HTMLElement) {
     <script src="https://bauval.org/22/${key}"></script></body></html>`;
   slot.append(frame);
 
-  // Hide the existing creative if resizing makes it too wide. Never request it twice.
-  new ResizeObserver(([entry]) => {
-    frame.hidden = width > entry.contentRect.width;
-    slot.querySelector('small')!.hidden = frame.hidden;
-  }).observe(slot);
+  return frame;
+}
+
+function observeAd(slot: HTMLElement) {
+  const formats = slot.dataset.displayAd === 'rectangle'
+    ? [units.rectangle]
+    : [units.wide, units.medium, units.narrow];
+  const label = slot.querySelector('small')!;
+  label.hidden = true;
+  slot.hidden = false;
+  let frame: HTMLIFrameElement | undefined;
+
+  // Hidden list breaks have zero width until enough results are available.
+  function fit(width: number) {
+    if (!frame) {
+      const unit = formats.find(u => !used.has(u) && u.width <= width);
+      if (!unit) return;
+      frame = mountAd(slot, unit);
+    }
+    label.hidden = frame.hidden = Number(frame.width) > width;
+  }
+  fit(slot.clientWidth);
+  new ResizeObserver(([entry]) => fit(entry.contentRect.width)).observe(slot);
 }
 
 if (location.hostname === 'bartrivianow.com' || location.hostname === 'www.bartrivianow.com') {
   for (const slot of document.querySelectorAll<HTMLElement>('[data-display-ad]')) {
-    slot.hidden = false;
-    mountAd(slot);
+    observeAd(slot);
   }
 }

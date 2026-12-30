@@ -7,7 +7,7 @@ const lang=Astro.params.lang as Locale,fr=lang==='fr';
 const venuesById=new Map(data.venues.map(v=>[v.id,v]));
 function count(region:Region){return data.series.filter(s=>s.kind==='trivia'&&venuesById.get(s.venueId)?.regions.includes(region)).length;}
 ---
-<Base {lang} alternate={'/'+(fr?'en':'fr')+'/coverage/'} title={(fr?'Couverture':'Coverage')+' | Bar Trivia Now'}>
+<Base adFormat="rectangle" {lang} alternate={'/'+(fr?'en':'fr')+'/coverage/'} title={(fr?'Couverture':'Coverage')+' | Bar Trivia Now'}>
 <article class="detail frame">
 <h1>{fr?'Sources et couverture':'Sources & coverage'}</h1>
 <p>{fr?'Répertoire en croissance de soirées annoncées en Ontario, au Québec et dans l’État de New York. Consultez la source pour confirmer votre soirée.':'A growing directory of advertised events in Ontario, Québec and New York State. Check the linked source before making plans.'}</p>
