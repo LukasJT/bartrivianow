@@ -15,7 +15,7 @@ function mountAd(slot: HTMLElement, unit: Unit) {
   // The vendor writes to a nested iframe and needs a real origin. Keep that
   // origin separate from the directory and prevent top-level navigation.
   frame.sandbox.add('allow-scripts', 'allow-same-origin', 'allow-popups');
-  frame.src = 'https://banners.bartrivianow.com/' + key;
+  frame.src = 'https://display.bartrivianow.com/' + key;
   slot.append(frame);
 
   return frame;

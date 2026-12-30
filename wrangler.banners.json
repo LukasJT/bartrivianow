@@ -4,5 +4,8 @@
   "compatibility_date": "2026-11-16",
   "workers_dev": false,
   "preview_urls": false,
-  "routes": [{ "pattern": "banners.bartrivianow.com", "custom_domain": true }]
+  "routes": [
+    { "pattern": "banners.bartrivianow.com", "custom_domain": true },
+    { "pattern": "display.bartrivianow.com", "custom_domain": true }
+  ]
 }
